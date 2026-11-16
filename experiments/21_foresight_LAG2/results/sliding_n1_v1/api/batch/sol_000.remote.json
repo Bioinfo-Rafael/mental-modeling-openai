@@ -1,0 +1,40 @@
+{
+  "id": "batch_6ae87b9a2fc88190a8fef86f8ad28a2e",
+  "completion_window": "24h",
+  "created_at": 1793620890,
+  "endpoint": "/v1/chat/completions",
+  "input_file_id": "file-BtsHsFnnHFgzkqSks8cN8K",
+  "object": "batch",
+  "status": "completed",
+  "cancelled_at": null,
+  "cancelling_at": null,
+  "completed_at": 1793621129,
+  "error_file_id": null,
+  "errors": null,
+  "expired_at": null,
+  "expires_at": 1793707290,
+  "failed_at": null,
+  "finalizing_at": 1793621127,
+  "in_progress_at": 1793620951,
+  "metadata": {
+    "lag_job_key": "255e444add32329973394afd7d00da55903fdf80135f1fcc787af00e7eca33cb"
+  },
+  "model": "gpt-5.6-sol",
+  "output_file_id": "file-UaPVEAiWUGQJNLLXc2CFNg",
+  "request_counts": {
+    "completed": 21,
+    "failed": 0,
+    "total": 21
+  },
+  "usage": {
+    "input_tokens": 531515,
+    "input_tokens_details": {
+      "cached_tokens": 34680
+    },
+    "output_tokens": 30615,
+    "output_tokens_details": {
+      "reasoning_tokens": 27406
+    },
+    "total_tokens": 562130
+  }
+}

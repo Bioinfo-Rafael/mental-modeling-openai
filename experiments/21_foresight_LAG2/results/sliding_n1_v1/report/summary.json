@@ -1,0 +1,60 @@
+{
+  "plan_id": "8a3099c264875a9ad2cfbefc3139e0bb7e97c26df3fd0f402aefb01597d8d52e",
+  "counts": {
+    "samples": 21,
+    "excluded_windows": 2,
+    "models": 1,
+    "input_conditions": 1,
+    "model_conditions": 1,
+    "repeats": 1,
+    "requests": 21,
+    "complete_targets": 19,
+    "partial_targets": 2
+  },
+  "statuses": {
+    "valid": 21
+  },
+  "excluded_windows": [
+    {
+      "start": 315,
+      "cutoff": 345,
+      "reason": "incomplete_input_window",
+      "missing_steps": [
+        341,
+        342,
+        343,
+        344,
+        345
+      ]
+    },
+    {
+      "start": 330,
+      "cutoff": 360,
+      "reason": "incomplete_input_window",
+      "missing_steps": [
+        341,
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360
+      ]
+    }
+  ],
+  "interpretation": "n=1: first target transition observed; remaining 29 transitions forecast.",
+  "latency": "Batch latency is not online response latency."
+}

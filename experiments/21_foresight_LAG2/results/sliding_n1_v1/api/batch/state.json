@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "plan_id": "8a3099c264875a9ad2cfbefc3139e0bb7e97c26df3fd0f402aefb01597d8d52e",
+  "transport": "batch",
+  "jobs": [
+    {
+      "name": "sol_000",
+      "model": "gpt-5.6-sol",
+      "input_file": "sol_000.input.jsonl",
+      "sha256": "ef9c2c6e15682c79d62acb31fa15e0d91473643c0e5e9a26f93d985c4fe93f9c",
+      "query_ids": [
+        "22e914da6f4641216c9fe39230876ab7016b930c6cf0bbe18a45d2e037d78106",
+        "464715f79d1bd4052cb69dcd116e0b25bfccd7a4ed8ce7e8dd12f6601e1d67df",
+        "03b2bf1db09ca69c5971ddcc7315fe44e3f0bd692cb4949accfcf7db11aa55ae",
+        "707cd56b1e495b99e33fe824e84e9269b28a2e903de583063039cde95377de07",
+        "370a69cb401bd5666a12fd48c9408bb50ae50e37debe3886cbc08f352fe1d32e",
+        "c3cddea232e0f74eb08c91290a4d6c9ce8f34b3b5dd733c8b7be96bcf9189f3d",
+        "48869d8cf5936ef90b0302b5cf8e940f81c766d4488c3e7995175d70624180ee",
+        "cadd2c3b2175c63b326e6b623a951d914112ec38f6c4f0df0ad45f6ce96398f7",
+        "4f87e8a57308faa10c924025e17a25e24a9991c2583228814a2fdc2ece550238",
+        "91730102a281052ca617719abe7268ef9ea614884afe5f8b0993541f9b042f6d",
+        "1b87cb90229981898e45c1658abcee81b216bae9269020c2e93963265eba479b",
+        "23919159eb1814a58263e1a6bb0dcd265f72c88f8d9912231585b2d87379f33d",
+        "535e7d35c325aebb03689a7a093e97f28f7820aa00b345a78f0508706f567cf1",
+        "a86724a541a90e6817f531eb159f4b34c714e866ccf43206ce8cc561bbb536d2",
+        "48a52472d853b1d97717b040f3046881c64a81e49d19659b678a56c19c4735fc",
+        "28c5daeb7b7de9f5df7d4beddc73552e86bc15274a4367ddf420839be92e980d",
+        "31ca2e4cacd019e04e2561d9ab41382ed579fb537274c28a8825f76451902704",
+        "1e50427c7330910230156913a9914a3b5887ffcf558bbe0912da35b570d6e4ef",
+        "335e583b342f8d2c8b55e4d829e08f322fe1641369893cd8bdcc9ea73ac39c8f",
+        "b205e2f8aed3a25707b6db93fd86aecce6ab7799b9c0400cf66048b5343fa428",
+        "eb95620c2eafea9396357007d7f80ff51dcbe1d6ef37aa5a6fc82703d16f6991"
+      ],
+      "estimated_input_tokens": 610987,
+      "status": "completed",
+      "job_key": "255e444add32329973394afd7d00da55903fdf80135f1fcc787af00e7eca33cb",
+      "file_id": "file-BtsHsFnnHFgzkqSks8cN8K",
+      "batch_id": "batch_6ae87b9a2fc88190a8fef86f8ad28a2e",
+      "collected": true,
+      "successful": 21
+    }
+  ]
+}

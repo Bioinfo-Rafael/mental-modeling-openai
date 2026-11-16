@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>21 LAG — 31時点の移動窓による予測</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f7;color:#173743;font:15px/1.7 system-ui,sans-serif}header{background:#173743;color:white;padding:28px max(20px,calc((100vw - 1200px)/2))}h1{font-size:27px;margin:0}main{max-width:1240px;padding:24px 20px;margin:auto}section,article{background:white;border:1px solid #d0dee2;border-radius:9px;padding:20px;margin-bottom:18px}label{display:inline-flex;gap:10px;align-items:center;margin-right:15px}select,button{font:inherit;padding:6px;border:1px solid #819ba6;border-radius:5px;background:white;color:#173743}button{cursor:pointer}a{color:#146d7c}h2{font-size:19px;margin:0 0 10px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.grid article{margin:0}.sub{font-size:12px;color:#566d77}.notice{border-left:4px solid #b68c37;background:#fff9e9;padding:10px}.error{color:#a33225}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f6f7;padding:12px;max-height:500px;overflow:auto;font-size:12px}details{margin:10px 0}summary{cursor:pointer}p{overflow-wrap:anywhere}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px;border-bottom:1px solid #dde7eb}.tablewrap{overflow:auto}@media(max-width:700px){.grid{grid-template-columns:1fr}h1{font-size:22px}}
+</style></head><body>
+<header><h1>21 — 31時点を観測し、目的と行動を予測する</h1><p>n=1固定 · 15step刻み · sol · Batch API</p><p id="counts"></p></header>
+<main>
+<section><h2>観測窓ごとの回答</h2><label>入力窓 <select id="window" aria-label="入力窓"></select></label><button id="prev">前の窓</button> <button id="next">次の窓</button>
+<p id="interval"></p><p id="coverage" class="notice"></p><p id="status"></p><div id="answers" class="grid"></div>
+<details><summary>この窓の送信内容（全文）</summary><pre id="request"></pre></details>
+<details><summary>生応答・語数・文数</summary><pre id="raw"></pre></details></section>
+<section><h2>全窓の一覧</h2><p><a href="forecasts.csv" download>全回答CSV</a> · <a href="review_template.csv" download>人手評価用CSV</a></p><div class="tablewrap"><table><thead><tr><th>入力窓</th><th>予測対象</th><th>後続記録</th><th>状態</th></tr></thead><tbody id="overview"></tbody></table></div></section>
+<section><h2>条件と評価範囲</h2><p>入力は31時点・30遷移（6秒）。各窓の末尾cに対しT=c−1とし、対象区間は[T,T+30]です。最初の1遷移を観測済み、残り29遷移を予測します。窓ごとに独立したリクエストを送ります。</p>
+<p>同一試合の重なる窓です。形式・語数と内容の正しさは別に評価します。文数は句読点による参考値です。Batchの処理時間から即時応答の遅延は評価できません。末尾の予測対象に記録不足がある場合も送信し、その部分の正しさは評価不能とします。</p>
+<details><summary>除外した不完全な入力窓</summary><pre id="excluded"></pre></details>
+<details><summary>プロンプトの出典・変更点</summary><pre id="provenance"></pre></details></section><p id="identity" class="sub"></p></main>
+<script id="dataset" type="application/json">__DATA__</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('dataset').textContent);
+const el=id=>document.getElementById(id), chooser=el('window');
+const range=r=>r.join('〜');
+const labels={unsubmitted:'未送信',pending:'回答待ち',valid:'JSON形式正常',format_error:'形式エラー',api_error:'APIエラー'};
+data.rows.forEach((row,i)=>{const o=document.createElement('option');o.value=i;o.textContent=range(row.observation_range);chooser.append(o);
+ const tr=document.createElement('tr');[range(row.observation_range),range(row.target_interval),row.target_coverage.complete?'全区間あり':'一部不足',labels[row.status]].forEach(text=>{const td=document.createElement('td');td.textContent=text;tr.append(td)});el('overview').append(tr)});
+function render(){const row=data.rows[Number(chooser.value)],s=data.samples[row.sample_id];
+ el('interval').textContent=`入力 ${range(row.observation_range)} → 予測対象 ${range(row.target_interval)}（T=${row.target_interval[0]}、cutoff=${row.observation_range[1]}）`;
+ el('coverage').textContent=row.target_coverage.complete?'予測対象の全区間について、評価用の記録があります。':`評価用の記録が不足するstep: ${row.target_coverage.missing_steps.join(', ')}。この範囲も予測対象に含みます。`;
+ el('status').textContent=`${row.model} · ${labels[row.status]}${row.error?' · '+row.error:''}`;
+ el('answers').replaceChildren();['A0100','A0200','B0100','B0200'].forEach(a=>{const card=document.createElement('article'),h=document.createElement('h2'),p=document.createElement('p');h.textContent=a;p.textContent=row.narratives?.[a]||labels[row.status];card.append(h,p);el('answers').append(card)});
+ el('request').textContent=s.messages.map(m=>`[${m.role}]\n${m.content}`).join('\n\n');
+ el('raw').textContent=JSON.stringify({response:row.raw_response,length:row.length_metrics,sentences:row.sentence_counts_heuristic},null,2);
+ el('prev').disabled=Number(chooser.value)===0;el('next').disabled=Number(chooser.value)===data.rows.length-1;
+}
+chooser.addEventListener('change',render);el('prev').onclick=()=>{chooser.value=Number(chooser.value)-1;render()};el('next').onclick=()=>{chooser.value=Number(chooser.value)+1;render()};
+el('counts').textContent=`${data.summary.counts.requests}リクエスト / 後続記録が完全: ${data.summary.counts.complete_targets}窓 / 一部不足: ${data.summary.counts.partial_targets}窓`;
+el('excluded').textContent=JSON.stringify(data.summary.excluded_windows,null,2);
+el('provenance').textContent=JSON.stringify(data.prompt_spec.comparison,null,2);
+el('identity').textContent='Plan ID: '+data.plan_id;render();
+</script></body></html>

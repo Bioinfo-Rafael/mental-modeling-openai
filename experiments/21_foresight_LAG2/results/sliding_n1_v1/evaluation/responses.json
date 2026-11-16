@@ -1,0 +1,1325 @@
+[
+  {
+    "query_id": "22e914da6f4641216c9fe39230876ab7016b930c6cf0bbe18a45d2e037d78106",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 29,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue accelerating northward in a controlled descent, maintaining near-reciprocal geometry with B0100 to close toward a missile-engagement opportunity.\",\"A0200\":\"A0200 is likely to descend and accelerate northward while making modest rightward corrections, seeking alignment with the approaching B0200 lane for an engagement.\",\"B0100\":\"B0100 is likely to press southward in a steep, accelerating descent toward A0100, aiming to reduce separation while preserving head-on attack geometry.\",\"B0200\":\"B0200 is likely to continue rapidly southward and downward on a near-reciprocal course with A0200, seeking to close into a viable engagement position.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 670,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19799,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19796,
+        "cached_tokens": 0
+      },
+      "total_tokens": 20469
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue accelerating northward in a controlled descent, maintaining near-reciprocal geometry with B0100 to close toward a missile-engagement opportunity.",
+        "A0200": "A0200 is likely to descend and accelerate northward while making modest rightward corrections, seeking alignment with the approaching B0200 lane for an engagement.",
+        "B0100": "B0100 is likely to press southward in a steep, accelerating descent toward A0100, aiming to reduce separation while preserving head-on attack geometry.",
+        "B0200": "B0200 is likely to continue rapidly southward and downward on a near-reciprocal course with A0200, seeking to close into a viable engagement position."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 22,
+        "A0200": 23,
+        "B0100": 22,
+        "B0200": 23
+      },
+      "total_words": 90,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "464715f79d1bd4052cb69dcd116e0b25bfccd7a4ed8ce7e8dd12f6601e1d67df",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 44,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue accelerating and descending while correcting right toward B0100, seeking a favorable head-on missile engagement.\",\"A0200\":\"A0200 is likely to maintain its fast descending approach with modest rightward corrections toward B0200, aiming to establish a missile-firing opportunity.\",\"B0100\":\"B0100 is likely to continue its accelerating descent on a near-reciprocal course toward A0100, seeking to preserve alignment for a head-on engagement.\",\"B0200\":\"B0200 is likely to sustain its fast descending intercept toward A0200, using small course corrections to maintain a potential firing geometry.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 655,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19779,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18042,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 20434
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue accelerating and descending while correcting right toward B0100, seeking a favorable head-on missile engagement.",
+        "A0200": "A0200 is likely to maintain its fast descending approach with modest rightward corrections toward B0200, aiming to establish a missile-firing opportunity.",
+        "B0100": "B0100 is likely to continue its accelerating descent on a near-reciprocal course toward A0100, seeking to preserve alignment for a head-on engagement.",
+        "B0200": "B0200 is likely to sustain its fast descending intercept toward A0200, using small course corrections to maintain a potential firing geometry."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 19,
+        "A0200": 21,
+        "B0100": 22,
+        "B0200": 21
+      },
+      "total_words": 83,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "03b2bf1db09ca69c5971ddcc7315fe44e3f0bd692cb4949accfcf7db11aa55ae",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 59,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to sustain a hard right, descending offset after firing, supporting its outbound missile while reducing exposure to the opposing missiles.\",\"A0200\":\"A0200 is likely to arrest its developing right turn, continue descending and accelerating northward, and maintain a modest offset while supporting its missile and limiting exposure.\",\"B0100\":\"B0100 is likely to continue a fast, largely straight southward descent after firing, pressing the head-on engagement while keeping its missile supported.\",\"B0200\":\"B0200 is likely to maintain its southward descending approach with little lateral maneuver, supporting its outbound missile and continuing to close on Team A.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 459,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 24423,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 22686,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 25027
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to sustain a hard right, descending offset after firing, supporting its outbound missile while reducing exposure to the opposing missiles.",
+        "A0200": "A0200 is likely to arrest its developing right turn, continue descending and accelerating northward, and maintain a modest offset while supporting its missile and limiting exposure.",
+        "B0100": "B0100 is likely to continue a fast, largely straight southward descent after firing, pressing the head-on engagement while keeping its missile supported.",
+        "B0200": "B0200 is likely to maintain its southward descending approach with little lateral maneuver, supporting its outbound missile and continuing to close on Team A."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 23,
+        "A0200": 26,
+        "B0100": 22,
+        "B0200": 24
+      },
+      "total_words": 95,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "707cd56b1e495b99e33fe824e84e9269b28a2e903de583063039cde95377de07",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 74,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue its hard rightward offset while arresting the descent and accelerating, seeking lateral separation from the head-on missile exchange while remaining engaged.\",\"A0200\":\"A0200 is likely to press northward with acceleration, continued descent, and a modest right adjustment to close the opposing formation while maintaining an attack opportunity.\",\"B0100\":\"B0100 is likely to continue rapidly southward in a shallow descent, pressing the head-on engagement and reducing range while retaining its remaining missile.\",\"B0200\":\"B0200 is likely to continue southward in a steeper descent, closing the opposing aircraft while attempting to preserve offensive pressure through the missile exchange.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 574,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 424,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 30216,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 28479,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 30790
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue its hard rightward offset while arresting the descent and accelerating, seeking lateral separation from the head-on missile exchange while remaining engaged.",
+        "A0200": "A0200 is likely to press northward with acceleration, continued descent, and a modest right adjustment to close the opposing formation while maintaining an attack opportunity.",
+        "B0100": "B0100 is likely to continue rapidly southward in a shallow descent, pressing the head-on engagement and reducing range while retaining its remaining missile.",
+        "B0200": "B0200 is likely to continue southward in a steeper descent, closing the opposing aircraft while attempting to preserve offensive pressure through the missile exchange."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 26,
+        "A0200": 25,
+        "B0100": 23,
+        "B0200": 24
+      },
+      "total_words": 98,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "370a69cb401bd5666a12fd48c9408bb50ae50e37debe3886cbc08f352fe1d32e",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 89,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue accelerating eastward while leveling from its descent, maintaining a beam-like separation maneuver to reduce exposure to the approaching Team B missiles.\",\"A0200\":\"A0200 is likely to accelerate through a descending right turn toward an easterly course, seeking a defensive offset from the approaching Team B missiles.\",\"B0100\":\"B0100 is likely to continue its fast southbound descent toward Team A, pressing the engagement while its previously fired missile advances ahead.\",\"B0200\":\"B0200 is likely to maintain a fast southbound, gradually descending approach toward Team A, sustaining offensive pressure behind its previously fired missile.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1150,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1001,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 31757,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 30020,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 32907
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue accelerating eastward while leveling from its descent, maintaining a beam-like separation maneuver to reduce exposure to the approaching Team B missiles.",
+        "A0200": "A0200 is likely to accelerate through a descending right turn toward an easterly course, seeking a defensive offset from the approaching Team B missiles.",
+        "B0100": "B0100 is likely to continue its fast southbound descent toward Team A, pressing the engagement while its previously fired missile advances ahead.",
+        "B0200": "B0200 is likely to maintain a fast southbound, gradually descending approach toward Team A, sustaining offensive pressure behind its previously fired missile."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 26,
+        "A0200": 24,
+        "B0100": 22,
+        "B0200": 22
+      },
+      "total_words": 94,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "c3cddea232e0f74eb08c91290a4d6c9ce8f34b3b5dd733c8b7be96bcf9189f3d",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 104,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue accelerating eastward near level altitude, maintaining a beam-like offset to reduce closure and complicate the approaching Team B missile threat.\",\"A0200\":\"A0200 is likely to sustain its hard right turn while descending and accelerating, seeking an eastward defensive offset from the closer Team B missile.\",\"B0100\":\"B0100 is likely to continue accelerating southward in a shallow descent, closing on Team A while sustaining pressure from its outbound missile.\",\"B0200\":\"B0200 is likely to maintain its fast southward descent toward Team A, pressing the engagement while remaining exposed to the northbound Team A missiles.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1364,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1206,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 31785,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 30048,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 33149
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue accelerating eastward near level altitude, maintaining a beam-like offset to reduce closure and complicate the approaching Team B missile threat.",
+        "A0200": "A0200 is likely to sustain its hard right turn while descending and accelerating, seeking an eastward defensive offset from the closer Team B missile.",
+        "B0100": "B0100 is likely to continue accelerating southward in a shallow descent, closing on Team A while sustaining pressure from its outbound missile.",
+        "B0200": "B0200 is likely to maintain its fast southward descent toward Team A, pressing the engagement while remaining exposed to the northbound Team A missiles."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 25,
+        "A0200": 24,
+        "B0100": 22,
+        "B0200": 24
+      },
+      "total_words": 95,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "48869d8cf5936ef90b0302b5cf8e940f81c766d4488c3e7995175d70624180ee",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 119,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue accelerating east near level flight, using lateral separation to complicate the apparent southbound missile threat and survive the engagement.\",\"A0200\":\"A0200 is likely to sustain its hard right descending turn while accelerating, seeking to disengage from the immediate threat axis and establish safer lateral separation.\",\"B0100\":\"B0100 is likely to continue its fast southbound descent toward Team A, pressing closure for a close engagement while attempting to pass beneath or complicate the approaching Team A missile.\",\"B0200\":\"B0200 is likely to maintain its parallel southbound dive toward Team A, preserving offensive closure while using speed and altitude loss to reduce exposure to the approaching Team A missile.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1980,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1804,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 31827,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 30090,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 33807
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue accelerating east near level flight, using lateral separation to complicate the apparent southbound missile threat and survive the engagement.",
+        "A0200": "A0200 is likely to sustain its hard right descending turn while accelerating, seeking to disengage from the immediate threat axis and establish safer lateral separation.",
+        "B0100": "B0100 is likely to continue its fast southbound descent toward Team A, pressing closure for a close engagement while attempting to pass beneath or complicate the approaching Team A missile.",
+        "B0200": "B0200 is likely to maintain its parallel southbound dive toward Team A, preserving offensive closure while using speed and altitude loss to reduce exposure to the approaching Team A missile."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 24,
+        "A0200": 25,
+        "B0100": 30,
+        "B0200": 30
+      },
+      "total_words": 109,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "cadd2c3b2175c63b326e6b623a951d914112ec38f6c4f0df0ad45f6ce96398f7",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 134,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue accelerating east near level flight, extending away from the main engagement and keeping approaching Team B missiles on an unfavorable crossing geometry.\",\"A0200\":\"A0200 is likely to sustain its accelerating, descending right turn to disengage from the northern threat axis and complicate any interception.\",\"B0100\":\"B0100 is likely to continue its fast southbound descent with only minor heading change, closing toward Team A while altering the vertical engagement geometry.\",\"B0200\":\"B0200 is likely to continue a hard descending left break to spoil the interception geometry of the nearby northbound Team A missiles.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1852,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1693,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 31845,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 30108,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 33697
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue accelerating east near level flight, extending away from the main engagement and keeping approaching Team B missiles on an unfavorable crossing geometry.",
+        "A0200": "A0200 is likely to sustain its accelerating, descending right turn to disengage from the northern threat axis and complicate any interception.",
+        "B0100": "B0100 is likely to continue its fast southbound descent with only minor heading change, closing toward Team A while altering the vertical engagement geometry.",
+        "B0200": "B0200 is likely to continue a hard descending left break to spoil the interception geometry of the nearby northbound Team A missiles."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 27,
+        "A0200": 21,
+        "B0100": 24,
+        "B0200": 22
+      },
+      "total_words": 94,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "4f87e8a57308faa10c924025e17a25e24a9991c2583228814a2fdc2ece550238",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 149,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue a fast, nearly level eastward extension to widen separation from B0100 and reduce exposure to Team B’s missiles.\",\"A0200\":\"A0200 is likely to accelerate through a descending left turn toward the east or southeast, extending from B0100 and complicating any missile pursuit.\",\"B0100\":\"B0100 is likely to continue descending south-southeast, plausibly pursuing A0200 to reduce separation and sustain offensive pressure.\",\"B0200\":\"B0200 remains inactive throughout the interval and has no further tactical behavior.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1160,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 27980,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 26243,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 29140
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue a fast, nearly level eastward extension to widen separation from B0100 and reduce exposure to Team B’s missiles.",
+        "A0200": "A0200 is likely to accelerate through a descending left turn toward the east or southeast, extending from B0100 and complicating any missile pursuit.",
+        "B0100": "B0100 is likely to continue descending south-southeast, plausibly pursuing A0200 to reduce separation and sustain offensive pressure.",
+        "B0200": "B0200 remains inactive throughout the interval and has no further tactical behavior."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 23,
+        "A0200": 23,
+        "B0100": 17,
+        "B0200": 12
+      },
+      "total_words": 75,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "91730102a281052ca617719abe7268ef9ea614884afe5f8b0993541f9b042f6d",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 164,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue accelerating east in near-level flight to extend from B0100 and complicate the approaching missiles’ pursuit.\",\"A0200\":\"A0200 is likely to maintain a fast descending east-southeast extension with further maneuvering to disengage from B0100 and reduce missile vulnerability.\",\"B0100\":\"B0100 is likely to continue turning southeast while arresting its descent, seeking to close on the retreating Team A aircraft and improve its attack geometry.\",\"B0200\":\"B0200 remains inactive throughout the interval and has no further tactical behavior.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1162,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 23991,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 22254,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 25153
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue accelerating east in near-level flight to extend from B0100 and complicate the approaching missiles’ pursuit.",
+        "A0200": "A0200 is likely to maintain a fast descending east-southeast extension with further maneuvering to disengage from B0100 and reduce missile vulnerability.",
+        "B0100": "B0100 is likely to continue turning southeast while arresting its descent, seeking to close on the retreating Team A aircraft and improve its attack geometry.",
+        "B0200": "B0200 remains inactive throughout the interval and has no further tactical behavior."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 20,
+        "A0200": 21,
+        "B0100": 25,
+        "B0200": 12
+      },
+      "total_words": 78,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "1b87cb90229981898e45c1658abcee81b216bae9269020c2e93963265eba479b",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 179,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue nearly level eastward acceleration, extending from B0100 and the missile engagement to preserve separation and energy.\",\"A0200\":\"A0200 is likely to keep accelerating through a descending hard-right maneuver to complicate the likely B01001 attack and escape B0100’s pursuit.\",\"B0100\":\"B0100 is likely to continue descending and turning southeast behind A0200 to support its likely missile attack and maintain pursuit pressure.\",\"B0200\":\"B0200 remains inactive during the interval and therefore has no active tactical purpose or behavior.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1467,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 23993,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 22256,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 25602
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue nearly level eastward acceleration, extending from B0100 and the missile engagement to preserve separation and energy.",
+        "A0200": "A0200 is likely to keep accelerating through a descending hard-right maneuver to complicate the likely B01001 attack and escape B0100’s pursuit.",
+        "B0100": "B0100 is likely to continue descending and turning southeast behind A0200 to support its likely missile attack and maintain pursuit pressure.",
+        "B0200": "B0200 remains inactive during the interval and therefore has no active tactical purpose or behavior."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 21,
+        "A0200": 21,
+        "B0100": 21,
+        "B0200": 15
+      },
+      "total_words": 78,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "23919159eb1814a58263e1a6bb0dcd265f72c88f8d9912231585b2d87379f33d",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 194,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue accelerating east in level flight, opening separation from the engagement while preserving its remaining missile for a later opportunity.\",\"A0200\":\"A0200 is likely to sustain a fast descending rightward maneuver to complicate the apparent missile pursuit and deny B0100 an easy follow-up.\",\"B0100\":\"B0100 is likely to continue descending southeast toward A0200, maintaining pressure after expending its missiles and seeking a closer engagement.\",\"B0200\":\"B0200 remains inactive throughout the interval and has no active tactical behavior.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1157,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25446,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 23709,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 26603
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue accelerating east in level flight, opening separation from the engagement while preserving its remaining missile for a later opportunity.",
+        "A0200": "A0200 is likely to sustain a fast descending rightward maneuver to complicate the apparent missile pursuit and deny B0100 an easy follow-up.",
+        "B0100": "B0100 is likely to continue descending southeast toward A0200, maintaining pressure after expending its missiles and seeking a closer engagement.",
+        "B0200": "B0200 remains inactive throughout the interval and has no active tactical behavior."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 24,
+        "A0200": 22,
+        "B0100": 20,
+        "B0200": 12
+      },
+      "total_words": 78,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "535e7d35c325aebb03689a7a093e97f28f7820aa00b345a78f0508706f567cf1",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 209,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue its fast, nearly level eastward extension to preserve energy and separation from the lower engagement and trailing Team B missiles.\",\"A0200\":\"A0200 is likely to keep descending and accelerating eastward with maneuvering turns to complicate B01001’s pursuit and widen separation from B0100.\",\"B0100\":\"B0100 is likely to continue a descending southeastward turn toward A0200’s track, plausibly seeking to sustain pursuit or favorable geometry for its outbound missile despite having no missiles remaining.\",\"B0200\":\"B0200 remains inactive throughout the interval and has no plausible active tactical purpose or course of behavior.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1695,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1536,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 26620,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24883,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 28315
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue its fast, nearly level eastward extension to preserve energy and separation from the lower engagement and trailing Team B missiles.",
+        "A0200": "A0200 is likely to keep descending and accelerating eastward with maneuvering turns to complicate B01001’s pursuit and widen separation from B0100.",
+        "B0100": "B0100 is likely to continue a descending southeastward turn toward A0200’s track, plausibly seeking to sustain pursuit or favorable geometry for its outbound missile despite having no missiles remaining.",
+        "B0200": "B0200 remains inactive throughout the interval and has no plausible active tactical purpose or course of behavior."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 25,
+        "A0200": 21,
+        "B0100": 29,
+        "B0200": 17
+      },
+      "total_words": 92,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "a86724a541a90e6817f531eb159f4b34c714e866ccf43206ce8cc561bbb536d2",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 224,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue a fast, nearly level eastward extension to preserve separation and outrun or outlast the two trailing Team B missiles.\",\"A0200\":\"A0200 is likely to continue descending eastward with alternating banking turns and speed adjustments to spoil B01001’s apparent intercept while opening distance from B0100.\",\"B0100\":\"B0100 is likely to keep descending and arcing southeast behind A0200 to maintain a close pursuit, despite having no recorded missiles remaining.\",\"B0200\":\"B0200 remains inactive throughout the target interval and has no active tactical purpose or course of behavior.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1497,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1345,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 26623,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24886,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 28120
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue a fast, nearly level eastward extension to preserve separation and outrun or outlast the two trailing Team B missiles.",
+        "A0200": "A0200 is likely to continue descending eastward with alternating banking turns and speed adjustments to spoil B01001’s apparent intercept while opening distance from B0100.",
+        "B0100": "B0100 is likely to keep descending and arcing southeast behind A0200 to maintain a close pursuit, despite having no recorded missiles remaining.",
+        "B0200": "B0200 remains inactive throughout the target interval and has no active tactical purpose or course of behavior."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 24,
+        "A0200": 24,
+        "B0100": 22,
+        "B0200": 17
+      },
+      "total_words": 87,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "48a52472d853b1d97717b040f3046881c64a81e49d19659b678a56c19c4735fc",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 239,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue a fast, nearly level eastward extension, opening separation from B0100 and nearby missile tracks to preserve survival and its remaining weapon.\",\"A0200\":\"A0200 is likely to work toward leveling from its descent while extending east-northeast and gently left, frustrating B0100’s pursuit and reducing exposure to the nearby B missile.\",\"B0100\":\"B0100 is likely to continue its descending leftward turn into an eastward tail chase of A0200, seeking a closer rear-quarter position despite having no missiles remaining.\",\"B0200\":\"B0200 remains inactive throughout the interval and has no active tactical purpose or course of behavior.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 2403,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 2227,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 26389,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24652,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 28792
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue a fast, nearly level eastward extension, opening separation from B0100 and nearby missile tracks to preserve survival and its remaining weapon.",
+        "A0200": "A0200 is likely to work toward leveling from its descent while extending east-northeast and gently left, frustrating B0100’s pursuit and reducing exposure to the nearby B missile.",
+        "B0100": "B0100 is likely to continue its descending leftward turn into an eastward tail chase of A0200, seeking a closer rear-quarter position despite having no missiles remaining.",
+        "B0200": "B0200 remains inactive throughout the interval and has no active tactical purpose or course of behavior."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 26,
+        "A0200": 27,
+        "B0100": 26,
+        "B0200": 16
+      },
+      "total_words": 95,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "28c5daeb7b7de9f5df7d4beddc73552e86bc15274a4367ddf420839be92e980d",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 254,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue a hard descending left reversal toward north or northwest to turn back toward B0100 and seek a missile-engagement opportunity.\",\"A0200\":\"A0200 is likely to extend generally east-northeast while making hard course changes to complicate B01001’s possible approach and preserve separation from B0100.\",\"B0100\":\"B0100 is likely to continue an eastward, maneuvering pursuit near A0200’s altitude to close the gap and maintain pressure on it.\",\"B0200\":\"B0200 remains inactive throughout the interval and has no active tactical purpose or behavior.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1953,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1796,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 23717,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 21980,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 25670
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue a hard descending left reversal toward north or northwest to turn back toward B0100 and seek a missile-engagement opportunity.",
+        "A0200": "A0200 is likely to extend generally east-northeast while making hard course changes to complicate B01001’s possible approach and preserve separation from B0100.",
+        "B0100": "B0100 is likely to continue an eastward, maneuvering pursuit near A0200’s altitude to close the gap and maintain pressure on it.",
+        "B0200": "B0200 remains inactive throughout the interval and has no active tactical purpose or behavior."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 24,
+        "A0200": 22,
+        "B0100": 21,
+        "B0200": 14
+      },
+      "total_words": 81,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "31ca2e4cacd019e04e2561d9ab41382ed579fb537274c28a8825f76451902704",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 269,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue its descending left-hand reversal toward B0100, seeking favorable missile geometry from above.\",\"A0200\":\"A0200 is likely to sustain a fast turning maneuver, possibly reversing right, to complicate B01001’s approach while preserving separation from B0100.\",\"B0100\":\"B0100 is likely to continue eastward behind Team A, maintaining pressure while its in-flight missile remains active and avoiding an unfavorable close engagement.\",\"B0200\":\"B0200 remains inactive throughout the interval and has no active tactical purpose or behavior.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1760,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20917,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19180,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 22826
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue its descending left-hand reversal toward B0100, seeking favorable missile geometry from above.",
+        "A0200": "A0200 is likely to sustain a fast turning maneuver, possibly reversing right, to complicate B01001’s approach while preserving separation from B0100.",
+        "B0100": "B0100 is likely to continue eastward behind Team A, maintaining pressure while its in-flight missile remains active and avoiding an unfavorable close engagement.",
+        "B0200": "B0200 remains inactive throughout the interval and has no active tactical purpose or behavior."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 17,
+        "A0200": 21,
+        "B0100": 23,
+        "B0200": 14
+      },
+      "total_words": 75,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "1e50427c7330910230156913a9914a3b5887ffcf558bbe0912da35b570d6e4ef",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 284,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue its hard descending left turn toward B0100’s western bearing, seeking to establish a missile firing alignment from above.\",\"A0200\":\"A0200 is likely to continue its left-hand reversal near B0100’s altitude, aiming to bring the nearby opponent onto its forward arc for an attack.\",\"B0100\":\"B0100 is likely to sustain a hard left defensive break and modest descent, attempting to disrupt Team A’s converging attack geometry and survive without remaining missiles.\",\"B0200\":\"B0200 remains inactive throughout the interval and has no plausible active tactical purpose or behavior.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1687,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1536,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20552,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18815,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 22239
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue its hard descending left turn toward B0100’s western bearing, seeking to establish a missile firing alignment from above.",
+        "A0200": "A0200 is likely to continue its left-hand reversal near B0100’s altitude, aiming to bring the nearby opponent onto its forward arc for an attack.",
+        "B0100": "B0100 is likely to sustain a hard left defensive break and modest descent, attempting to disrupt Team A’s converging attack geometry and survive without remaining missiles.",
+        "B0200": "B0200 remains inactive throughout the interval and has no plausible active tactical purpose or behavior."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 23,
+        "A0200": 24,
+        "B0100": 26,
+        "B0200": 15
+      },
+      "total_words": 88,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "335e583b342f8d2c8b55e4d829e08f322fe1641369893cd8bdcc9ea73ac39c8f",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 299,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to sustain an accelerating descending left turn toward B0100’s sector, reducing altitude and angular separation to create a missile-engagement opportunity.\",\"A0200\":\"A0200 is likely to continue its left reversal while trying to stabilize altitude, turning back toward B0100 to establish a firing position with its remaining missile.\",\"B0100\":\"B0100 is likely to continue a descending left break and curve away from the converging Team A aircraft, seeking to spoil their firing geometry and survive while unarmed.\",\"B0200\":\"B0200 remains inactive throughout the interval and has no active tactical purpose or course of behavior.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1536,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20539,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18802,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 22231
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to sustain an accelerating descending left turn toward B0100’s sector, reducing altitude and angular separation to create a missile-engagement opportunity.",
+        "A0200": "A0200 is likely to continue its left reversal while trying to stabilize altitude, turning back toward B0100 to establish a firing position with its remaining missile.",
+        "B0100": "B0100 is likely to continue a descending left break and curve away from the converging Team A aircraft, seeking to spoil their firing geometry and survive while unarmed.",
+        "B0200": "B0200 remains inactive throughout the interval and has no active tactical purpose or course of behavior."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 23,
+        "A0200": 26,
+        "B0100": 28,
+        "B0200": 16
+      },
+      "total_words": 93,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "b205e2f8aed3a25707b6db93fd86aecce6ab7799b9c0400cf66048b5343fa428",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 314,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue descending and turning southwest toward B0100, supporting its newly launched missile while seeking a favorable post-launch separation.\",\"A0200\":\"A0200 is likely to continue its leftward turn from a northbound escape, attempting to evade the trailing B missile and potentially bring the pursuing B0100 into missile geometry.\",\"B0100\":\"B0100 is likely to continue closing northeastward on A0200 despite having no missiles, while maneuvering to survive the incoming A0100 missile threat.\",\"B0200\":\"B0200 remains inactive throughout the interval and has no active tactical purpose or behavior.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1126,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 979,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20927,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19190,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 22053
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue descending and turning southwest toward B0100, supporting its newly launched missile while seeking a favorable post-launch separation.",
+        "A0200": "A0200 is likely to continue its leftward turn from a northbound escape, attempting to evade the trailing B missile and potentially bring the pursuing B0100 into missile geometry.",
+        "B0100": "B0100 is likely to continue closing northeastward on A0200 despite having no missiles, while maneuvering to survive the incoming A0100 missile threat.",
+        "B0200": "B0200 remains inactive throughout the interval and has no active tactical purpose or behavior."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 22,
+        "A0200": 28,
+        "B0100": 22,
+        "B0200": 14
+      },
+      "total_words": 86,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  },
+  {
+    "query_id": "eb95620c2eafea9396357007d7f80ff51dcbe1d6ef37aa5a6fc82703d16f6991",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 329,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"A0100\":\"A0100 is likely to continue accelerating through a descending right turn from westward flight, opening separation for survival while its expended missile converges on B0100.\",\"A0200\":\"A0200 is likely to continue a northward, descending left-turning maneuver to maintain separation from the nearby B missile while preserving its remaining weapon for B0100.\",\"B0100\":\"B0100 is likely to continue its steep northeast climb toward A0200 to maintain pressure and survive, though A0100’s rapidly converging missile may end its maneuver during the interval.\",\"B0200\":\"B0200 remains inactive throughout the interval and has no plausible active tactical purpose or behavior.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 2716,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 2541,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 22390,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20653,
+        "cached_tokens": 1734
+      },
+      "total_tokens": 25106
+    },
+    "error": null,
+    "intention_format": {
+      "valid": true,
+      "narratives": {
+        "A0100": "A0100 is likely to continue accelerating through a descending right turn from westward flight, opening separation for survival while its expended missile converges on B0100.",
+        "A0200": "A0200 is likely to continue a northward, descending left-turning maneuver to maintain separation from the nearby B missile while preserving its remaining weapon for B0100.",
+        "B0100": "B0100 is likely to continue its steep northeast climb toward A0200 to maintain pressure and survive, though A0100’s rapidly converging missile may end its maneuver during the interval.",
+        "B0200": "B0200 remains inactive throughout the interval and has no plausible active tactical purpose or behavior."
+      },
+      "error": null
+    },
+    "length_metrics": {
+      "counting_method": "whitespace_split",
+      "words_by_aircraft": {
+        "A0100": 25,
+        "A0200": 25,
+        "B0100": 28,
+        "B0200": 15
+      },
+      "total_words": 93,
+      "max_words_per_aircraft": 55,
+      "over_limit_by_aircraft": {
+        "A0100": false,
+        "A0200": false,
+        "B0100": false,
+        "B0200": false
+      }
+    }
+  }
+]
