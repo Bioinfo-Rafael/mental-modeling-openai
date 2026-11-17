@@ -1,0 +1,18 @@
+{
+  "source_run": "20_foresight_LAG/targets_v1",
+  "source_manifest_path": "experiments/20_foresight_LAG/results/targets_v1/manifest.json",
+  "baseline_sha256": {
+    "system": "e726251214cb0899c87c33617abdc9327634008c5e9f72498faa4bd80daa468e",
+    "user": "b4fd6373c4ee2b68388d639205f53a688e1359f11ebe4b09c847318456a6236d"
+  },
+  "proposal_sha256": {
+    "system": "b9254b10311053467b6d61b73e7eaa2cf1295153b54aa2869a68e6f2f54d93d6",
+    "user": "b4fd6373c4ee2b68388d639205f53a688e1359f11ebe4b09c847318456a6236d"
+  },
+  "models": [
+    "gpt-5.6-sol"
+  ],
+  "request_options": {
+    "reasoning_effort": "medium"
+  }
+}

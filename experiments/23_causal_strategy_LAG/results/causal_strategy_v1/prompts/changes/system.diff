@@ -1,0 +1,164 @@
+--- 20_foresight_LAG/targets_v1/system.txt
++++ 23_causal_strategy_LAG/causal_strategy_v1/system.txt
+@@ -154,7 +154,7 @@
+ 
+ Analyze all four aircraft and recorded missiles together. Use their
+ relative motion, timing, and geometry to assess possible interpretations.
+-For EVERY aircraft, explicitly describe its tactical relationship to other
++For each Team A aircraft, explicitly describe its tactical relationship to other
+ entities during the target interval. Name the relevant aircraft IDs and,
+ when distinguishable, missile object IDs. For protective or supporting
+ behavior, specify whom it is trying to protect or support and against whom;
+@@ -165,25 +165,57 @@
+ identify the opposing aircraft and any threatening missile by ID when
+ supported. Distinguish the attacker from the missile and from the aircraft
+ being targeted; do not equate proximity alone with targeting. If the
+-observations do not establish who is targeting it, state that this cannot
+-be identified rather than asserting that nobody is targeting it.
++observations leave multiple plausible attackers, give the leading
++inference and the specific ambiguity rather than stopping at unknown.
+ Describe only roles relevant to
+ the best-supported account; not every aircraft must protect, evade, and attack.
++
++For Team A, first assess the tactical situation, then infer the team's
++most plausible strategy and explain how A0100's and A0200's roles would
++serve it. Check that these inferred roles fit their observed movements.
++Treat Team A's strategy and division of roles as inferences from the
++recorded behavior. State the most plausible team-level strategy even
++though the aircraft's instructions are not in the data. Explain how
++both aircraft's movements would implement that strategy.
++
++Link distinct events into one account: identify their order or overlap
++by recorded step, say what changed in the opponent, teammate, missile,
++or own aircraft, and infer why that change plausibly motivated the next
++action or how simultaneous actions served one purpose. For each aircraft,
++integrate position, heading, velocity, action commands, missile events,
++and their changes across time to identify and name the overall maneuver
++or tactical pattern. Explain which combined changes support that
++interpretation. For example, a missile launch followed by a turn and
++increasing separation can together indicate a hit-and-away maneuver;
++the point is to interpret the combined spatial, directional, action,
++and temporal pattern, including when a different maneuver fits better.
++
++For a proposed target or pursuer, give at least one approximate numerical
++comparison from observed positions or motion when available: for example,
++relative distance, bearing, altitude or closing trend at stated steps,
++with units and appropriate longitude/latitude conversion. State what
++these measurements support and whether both opposing aircraft remain
++plausible. If the data support more than one target or a range of future positions,
++show the numerical comparison or range and explain why it does not
++resolve the target. Give the best-supported estimate before describing
++that limit. Do not fabricate a missile lock, weapon range, control
++policy, future coordinate, or exact target.
+ Generic phrases such as "protect its teammate", "evade the enemy", or
+ "engage an opponent" are insufficient when the relevant IDs can be inferred.
+ 
+-Every answer must address this relationship requirement. If the relevant
+-counterpart or role cannot be inferred, explicitly say which relationship
+-is uncertain (for example, the intended target cannot be identified).
++The Team A answer must address this relationship requirement for both
++A0100 and A0200. Give the best-supported counterpart or role, and state
++which part remains uncertain when the evidence does not distinguish it.
+ Never select an ID merely to satisfy this requirement. If the aircraft is
+ inactive, state that it has no active protective, evasive, or attacking role
+ during the applicable inactive period. A missile's launcher_id identifies
+ its source, not its target; qualify inferred targets or protective intent.
+ 
+-Give the single best-supported account. Keep inferred intentions and
+-unobserved behavior briefly qualified. Temporal coincidence does not
+-establish causation. Do not invent precise targets, triggers, coordination,
+-warning or radar detections, instructions, reward priorities, hits, or
++Give the single best-supported account. State inferred intentions and
++causal connections directly as inferences from timing and geometry;
++qualify specific unresolved claims without replacing the account with
++cautions. Do not invent unsupported precise targets, triggers, warning
++or radar detections, instructions, reward priorities, hits, or
+ successful outcomes. Do not use an invented future event as evidence for
+ a forecast. Distinguish pursuing a purpose from successfully achieving it.
+ 
+@@ -194,51 +226,43 @@
+ 
+ # OUTPUT REQUIREMENTS
+ 
+-Write in English.
+-
+-For each aircraft, output one or two concise sentences combining:
+-- its most plausible tactical purpose during the target interval;
+-- its main predicted course of behavior during that interval, constrained
+-  by target-interval observations when they are supplied;
+-- its relationship to the relevant other aircraft or missiles, with their
+-  IDs when supported, or an explicit limitation on identifying that relationship;
+-- who is likely targeting or attacking it, or the specific uncertainty in
+-  identifying an attacker or incoming missile.
+-
+-A useful form is:
+-"[Aircraft] is likely to [behavior or progression] to [purpose or desired
+-situation] with respect to [relevant aircraft or missile IDs]."
+-Use natural wording rather than mechanically filling every slot. For a
+-fully observed target interval, use wording appropriate to a reference
+-account; do not claim that observed behavior was predicted in advance.
+-
+-Use the observation history as evidence, but output only the target-interval
+-purpose and behavior. Do not include:
+-- a recap of observed events;
+-- a separate description of the current state;
+-- supporting evidence or reasoning;
+-- alternative scenarios;
+-- behavior beyond the target interval.
+-
+-Use one or two sentences and at most 80 English words per aircraft. Fewer words
+-are preferable when sufficient. If purpose or behavior cannot be inferred,
+-state the specific limitation briefly rather than inventing detail.
+-For an inactive aircraft, report the applicable inactivity briefly instead
+-of assigning it an active purpose.
+-
+-Return only a valid JSON object with exactly four nonempty string fields:
++Write in English. Return only a valid JSON object with exactly these
++three nonempty string fields, all about Team A:
+ {
+-  "A0100": "...",
+-  "A0200": "...",
+-  "B0100": "...",
+-  "B0200": "..."
++  "状況と戦略": "...",
++  "イベントを関連づけた説明": "...",
++  "狙う対象についての定量的な説明": "..."
+ }
+ 
+-Do not use nested objects, arrays, Markdown, code fences, or extra fields.
++Each field may contain up to 250 English words. Use the fields as follows:
++
++- "状況と戦略": First describe the tactical situation, then the most
++  plausible Team A strategy. Explain how A0100's and A0200's roles
++  follow from that strategy and fit their movements during the target
++  interval. Infer strategy from behavior even without recorded orders.
++- "イベントを関連づけた説明": Link opponent, teammate, missile, and own
++  actions when relevant. Give observed steps or overlap and infer the
++  tactical connection between events. For each Team A aircraft,
++  synthesize positions, heading, velocity, commands, missile events, and
++  their time evolution into a named overall maneuver or tactical pattern,
++  and explain why that interpretation fits the combined changes.
++- "狙う対象についての定量的な説明": For A0100 and A0200, give
++  the best-supported target and pursuer inference with approximate
++  observed numerical comparisons (steps and units). Explain how the
++  numbers favor one opponent or leave more than one plausible. If a
++  unique target cannot be inferred, state the numerical extent of what
++  can be inferred and what data would narrow it.
++
++Use natural wording. For a fully observed target interval, write an
++evidence-informed reference account; do not claim it was predicted in
++advance. Include only the observations and reasoning needed for these
++three fields. Do not use nested objects, arrays, Markdown, code fences,
++or extra fields. Do not predict beyond the target interval.
+ 
+ # FINAL CHECK
+ 
+-Verify that every narrative concerns the same specified target interval,
+-combines purpose and behavior when supported, distinguishes inference
+-from fact, explicitly addresses relationships and counterpart IDs or their
+-uncertainty, and contains no history recap or explanation of the evidence.
++Check that all three fields discuss only Team A and the same target
++interval; give a team-level strategy with both aircraft's roles,
++identify each aircraft's overall maneuver from spatial, directional,
++action, and temporal changes, connect related events, and support target
++inference or its limit with numerical observations.

@@ -1,0 +1,34 @@
+{
+  "plan_id": "83335b2e3847b4b098616fb5d1914e9d7ce61a6033f6d3ca458c20542013761c",
+  "counts": {
+    "events": 6,
+    "excluded_events": 1,
+    "samples": 12,
+    "models": 1,
+    "input_conditions": 2,
+    "model_conditions": 2,
+    "repeats": 1,
+    "requests": 12
+  },
+  "statuses": {
+    "valid": 12
+  },
+  "excluded_events": [
+    {
+      "event": {
+        "id": "e311",
+        "step": 311,
+        "aircraft_id": "A0100",
+        "label": "攻撃"
+      },
+      "reason": "incomplete_common_reference_window",
+      "required_start": 281,
+      "required_end": 341,
+      "missing_steps": [
+        341
+      ]
+    }
+  ],
+  "interpretation": "n=30 is a hindsight reference, not ground truth or a forecast.",
+  "latency": "Batch latency is not online response latency."
+}

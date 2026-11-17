@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "plan_id": "83335b2e3847b4b098616fb5d1914e9d7ce61a6033f6d3ca458c20542013761c",
+  "transport": "batch",
+  "jobs": [
+    {
+      "name": "sol_000",
+      "model": "gpt-5.6-sol",
+      "input_file": "sol_000.input.jsonl",
+      "sha256": "8a00f41e87b89ffb58e3abd8411a3c4dbf08ba0ba62957c28073f4b57b53b729",
+      "query_ids": [
+        "f186e3b38d1971445a11b26c418eeadd33769f2750ecbe43eb8406883b2c93fd",
+        "1752133798088b831f6544b6396d114d3e3e2dff175a2e3191914f39bd76b932",
+        "e689137184de5b3b92444f5736ff33bf957772ae723dd66abd48e4ea0376753f",
+        "cc0bf2c952599cbf11e2a8355a76cad4d40b559f0196c12485971dc1b20d339d",
+        "2ba29c41a4d5f3759e3f96ae7b3c7e566503b131f346d56cf1493166bb0f1e43",
+        "a6c4a6afcbc3ea062e243982d30143123bf41a34f286fb760969e4f40750434a",
+        "a23229b2840a57b2d4d15b2c28aea0f748199113bd10aba821a4c86c12959858",
+        "aed3722b970315bc9d688394186a73daaaf59bc183001ba3e68dd358c888bd93",
+        "c6ce0e3acdcc84d66020a51fd809dc49bcb4ff7e18c4d0626d8d4b0d2bbff670",
+        "3bd8973acfbfdb5138d3c9fcf4a490e466811e78a6f82f3f7a76692d1bc69958",
+        "8638ab2c69f1ec11844fe09199e60d2fe64c819f8c549ee444415e6ed2f79d3a",
+        "8bfedfa29d6258fd24330333b0531b5201873e6124ad173544dbd72a4ff0fb51"
+      ],
+      "estimated_input_tokens": 553606,
+      "status": "completed",
+      "job_key": "6449bb0428696712268f83ca6745bee4e94a2f9df91b53a8b0a96bc1a07246b8",
+      "file_id": "file-RiUhedwHRtAth1RyWB9U37",
+      "batch_id": "batch_6afa6d0e97b481909895ddf9e1af6344",
+      "collected": true,
+      "successful": 12
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+--- 20_foresight_LAG/targets_v1/system.txt
++++ 22_cooperation_LAG/cooperation_v1/system.txt
+@@ -169,10 +169,14 @@
+ be identified rather than asserting that nobody is targeting it.
+ Describe only roles relevant to
+ the best-supported account; not every aircraft must protect, evade, and attack.
++For each team, explicitly describe how its two aircraft divide or combine
++their roles toward a shared purpose, such as decoy and support, covering
++and attacking, or a pincer when supported. If a division or coordination
++cannot be inferred, state that uncertainty rather than inventing it.
+ Generic phrases such as "protect its teammate", "evade the enemy", or
+ "engage an opponent" are insufficient when the relevant IDs can be inferred.
+ 
+-Every answer must address this relationship requirement. If the relevant
++Each team answer must address this relationship requirement for both aircraft. If the relevant
+ counterpart or role cannot be inferred, explicitly say which relationship
+ is uncertain (for example, the intended target cannot be identified).
+ Never select an ID merely to satisfy this requirement. If the aircraft is
+@@ -196,18 +200,20 @@
+ 
+ Write in English.
+ 
+-For each aircraft, output one or two concise sentences combining:
+-- its most plausible tactical purpose during the target interval;
+-- its main predicted course of behavior during that interval, constrained
++For each team, output a concise account of both aircraft combining:
++- each aircraft's most plausible tactical purpose during the target interval;
++- each aircraft's main predicted course of behavior during that interval, constrained
+   by target-interval observations when they are supplied;
+-- its relationship to the relevant other aircraft or missiles, with their
++- each aircraft's relationship to the relevant other aircraft or missiles, with their
+   IDs when supported, or an explicit limitation on identifying that relationship;
+-- who is likely targeting or attacking it, or the specific uncertainty in
+-  identifying an attacker or incoming missile.
++- who is likely targeting or attacking each aircraft, or the specific uncertainty in
++  identifying an attacker or incoming missile;
++- how the two teammates divide or combine their roles toward a shared
++  purpose, or why that division cannot be identified.
+ 
+ A useful form is:
+-"[Aircraft] is likely to [behavior or progression] to [purpose or desired
+-situation] with respect to [relevant aircraft or missile IDs]."
++"[Aircraft 1] is likely to [behavior] while [Aircraft 2] [behavior],
++together [shared purpose or role division], with respect to [relevant IDs]."
+ Use natural wording rather than mechanically filling every slot. For a
+ fully observed target interval, use wording appropriate to a reference
+ account; do not claim that observed behavior was predicted in advance.
+@@ -220,25 +226,24 @@
+ - alternative scenarios;
+ - behavior beyond the target interval.
+ 
+-Use one or two sentences and at most 80 English words per aircraft. Fewer words
++Use one or two sentences and at most 100 English words per team. Fewer words
+ are preferable when sufficient. If purpose or behavior cannot be inferred,
+ state the specific limitation briefly rather than inventing detail.
+ For an inactive aircraft, report the applicable inactivity briefly instead
+ of assigning it an active purpose.
+ 
+-Return only a valid JSON object with exactly four nonempty string fields:
++Return only a valid JSON object with exactly two nonempty string fields:
+ {
+-  "A0100": "...",
+-  "A0200": "...",
+-  "B0100": "...",
+-  "B0200": "..."
++  "Team A": "A0100 ... A0200 ... shared purpose and role division ...",
++  "Team B": "B0100 ... B0200 ... shared purpose and role division ..."
+ }
+ 
+ Do not use nested objects, arrays, Markdown, code fences, or extra fields.
+ 
+ # FINAL CHECK
+ 
+-Verify that every narrative concerns the same specified target interval,
+-combines purpose and behavior when supported, distinguishes inference
+-from fact, explicitly addresses relationships and counterpart IDs or their
+-uncertainty, and contains no history recap or explanation of the evidence.
++Verify that each team narrative covers both aircraft and their role division
++over the same specified target interval, combines purpose and behavior when
++supported, distinguishes inference from fact, explicitly addresses
++relationships and counterpart IDs or their uncertainty, and contains no
++history recap or explanation of the evidence.

@@ -1,0 +1,434 @@
+[
+  {
+    "query_id": "f186e3b38d1971445a11b26c418eeadd33769f2750ecbe43eb8406883b2c93fd",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 46,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"Team A\":\"A0100 likely presses its missile attack on B0200 with A01002, then descends and accelerates into a rightward post-launch offset while evading the probable reciprocal B0200/B02002 attack; B0100 also appears to be closing on A0100. A0200 likely descends, accelerates, and turns left to support pressure on B0200, though B0100 could instead be its target; no attacker or missile specifically aimed at A0200 can be identified. Team A thus likely concentrates on B0200, with A0200 supporting the exposed A0100.\",\"Team B\":\"B0200 likely sustains B02002’s probable attack on A0100 while closing, then maneuvers defensively against A0100 and likely A01002; A0200 may also pressure B0200. B0100 likely continues its descending southbound approach against A0100, supporting B0200’s attack, but no B0100 missile is established and its own attacker is uncertain, possibly A0200. Team B thus appears to concentrate on A0100, with B0200 as missile shooter and B0100 as supporting attacker, while B0200 is the principal Team A target.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 2561,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 2273,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21061,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 21058,
+        "cached_tokens": 0
+      },
+      "total_tokens": 23622
+    },
+    "error": null
+  },
+  {
+    "query_id": "1752133798088b831f6544b6396d114d3e3e2dff175a2e3191914f39bd76b932",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 46,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"Team A\":\"A0100 likely attacks B0200 with A01002, then makes a hard-right descending crank while avoiding the probable combined attack by B0100/B01002 and B0200/B02002. A0200 continues northward and descending, likely supporting the same concentrated attack on B0200 with A02002; no specific Team B attacker or missile against A0200 is identifiable. Thus A0100 becomes the defensive/off-axis shooter while A0200 remains the steadier supporting shooter.\",\"Team B\":\"B0100 and B0200 likely combine against A0100, continuing southward and descending while supporting B01002 and B02002 respectively; both missiles appear to threaten A0100 rather than A0200. B0200 is simultaneously the likely focus of A01002 and A02002 but continues pressing instead of clearly evading, while B0100 serves as the less-threatened supporting shooter; no specific Team A attacker or incoming missile against B0100 is identifiable.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1500,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1274,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 48463,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 46218,
+        "cached_tokens": 2242
+      },
+      "total_tokens": 49963
+    },
+    "error": null
+  },
+  {
+    "query_id": "e689137184de5b3b92444f5736ff33bf957772ae723dd66abd48e4ea0376753f",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 49,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"Team A\":\"A0100 likely continues a fast descending attack on B0200 with A01002 while making a rightward offset; no attacker on A0100 can be identified, though B0100 remains the plausible opposing counterpart. A0200 likely adds A02002 against B0200 and begins its own rightward offset while B0200 attacks it with B02002. The pair thus concentrates missiles on B0200 rather than clearly dividing targets, with no established engagement of B0100.\",\"Team B\":\"B0200 likely continues its descending southbound attack on A0200 with B02002 while preparing to offset defensively from A01002 and A02002, both likely attacks by A0100 and A0200. B0100 continues closing as the unfired covering attacker, most plausibly opposing A0100, but its intended target and any attacker or incoming missile against it cannot be identified. Their likely division is B0200 as missile shooter and B0100 as supporting cover.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1839,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1608,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19498,
+        "cached_tokens": 2242
+      },
+      "total_tokens": 23582
+    },
+    "error": null
+  },
+  {
+    "query_id": "cc0bf2c952599cbf11e2a8355a76cad4d40b559f0196c12485971dc1b20d339d",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 49,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"Team A\":\"A0100 likely attacks B0200 with A01002, then descends and turns hard east to offset from the merge and likely B0100’s B01002. A0200 presses north while descending and accelerating, supporting the concentrated attack on B0200 with A02002; it is likely threatened by B0200 and B02002. Together they use A0100 as the lateral/cranking element and A0200 as the direct-pressure element, though B0100’s intended victim is less certain.\",\"Team B\":\"B0100 continues a fast southbound descent while likely attacking A0100 with B01002; no Team A missile can be confidently assigned to B0100. B0200 similarly presses south and likely attacks A0200 with B02002, while facing the concentrated threat from A0100/A01002 and A0200/A02002. The pair acts as parallel attacking elements rather than showing a distinct protective division, with each likely engaging the opposing aircraft in its nearer lane.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1248,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 49625,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 47380,
+        "cached_tokens": 2242
+      },
+      "total_tokens": 50873
+    },
+    "error": null
+  },
+  {
+    "query_id": "2ba29c41a4d5f3759e3f96ae7b3c7e566503b131f346d56cf1493166bb0f1e43",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 83,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"Team A\":\"A0100 likely settles from its hard turn onto a fast eastward beam, seeking separation from B0100, B0200, and likely incoming B01002 and B02002, both apparently concentrated on it. A0200 likely continues northward while descending and accelerating, pressing B0200 with A02002 alongside A01002; no specific attacker or missile against A0200 is identifiable. Thus A0100 carries the defensive pressure while A0200 maintains Team A’s attack, though a deliberate decoy-support plan is unproven.\",\"Team B\":\"B0100 and B0200 likely continue their southbound closure as a parallel attack, with B0100/B01002 and B0200/B02002 probably combining against turning A0100 rather than splitting targets. B0200 is likely Team A’s main target, threatened by A0200’s A02002 and A0100’s A01002; B0100 supports pressure on A0100, while no specific Team A attacker or missile aimed at B0100 can be identified.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 2224,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1977,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 33225,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 30980,
+        "cached_tokens": 2242
+      },
+      "total_tokens": 35449
+    },
+    "error": null
+  },
+  {
+    "query_id": "a6c4a6afcbc3ea062e243982d30143123bf41a34f286fb760969e4f40750434a",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 83,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"Team A\":\"A0100 likely seeks to survive the concentrated attack from B0100 and B0200, through missiles B01002 and B02002, by completing its eastward break and leveling while A01002 continues toward likely target B0200. A0200 presses north, then turns northeast while descending, supporting the attack on B0200 through A02002; no specific attacker on A0200 is identifiable, so Team A combines fire on B0200 while A0100 draws the defensive burden.\",\"Team B\":\"B0200 continues south while descending to maintain pressure on likely target A0100 through B02002, but is itself likely attacked by A0100 and A0200 through A01002 and A02002. B0100 similarly advances south and supports the concentration on A0100 through B01002; no specific Team A attack on B0100 is identifiable, so Team B combines against A0100 rather than forming a clear pincer.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1557,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1337,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 61264,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 59019,
+        "cached_tokens": 2242
+      },
+      "total_tokens": 62821
+    },
+    "error": null
+  },
+  {
+    "query_id": "a23229b2840a57b2d4d15b2c28aea0f748199113bd10aba821a4c86c12959858",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 95,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"Team A\":\"A0100 likely continues eastward beaming/disengaging from B01002 and B02002, apparently launched by B0100 and B0200 against it, while A01002 continues toward B0200. A0200 likely presses north and turns right as the offensive element, with A02002 also likely attacking B0200; its own attacker is unclear. Together they split defensive and forward roles while concentrating missile pressure on B0200.\",\"Team B\":\"B0200 likely continues south while beginning defensive maneuvering against A01002 and A02002, apparently attacks from A0100 and A0200. B0100 likely continues south as cover and attacker, with B01002 pursuing A0100; B02002 also likely pursues A0100. Thus B0100 maintains pressure while B0200 absorbs and evades Team A’s concentrated attack; no specific attacker against B0100 or attack on A0200 is identifiable.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1754,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1536,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 33240,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 30995,
+        "cached_tokens": 2242
+      },
+      "total_tokens": 34994
+    },
+    "error": null
+  },
+  {
+    "query_id": "aed3722b970315bc9d688394186a73daaaf59bc183001ba3e68dd358c888bd93",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 95,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"Team A\":\"A0100 likely extends east nearly level, preserving separation while supporting the concentrated attack on B0200 through A01002; B0100 likely attacks it via B01002. A0200 closes obliquely while descending and turning east, likely pressuring B0200 with A02002 while evading B0200’s likely B02002 attack; together both focus B0200, with A0100 offset and A0200 nearer, while no specific A attack on B0100 is evident.\",\"Team B\":\"B0100 continues southward and descending, likely pressing A0100 through B01002; no A missile can be tied to an attack on B0100. B0200 similarly advances south, likely attacking A0200 via B02002 while under converging attack from A0100 and A0200 through A01002 and A02002; Team B thus appears to split targets, with B0100 on A0100 and B0200 on A0200, while direct protective coordination is uncertain.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1664,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1429,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 61291,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 59046,
+        "cached_tokens": 2242
+      },
+      "total_tokens": 62955
+    },
+    "error": null
+  },
+  {
+    "query_id": "c6ce0e3acdcc84d66020a51fd809dc49bcb4ff7e18c4d0626d8d4b0d2bbff670",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 143,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"Team A\":\"A0100 is likely to extend rapidly east, dragging or escaping the probable threats B01002 from B0100 and B02002 from inactive B0200. A0200 likely continues descending southeast while easing into a left turn to disengage from pursuing B0100; no specific missile threat to A0200 is identifiable. The pair thus split the remaining threats rather than mount a clear coordinated attack, and neither’s protective role toward the other is established.\",\"Team B\":\"B0100 likely continues its south-to-southeast pursuit of A0200 while its missile B01002, alongside B02002, most plausibly attacks A0100; which Team A aircraft is targeting B0100 cannot be identified. B0200 remains inactive with no active role or identifiable current attacker, although its surviving missile B02002 can still support B0100 by threatening A0100. Team B’s shared effort is therefore divided between B0100’s fighter pursuit of A0200 and residual missile pressure on A0100.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1387,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 31041,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 28796,
+        "cached_tokens": 2242
+      },
+      "total_tokens": 32656
+    },
+    "error": null
+  },
+  {
+    "query_id": "3bd8973acfbfdb5138d3c9fcf4a490e466811e78a6f82f3f7a76692d1bc69958",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 143,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"Team A\":\"A0100 maintains a fast, near-level eastward separation from B0100, preserving itself while A0200 absorbs the main pressure; no current attacker against A0100 can be identified confidently. A0200 conducts a sustained descending east/southeast escape from pursuing B0100 and likely threatening missiles B01002 and B02002. Their practical division is defensive—A0200 evades while A0100 remains separated—but deliberate decoy/support coordination is uncertain.\",\"Team B\":\"B0100 continues descending south/southeast in likely pursuit of A0200, combining its pressure with B01002 and residual B02002; neither A0100 nor A0200 is clearly attacking B0100. B0200 remains inactive throughout, with no active protective, evasive, or attacking role; its prior missile B02002 likely continues threatening A0200, while B0200's attacker cannot be identified. Team B's active effort is therefore concentrated in B0100, supplemented only by B0200's surviving missile.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 3142,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 2889,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 51401,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 49156,
+        "cached_tokens": 2242
+      },
+      "total_tokens": 54543
+    },
+    "error": null
+  },
+  {
+    "query_id": "8638ab2c69f1ec11844fe09199e60d2fe64c819f8c549ee444415e6ed2f79d3a",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 243,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"Team A\":\"A0100 likely begins a broad left reversal from its high eastbound extension to threaten B0100 and cover A0200; whether B0100 still targets A0100 is unclear, and B01002 is no longer active. A0200 likely continues a hard low-level turn to escape B0100’s likely attack and missile B01001 rather than press B0100, serving as the defensive element while A0100 becomes the counterattacker.\",\"Team B\":\"B0100 likely continues descending east-southeast and opening separation while B01001 likely pursues A0200, preserving itself after expending its missiles rather than closing; A0100’s developing reversal is the likely attack on B0100, while A0200 remains defensive. B0200 stays inactive with no attacking, protective, or evasive role, so B0100 operates alone without active teammate coordination.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 1634,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1429,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 27175,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24930,
+        "cached_tokens": 2242
+      },
+      "total_tokens": 28809
+    },
+    "error": null
+  },
+  {
+    "query_id": "8bfedfa29d6258fd24330333b0531b5201873e6124ad173544dbd72a4ff0fb51",
+    "model": "gpt-5.6-sol",
+    "repeat": 1,
+    "center_step": 243,
+    "status": "received",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "annotations": [],
+          "content": "{\"Team A\":\"A0100 likely uses its altitude advantage in a sustained left, then descending, turn to reposition for a possible attack on B0100 and cover A0200; no specific missile attacking A0100 is identifiable. A0200 extends east/northeast with heavy maneuvering, likely evading pursuing B0100 and missile B01001 rather than attacking. Together they plausibly divide into A0200 drawing the pursuit and A0100 maneuvering as high cover, although deliberate coordination is uncertain; B01002 cannot be assigned a continuing target.\",\"Team B\":\"B0100, Team B’s only active aircraft, likely pursues A0200 from behind at comparable altitude while settling toward an easterly track, with B01001 plausibly attacking A0200. A0100’s high turning maneuver may be positioning to threaten B0100, while A0200 appears to be escaping rather than attacking it. B0200 remains inactive with no active protective, evasive, or attacking role, and no attacker against it is identifiable; therefore B0100 carries Team B’s attack alone, while removed B01002 has no securely identifiable target.\"}",
+          "refusal": null,
+          "role": "assistant"
+        }
+      }
+    ],
+    "usage": {
+      "completion_tokens": 2073,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1810,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 44671,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 42426,
+        "cached_tokens": 2242
+      },
+      "total_tokens": 46744
+    },
+    "error": null
+  }
+]
