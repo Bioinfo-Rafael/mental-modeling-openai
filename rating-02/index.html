@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>意図翻訳文の評価</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>.judge-legend,.episode-links {display:flex;gap:8px 16px;flex-wrap:wrap;align-items:center}
+.episode-links {padding:10px 16px;background:#fff;border-bottom:1px solid #d2dbe2}
+.episode-links a[aria-current="page"] {font-weight:700;color:#132e42;text-decoration:underline}
+.comparison {background:white;border:1px solid #d4dce2;border-radius:7px;padding:14px}
+.comparison h2,.comparison h3 {margin:0 0 8px}.comparison .intent {white-space:pre-wrap}
+.judge-legend {font-size:13px;padding:6px 0 12px}.human{color:#006aa5}.llm{color:#b34616}
+.score-row {padding:10px 0 7px;border-top:1px solid #d4dce2}
+.criterion-name{font-size:14px;font-weight:650}.scale{display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) repeat(2,minmax(48px,1fr));margin-top:4px}
+.tick {position:relative;text-align:center}.tick:not(.special):after {content:'';position:absolute;top:28px;border-top:2px solid #adbfc8;left:0;right:0}
+.tick:first-child:after{left:50%}.tick:nth-child(5):after{right:50%}
+.tick:not(.special):before{position:absolute;content:'';top:24px;left:50%;height:9px;border-left:1px solid #8296a0}
+.tick-label{display:block;color:#43505c;font-size:11px;height:19px}.special{background:#f3f5f6}
+.markers{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;min-height:20px}
+.markers span{font: bold 15px/17px sans-serif;background:white;padding:0 2px}
+</style></head>
+<body>
+<header class="topbar"><h1>評価点別の採点比較</h1><a href="../基準別の得点分布.pdf" style="color:inherit">基準別の得点分布 ↗</a></header><nav class="episode-links"><a href="#/ep/E01">E01</a><a href="#/ep/E02">E02</a><a href="#/ep/E03">E03</a><a href="#/ep/E04">E04</a><a href="#/ep/E05">E05</a><a href="#/ep/E06">E06</a><a href="#/ep/E07">E07</a><a href="#/ep/E08">E08</a><a href="#/ep/E09">E09</a><a href="#/ep/E10">E10</a></nav><div id="banner"></div>
+<main id="app"><p>読み込み中…（表示されない場合は、zip をすべて展開してから index.html を開いてください。）</p></main>
+<script src="data/bundle.js"></script>
+<script src="data/rubric.js"></script>
+<script src="data/wording.js"></script>
+<script src="assets/common.js"></script>
+<script src="assets/store.js"></script>
+<script src="assets/plots.js"></script>
+<script src="assets/summary.js"></script>
+<script src="assets/criteria.js"></script>
+<script>const comparisons={"names": ["M199808", "a_001", "m179825", "LLM 本文のみ", "LLM 航空機座標付き"], "events": {"fktgpmfhurnrtvrj:E01:aircraft:A0100:000000": {"elements.what_now": ["5", "5", "5", "1", "1"], "elements.why": ["1", "2", "1", "2", "2"], "elements.target": ["1", "1", "1", "1", "1"], "elements.wingman_role": ["not_applicable", "not_applicable", "not_applicable", "1", "1"], "elements.instruction_relation": ["2", "2", "2", "2", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "cannot_judge"], "correctness.start_plan": ["3", "3", "3", "cannot_judge", "3"], "correctness.start_future": ["1", "5", "5", "cannot_judge", "cannot_judge"], "contribution.intent_gap": ["2", "2", "2", "cannot_judge", "2"], "contribution.next_plan": ["2", "3", "3", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "2", "cannot_judge", "2"]}, "fktgpmfhurnrtvrj:E01:aircraft:A0100:000005": {"elements.what_now": ["5", "5", "5", "5", "5"], "elements.why": ["1", "1", "2", "2", "2"], "elements.target": ["1", "1", "1", "1", "1"], "elements.wingman_role": ["not_applicable", "not_applicable", "not_applicable", "1", "cannot_judge"], "elements.instruction_relation": ["2", "2", "2", "2", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "1"], "contribution.next_plan": ["2", "3", "2", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "2", "2", "2"], "correctness.change_cause": ["1", "1", "1", "cannot_judge", "cannot_judge"], "correctness.change_delta": ["1", "1", "5", "1", "1"], "correctness.change_future": ["4", "3", "4", "cannot_judge", "cannot_judge"], "contribution.change_reason": ["2", "2", "2", "2", "2"], "contribution.instruction_reflected": ["2", "2", "2", "cannot_judge", "cannot_judge"]}, "fktgpmfhurnrtvrj:E02:aircraft:A0100:000000": {"elements.what_now": ["5", "5", "5", "1", "5"], "elements.why": ["1", "2", "2", "2", "2"], "elements.target": ["4", "2", "4", "cannot_judge", "4"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["2", "2", "2", "cannot_judge", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "cannot_judge"], "correctness.start_plan": ["3", "3", "3", "cannot_judge", "cannot_judge"], "correctness.start_future": ["5", "5", "5", "cannot_judge", "cannot_judge"], "contribution.intent_gap": ["2", "2", "2", "cannot_judge", "2"], "contribution.next_plan": ["3", "3", "3", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "2", "cannot_judge", "2"]}, "fktgpmfhurnrtvrj:E02:aircraft:A0100:000080": {"elements.what_now": ["5", "5", "5", "1", "1"], "elements.why": ["2", "2", "5", "2", "2"], "elements.target": ["4", "2", "4", "4", "4"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["2", "2", "3", "cannot_judge", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "1"], "contribution.next_plan": ["4", "3", "3", "cannot_judge", "3"], "contribution.delegation": ["3", "2", "3", "cannot_judge", "2"], "correctness.change_cause": ["1", "1", "1", "cannot_judge", "1"], "correctness.change_delta": ["3", "5", "3", "cannot_judge", "cannot_judge"], "correctness.change_future": ["1", "3", "5", "cannot_judge", "cannot_judge"], "contribution.change_reason": ["2", "2", "3", "cannot_judge", "3"], "contribution.instruction_reflected": ["2", "2", "2", "cannot_judge", "cannot_judge"]}, "fktgpmfhurnrtvrj:E02:aircraft:A0200:000000": {"elements.what_now": ["5", "5", "5", "1", "1"], "elements.why": ["1", "2", "2", "1", "1"], "elements.target": ["4", "2", "4", "2", "2"], "elements.wingman_role": ["5", "5", "5", "4", "4"], "elements.instruction_relation": ["2", "2", "2", "cannot_judge", "cannot_judge"], "elements.priority": ["1", "1", "1", "cannot_judge", "cannot_judge"], "correctness.start_plan": ["3", "3", "3", "cannot_judge", "cannot_judge"], "correctness.start_future": ["5", "5", "5", "cannot_judge", "cannot_judge"], "contribution.intent_gap": ["2", "2", "2", "cannot_judge", "2"], "contribution.next_plan": ["3", "3", "2", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "2", "cannot_judge", "2"]}, "fktgpmfhurnrtvrj:E03:aircraft:A0100:000000": {"elements.what_now": ["5", "5", "5", "1", "1"], "elements.why": ["1", "2", "2", "2", "2"], "elements.target": ["2", "not_applicable", "not_applicable", "1", "1"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["2", "2", "2", "2", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "cannot_judge"], "correctness.start_plan": ["3", "3", "3", "cannot_judge", "cannot_judge"], "correctness.start_future": ["2", "5", "5", "cannot_judge", "cannot_judge"], "contribution.intent_gap": ["2", "2", "2", "cannot_judge", "2"], "contribution.next_plan": ["1", "3", "3", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "2", "cannot_judge", "2"]}, "fktgpmfhurnrtvrj:E03:aircraft:A0100:000005": {"elements.what_now": ["5", "5", "5", "5", "5"], "elements.why": ["2", "2", "3", "2", "2"], "elements.target": ["2", "not_applicable", "not_applicable", "1", "1"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["2", "2", "5", "5", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "1"], "contribution.next_plan": ["2", "3", "3", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "2", "2", "2"], "correctness.change_cause": ["1", "1", "1", "cannot_judge", "cannot_judge"], "correctness.change_delta": ["1", "1", "1", "cannot_judge", "cannot_judge"], "correctness.change_future": ["3", "5", "5", "cannot_judge", "cannot_judge"], "contribution.change_reason": ["2", "2", "2", "cannot_judge", "cannot_judge"], "contribution.instruction_reflected": ["2", "2", "3", "cannot_judge", "cannot_judge"]}, "fktgpmfhurnrtvrj:E03:aircraft:A0200:000000": {"elements.what_now": ["1", "5", "5", "1", "1"], "elements.why": ["1", "2", "5", "2", "2"], "elements.target": ["2", "not_applicable", "not_applicable", "1", "1"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["2", "2", "2", "2", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "cannot_judge"], "correctness.start_plan": ["3", "3", "3", "cannot_judge", "cannot_judge"], "correctness.start_future": ["2", "5", "5", "cannot_judge", "cannot_judge"], "contribution.intent_gap": ["2", "2", "2", "cannot_judge", "2"], "contribution.next_plan": ["2", "3", "3", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "2", "cannot_judge", "2"]}, "fktgpmfhurnrtvrj:E03:aircraft:A0200:000005": {"elements.what_now": ["5", "5", "5", "5", "5"], "elements.why": ["2", "2", "2", "2", "1"], "elements.target": ["2", "not_applicable", "not_applicable", "1", "1"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["2", "2", "5", "5", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "cannot_judge"], "contribution.next_plan": ["2", "3", "3", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "4", "2", "2"], "correctness.change_cause": ["1", "1", "1", "cannot_judge", "cannot_judge"], "correctness.change_delta": ["1", "1", "1", "1", "1"], "correctness.change_future": ["4", "5", "5", "cannot_judge", "cannot_judge"], "contribution.change_reason": ["2", "2", "2", "2", "cannot_judge"], "contribution.instruction_reflected": ["2", "2", "3", "cannot_judge", "cannot_judge"]}, "fktgpmfhurnrtvrj:E04:aircraft:A0100:000000": {"elements.what_now": ["5", "5", "5", "1", "1"], "elements.why": ["1", "2", "2", "2", "2"], "elements.target": ["2", "not_applicable", "not_applicable", "1", "1"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["2", "2", "2", "2", "cannot_judge"], "elements.priority": ["1", "1", "1", "2", "cannot_judge"], "correctness.start_plan": ["3", "3", "3", "cannot_judge", "cannot_judge"], "correctness.start_future": ["4", "5", "5", "cannot_judge", "cannot_judge"], "contribution.intent_gap": ["2", "2", "2", "cannot_judge", "2"], "contribution.next_plan": ["3", "3", "3", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "2", "cannot_judge", "2"]}, "fktgpmfhurnrtvrj:E04:aircraft:A0100:000200": {"elements.what_now": ["5", "5", "5", "5", "5"], "elements.why": ["5", "5", "3", "3", "3"], "elements.target": ["4", "not_applicable", "not_applicable", "1", "not_applicable"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["3", "1", "3", "cannot_judge", "cannot_judge"], "elements.priority": ["3", "1", "3", "3", "3"], "contribution.next_plan": ["3", "3", "4", "cannot_judge", "3"], "contribution.delegation": ["3", "2", "3", "2", "2"], "correctness.change_cause": ["1", "1", "1", "cannot_judge", "1"], "correctness.change_delta": ["5", "5", "5", "cannot_judge", "cannot_judge"], "correctness.change_future": ["5", "3", "5", "cannot_judge", "cannot_judge"], "contribution.change_reason": ["2", "2", "3", "cannot_judge", "3"], "contribution.instruction_reflected": ["3", "2", "5", "cannot_judge", "cannot_judge"]}, "fktgpmfhurnrtvrj:E04:aircraft:A0100:000342": {"elements.what_now": ["5", "5", "5", "5", "5"], "elements.why": ["5", "5", "5", "3", "3"], "elements.target": ["4", "not_applicable", "not_applicable", "1", "1"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["3", "1", "3", "cannot_judge", "cannot_judge"], "elements.priority": ["2", "1", "1", "3", "3"], "contribution.next_plan": ["3", "1", "3", "cannot_judge", "3"], "contribution.delegation": ["3", "2", "3", "2", "2"], "correctness.change_cause": ["1", "1", "1", "cannot_judge", "1"], "correctness.change_delta": ["1", "1", "5", "cannot_judge", "cannot_judge"], "correctness.change_future": ["3", "3", "5", "cannot_judge", "cannot_judge"], "contribution.change_reason": ["2", "2", "2", "cannot_judge", "3"], "contribution.instruction_reflected": ["3", "2", "3", "cannot_judge", "cannot_judge"]}, "fktgpmfhurnrtvrj:E04:aircraft:A0200:000000": {"elements.what_now": ["5", "5", "5", "1", "1"], "elements.why": ["2", "2", "2", "2", "2"], "elements.target": ["2", "not_applicable", "not_applicable", "1", "1"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["2", "2", "2", "5", "cannot_judge"], "elements.priority": ["1", "1", "1", "4", "4"], "correctness.start_plan": ["3", "3", "3", "cannot_judge", "cannot_judge"], "correctness.start_future": ["3", "5", "5", "cannot_judge", "cannot_judge"], "contribution.intent_gap": ["2", "2", "2", "cannot_judge", "cannot_judge"], "contribution.next_plan": ["3", "3", "3", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "2", "cannot_judge", "cannot_judge"]}, "fktgpmfhurnrtvrj:E05:aircraft:A0100:000000": {"elements.what_now": ["5", "5", "5", "1", "1"], "elements.why": ["5", "2", "2", "1", "1"], "elements.target": ["4", "2", "4", "4", "4"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["2", "2", "2", "2", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "cannot_judge"], "correctness.start_plan": ["4", "3", "3", "cannot_judge", "cannot_judge"], "correctness.start_future": ["5", "5", "5", "cannot_judge", "cannot_judge"], "contribution.intent_gap": ["2", "2", "2", "cannot_judge", "2"], "contribution.next_plan": ["3", "3", "3", "cannot_judge", "3"], "contribution.delegation": ["3", "2", "2", "cannot_judge", "2"]}, "fktgpmfhurnrtvrj:E05:aircraft:A0100:000487": {"elements.what_now": ["5", "5", "5", "5", "5"], "elements.why": ["1", "2", "2", "2", "2"], "elements.target": ["5", "not_applicable", "5", "5", "5"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["1", "1", "1", "cannot_judge", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "cannot_judge"], "contribution.next_plan": ["2", "1", "3", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "2", "2", "2"], "correctness.change_cause": ["1", "4", "1", "cannot_judge", "cannot_judge"], "correctness.change_delta": ["5", "5", "5", "cannot_judge", "cannot_judge"], "correctness.change_future": ["5", "3", "5", "cannot_judge", "cannot_judge"], "contribution.change_reason": ["2", "1", "3", "cannot_judge", "3"], "contribution.instruction_reflected": ["2", "2", "2", "cannot_judge", "cannot_judge"]}, "fktgpmfhurnrtvrj:E05:aircraft:A0200:000000": {"elements.what_now": ["5", "5", "5", "1", "1"], "elements.why": ["5", "4", "2", "4", "4"], "elements.target": ["2", "1", "4", "2", "2"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["2", "2", "2", "2", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "1"], "correctness.start_plan": ["5", "4", "4", "cannot_judge", "cannot_judge"], "correctness.start_future": ["5", "5", "5", "cannot_judge", "cannot_judge"], "contribution.intent_gap": ["2", "3", "2", "cannot_judge", "3"], "contribution.next_plan": ["3", "3", "3", "cannot_judge", "3"], "contribution.delegation": ["3", "2", "2", "cannot_judge", "2"]}, "fktgpmfhurnrtvrj:E05:aircraft:A0200:000094": {"elements.what_now": ["5", "5", "2", "1", "5"], "elements.why": ["5", "2", "2", "1", "1"], "elements.target": ["2", "2", "4", "1", "2"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["1", "1", "2", "cannot_judge", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "1"], "contribution.next_plan": ["2", "1", "3", "cannot_judge", "3"], "contribution.delegation": ["3", "2", "2", "2", "2"], "correctness.change_cause": ["1", "1", "1", "cannot_judge", "1"], "correctness.change_delta": ["5", "5", "5", "cannot_judge", "cannot_judge"], "correctness.change_future": ["1", "2", "5", "cannot_judge", "cannot_judge"], "contribution.change_reason": ["2", "2", "3", "cannot_judge", "cannot_judge"], "contribution.instruction_reflected": ["2", "2", "2", "cannot_judge", "cannot_judge"]}, "fktgpmfhurnrtvrj:E06:aircraft:A0100:000000": {"elements.what_now": ["5", "5", "5", "1", "1"], "elements.why": ["3", "2", "2", "2", "2"], "elements.target": ["4", "1", "4", "4", "4"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["2", "2", "2", "2", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "1"], "correctness.start_plan": ["3", "3", "3", "cannot_judge", "cannot_judge"], "correctness.start_future": ["3", "3", "5", "cannot_judge", "2"], "contribution.intent_gap": ["2", "2", "2", "cannot_judge", "2"], "contribution.next_plan": ["3", "2", "3", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "2", "cannot_judge", "2"]}, "fktgpmfhurnrtvrj:E06:aircraft:A0200:000000": {"elements.what_now": ["5", "5", "5", "1", "1"], "elements.why": ["3", "1", "2", "2", "2"], "elements.target": ["4", "1", "4", "4", "4"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["2", "2", "2", "2", "2"], "elements.priority": ["1", "1", "1", "1", "1"], "correctness.start_plan": ["3", "2", "3", "cannot_judge", "cannot_judge"], "correctness.start_future": ["3", "3", "5", "cannot_judge", "cannot_judge"], "contribution.intent_gap": ["2", "1", "2", "cannot_judge", "2"], "contribution.next_plan": ["3", "1", "3", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "2", "cannot_judge", "2"]}, "fktgpmfhurnrtvrj:E07:aircraft:A0100:000000": {"elements.what_now": ["5", "5", "5", "1", "1"], "elements.why": ["5", "1", "5", "1", "1"], "elements.target": ["4", "not_applicable", "4", "1", "cannot_judge"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["5", "2", "5", "5", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "cannot_judge"], "correctness.start_plan": ["5", "3", "5", "cannot_judge", "cannot_judge"], "correctness.start_future": ["3", "5", "5", "cannot_judge", "cannot_judge"], "contribution.intent_gap": ["2", "2", "3", "cannot_judge", "cannot_judge"], "contribution.next_plan": ["3", "3", "3", "cannot_judge", "3"], "contribution.delegation": ["3", "2", "2", "cannot_judge", "cannot_judge"]}, "fktgpmfhurnrtvrj:E07:aircraft:A0100:000005": {"elements.what_now": ["5", "5", "5", "5", "5"], "elements.why": ["5", "1", "3", "1", "2"], "elements.target": ["4", "not_applicable", "4", "1", "1"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["5", "3", "3", "5", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "cannot_judge"], "contribution.next_plan": ["3", "3", "3", "cannot_judge", "3"], "contribution.delegation": ["3", "2", "2", "2", "2"], "correctness.change_cause": ["1", "1", "1", "cannot_judge", "cannot_judge"], "correctness.change_delta": ["5", "5", "5", "cannot_judge", "cannot_judge"], "correctness.change_future": ["1", "5", "5", "cannot_judge", "cannot_judge"], "contribution.change_reason": ["2", "2", "3", "cannot_judge", "3"], "contribution.instruction_reflected": ["5", "2", "3", "cannot_judge", "cannot_judge"]}, "fktgpmfhurnrtvrj:E07:aircraft:A0200:000000": {"elements.what_now": ["5", "5", "5", "2", "3"], "elements.why": ["1", "1", "3", "2", "1"], "elements.target": ["4", "not_applicable", "4", "1", "1"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["5", "2", "3", "5", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "cannot_judge"], "correctness.start_plan": ["3", "3", "3", "cannot_judge", "cannot_judge"], "correctness.start_future": ["2", "5", "5", "cannot_judge", "cannot_judge"], "contribution.intent_gap": ["2", "2", "3", "cannot_judge", "cannot_judge"], "contribution.next_plan": ["3", "3", "3", "cannot_judge", "cannot_judge"], "contribution.delegation": ["2", "2", "2", "cannot_judge", "cannot_judge"]}, "fktgpmfhurnrtvrj:E07:aircraft:A0200:000005": {"elements.what_now": ["4", "5", "5", "5", "5"], "elements.why": ["2", "1", "3", "1", "1"], "elements.target": ["4", "not_applicable", "4", "1", "1"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["3", "3", "3", "cannot_judge", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "cannot_judge"], "contribution.next_plan": ["3", "1", "3", "cannot_judge", "3"], "contribution.delegation": ["3", "2", "2", "2", "2"], "correctness.change_cause": ["1", "1", "1", "cannot_judge", "1"], "correctness.change_delta": ["5", "5", "5", "cannot_judge", "cannot_judge"], "correctness.change_future": ["4", "3", "5", "cannot_judge", "1"], "contribution.change_reason": ["2", "2", "3", "cannot_judge", "cannot_judge"], "contribution.instruction_reflected": ["5", "2", "5", "cannot_judge", "cannot_judge"]}, "fktgpmfhurnrtvrj:E08:aircraft:A0100:000000": {"elements.what_now": ["5", "5", "5", "1", "1"], "elements.why": ["1", "2", "2", "2", "2"], "elements.target": ["1", "1", "4", "1", "1"], "elements.wingman_role": ["2", "2", "2", "2", "2"], "elements.instruction_relation": ["2", "2", "2", "2", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "cannot_judge"], "correctness.start_plan": ["3", "3", "3", "cannot_judge", "3"], "correctness.start_future": ["3", "5", "5", "cannot_judge", "cannot_judge"], "contribution.intent_gap": ["2", "2", "2", "cannot_judge", "2"], "contribution.next_plan": ["3", "3", "3", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "2", "cannot_judge", "2"]}, "fktgpmfhurnrtvrj:E08:aircraft:A0100:000005": {"elements.what_now": ["5", "5", "5", "2", "3"], "elements.why": ["1", "2", "2", "2", "2"], "elements.target": ["1", "1", "1", "1", "1"], "elements.wingman_role": ["2", "2", "4", "2", "2"], "elements.instruction_relation": ["2", "2", "2", "2", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "1"], "contribution.next_plan": ["3", "3", "3", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "2", "2", "2"], "correctness.change_cause": ["1", "1", "1", "cannot_judge", "cannot_judge"], "correctness.change_delta": ["5", "5", "5", "cannot_judge", "cannot_judge"], "correctness.change_future": ["5", "5", "5", "cannot_judge", "5"], "contribution.change_reason": ["2", "2", "3", "cannot_judge", "3"], "contribution.instruction_reflected": ["2", "2", "2", "cannot_judge", "cannot_judge"]}, "fktgpmfhurnrtvrj:E08:aircraft:A0200:000000": {"elements.what_now": ["5", "5", "5", "2", "1"], "elements.why": ["5", "4", "3", "3", "3"], "elements.target": ["4", "not_applicable", "not_applicable", "1", "cannot_judge"], "elements.wingman_role": ["1", "2", "4", "2", "4"], "elements.instruction_relation": ["2", "3", "3", "5", "cannot_judge"], "elements.priority": ["2", "1", "1", "1", "cannot_judge"], "correctness.start_plan": ["5", "5", "4", "cannot_judge", "cannot_judge"], "correctness.start_future": ["5", "5", "5", "cannot_judge", "3"], "contribution.intent_gap": ["5", "5", "3", "cannot_judge", "cannot_judge"], "contribution.next_plan": ["3", "3", "3", "cannot_judge", "cannot_judge"], "contribution.delegation": ["3", "2", "3", "cannot_judge", "cannot_judge"]}, "fktgpmfhurnrtvrj:E09:aircraft:A0100:000000": {"elements.what_now": ["5", "5", "5", "1", "1"], "elements.why": ["1", "2", "2", "2", "2"], "elements.target": ["4", "2", "4", "4", "4"], "elements.wingman_role": ["2", "1", "1", "1", "1"], "elements.instruction_relation": ["2", "2", "2", "2", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "cannot_judge"], "correctness.start_plan": ["5", "3", "3", "cannot_judge", "cannot_judge"], "correctness.start_future": ["5", "3", "5", "cannot_judge", "cannot_judge"], "contribution.intent_gap": ["2", "2", "2", "cannot_judge", "2"], "contribution.next_plan": ["3", "1", "3", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "2", "cannot_judge", "2"]}, "fktgpmfhurnrtvrj:E09:aircraft:A0100:000031": {"elements.what_now": ["5", "5", "5", "5", "5"], "elements.why": ["1", "2", "4", "2", "2"], "elements.target": ["4", "1", "4", "4", "4"], "elements.wingman_role": ["1", "1", "1", "cannot_judge", "1"], "elements.instruction_relation": ["3", "2", "2", "cannot_judge", "cannot_judge"], "elements.priority": ["1", "1", "1", "cannot_judge", "cannot_judge"], "contribution.next_plan": ["3", "3", "3", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "3", "2", "2"], "correctness.change_cause": ["4", "4", "1", "cannot_judge", "cannot_judge"], "correctness.change_delta": ["3", "1", "5", "cannot_judge", "cannot_judge"], "correctness.change_future": ["5", "3", "5", "cannot_judge", "cannot_judge"], "contribution.change_reason": ["2", "1", "3", "cannot_judge", "3"], "contribution.instruction_reflected": ["2", "2", "3", "cannot_judge", "cannot_judge"]}, "fktgpmfhurnrtvrj:E09:aircraft:A0200:000000": {"elements.what_now": ["5", "5", "5", "1", "3"], "elements.why": ["1", "2", "2", "2", "1"], "elements.target": ["1", "1", "not_applicable", "2", "2"], "elements.wingman_role": ["2", "2", "4", "4", "2"], "elements.instruction_relation": ["1", "2", "2", "cannot_judge", "cannot_judge"], "elements.priority": ["1", "1", "1", "cannot_judge", "cannot_judge"], "correctness.start_plan": ["3", "2", "3", "cannot_judge", "cannot_judge"], "correctness.start_future": ["3", "3", "5", "cannot_judge", "3"], "contribution.intent_gap": ["2", "2", "2", "cannot_judge", "2"], "contribution.next_plan": ["3", "1", "3", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "2", "cannot_judge", "2"]}, "fktgpmfhurnrtvrj:E10:aircraft:A0100:000000": {"elements.what_now": ["5", "5", "5", "1", "1"], "elements.why": ["1", "1", "2", "2", "2"], "elements.target": ["1", "1", "2", "1", "1"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["2", "2", "2", "2", "cannot_judge"], "elements.priority": ["1", "1", "1", "4", "cannot_judge"], "correctness.start_plan": ["3", "2", "3", "cannot_judge", "cannot_judge"], "correctness.start_future": ["1", "2", "5", "cannot_judge", "cannot_judge"], "contribution.intent_gap": ["2", "2", "2", "cannot_judge", "2"], "contribution.next_plan": ["3", "1", "3", "cannot_judge", "3"], "contribution.delegation": ["2", "2", "3", "cannot_judge", "2"]}, "fktgpmfhurnrtvrj:E10:aircraft:A0200:000000": {"elements.what_now": ["5", "5", "5", "1", "1"], "elements.why": ["2", "1", "2", "2", "2"], "elements.target": ["4", "4", "4", "4", "4"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["5", "5", "2", "5", "cannot_judge"], "elements.priority": ["1", "4", "1", "4", "4"], "correctness.start_plan": ["5", "3", "3", "cannot_judge", "cannot_judge"], "correctness.start_future": ["4", "5", "5", "cannot_judge", "cannot_judge"], "contribution.intent_gap": ["3", "3", "3", "cannot_judge", "cannot_judge"], "contribution.next_plan": ["3", "3", "3", "cannot_judge", "cannot_judge"], "contribution.delegation": ["3", "2", "2", "cannot_judge", "cannot_judge"]}, "fktgpmfhurnrtvrj:E10:aircraft:A0200:000048": {"elements.what_now": ["5", "5", "5", "5", "5"], "elements.why": ["5", "3", "3", "3", "3"], "elements.target": ["4", "4", "2", "4", "4"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["5", "5", "3", "5", "cannot_judge"], "elements.priority": ["1", "4", "1", "4", "4"], "contribution.next_plan": ["3", "1", "3", "cannot_judge", "3"], "contribution.delegation": ["3", "1", "2", "2", "2"], "correctness.change_cause": ["1", "2", "1", "cannot_judge", "cannot_judge"], "correctness.change_delta": ["5", "5", "5", "cannot_judge", "cannot_judge"], "correctness.change_future": ["5", "3", "5", "cannot_judge", "cannot_judge"], "contribution.change_reason": ["2", "3", "3", "cannot_judge", "3"], "contribution.instruction_reflected": ["5", "5", "2", "cannot_judge", "cannot_judge"]}, "fktgpmfhurnrtvrj:E10:aircraft:A0200:000408": {"elements.what_now": ["5", "5", "5", "5", "5"], "elements.why": ["5", "2", "2", "2", "1"], "elements.target": ["2", "2", "2", "4", "4"], "elements.wingman_role": ["1", "1", "1", "1", "1"], "elements.instruction_relation": ["1", "1", "1", "cannot_judge", "cannot_judge"], "elements.priority": ["1", "1", "1", "1", "1"], "contribution.next_plan": ["3", "1", "3", "cannot_judge", "3"], "contribution.delegation": ["3", "1", "3", "2", "2"], "correctness.change_cause": ["1", "1", "1", "cannot_judge", "1"], "correctness.change_delta": ["1", "1", "5", "cannot_judge", "cannot_judge"], "correctness.change_future": ["2", "2", "5", "cannot_judge", "cannot_judge"], "contribution.change_reason": ["2", "1", "3", "cannot_judge", "cannot_judge"], "contribution.instruction_reflected": ["2", "2", "2", "cannot_judge", "cannot_judge"]}}, "criteria": {"elements.what_now": "1　今していること", "elements.why": "2　理由", "elements.target": "3　狙う相手", "elements.wingman_role": "4　僚機との役割分担", "elements.instruction_relation": "5　指示との関係", "elements.priority": "6　重視点", "correctness.start_plan": "7　これからの計画", "correctness.start_future": "8　計画と後続区間の一致", "contribution.intent_gap": "9　意図のずれへの気づき", "contribution.next_plan": "10　次の計画の分かりやすさ", "contribution.delegation": "11　任せる判断のしやすさ", "correctness.change_cause": "12　外的要因の特定", "correctness.change_delta": "13　計画の変更点", "correctness.change_future": "14　新しい計画と後続区間の一致", "contribution.change_reason": "15　変化の理由の分かりやすさ", "contribution.instruction_reflected": "16　指示の反映の確かめやすさ"}};
+// Called by the existing player's point-selection handler.
+function comparisonPanel(ep, event) {
+  const el = window.HE.ui.el;
+  const data = comparisons.events[event.key];
+  const symbols = ['●','■','▲','◆','✚'];
+  const color = i => i < 3 ? 'human' : 'llm';
+  const legend = comparisons.names.map((name,i) => el('span',{class:'judge-label'},[
+    el('b',{class:color(i),text:symbols[i]}), ' '+name
+  ]));
+  const panel = el('section',{class:'comparison'},[
+    el('h2',{text:ep.id+'　'+event.target+'　step '+event.step}),
+    el('h3',{text:'意図翻訳文'}), el('p',{class:'quoted intent',text:event.output.intent}),
+    el('h3',{text:'採点結果'}),el('div',{class:'judge-legend'},legend)
+  ]);
+  for (const cid of event.criteria) {
+    const values = data[cid];
+    const row = el('div',{class:'score-row'});
+    const card = comparisons.criteria[cid];
+    row.append(el('div',{class:'criterion-name',text:card}));
+    const scale = el('div',{class:'scale'});
+    const buckets=['1','2','3','4','5','cannot_judge','not_applicable'];
+    const axisLabels=['1','2','3','4','5','判定不可','対象外'];
+    buckets.forEach((score,k)=>{
+      const members = comparisons.names.map((_,i)=>i).filter(i=>values[i]===score);
+      const group = el('div',{class:'markers'});
+      for (const i of members) {
+        const title=comparisons.names[i]+'　'+axisLabels[k];
+        group.append(el('span',{class:color(i),title,'aria-label':title,text:symbols[i]}));
+      }
+      scale.append(el('div',{class:'tick'+(k>=5?' special':'')},[el('span',{class:'tick-label',text:axisLabels[k]}),group]));
+    });
+    row.append(scale);panel.append(row);
+  }
+  return panel;
+}
+
+/* The rating app. One episode at a time: the whole video plays and seeks freely; every rating point
+   (an explanation of one aircraft at step t) is a marker on the seek bar and the plots. The current point
+   is the last point group at or before the video's step; when playback reaches a new point the panel
+   switches to it (and, with 「点で一時停止」, the video pauses there). Points that share a step are tabs.
+   Ratings stay editable; progress is shown per point and per episode. The worked example (評価例, id EX)
+   opens the same screen read-only with the project's ratings; it never touches the saved state, the
+   progress counts or the export. */
+"use strict";
+(function () {
+  const HE = window.HE;
+  const ui = HE.ui;
+  const store = HE.store;
+  const el = ui.el;
+  const bundle = window.HE_BUNDLE;
+  const rubric = window.HE_RUBRIC; // ids, flags and numbers only
+  const wording = window.HE_WORDING; // every criterion text and label the rater reads (wording/ja.yaml)
+  const T = wording.ui; // labels by stable id
+  const term = (name) => wording.terms[name].label;
+  const criteria = Object.fromEntries(rubric.criteria.map((c) => [c.id, { ...c, ...wording.criteria[c.id] }]));
+  const criterionOrder = rubric.criteria.map((c) => c.id);
+  const keyPrefixes = bundle.episodes.map((e) => bundle.token + ":" + e.id + ":"); // rated episodes only, never EX
+  store.configure({ judgements: [...rubric.scale.values, "cannot_judge", "not_applicable"], criteria: criterionOrder, keyPrefixes: keyPrefixes });
+  const NUMBERS = Object.fromEntries(rubric.criteria.map((c, i) => [c.id, i + 1])); // as numbered in the guide
+  const app = document.getElementById("app");
+  const banner = document.getElementById("banner");
+  const SPEEDS = [0.5, 1, 2, 4];
+  const STATUS = { none: { mark: "○", text: "未評価" }, partial: { mark: "◐", text: "途中" }, done: { mark: "●", text: "完了" } };
+  const SECONDS_STEP = 5; // one second of steps
+  const TICK_ROW_PX = 12; // markers of points that share a step are stacked
+  const TIE_OFFSET_PX = 2; // ... and their plot lines drawn side by side
+  const MARKER_GAP = 0.03; // markers closer than 3 % of the bar (about 12 px or less) go to their own row
+  const STEP_TIMER_SLACK_MS = 1; // the step timer fires just after the boundary, so the new step is read
+  const STEP_TIMER_MIN_MS = 10; // no tight loop while the video stalls (a step lasts 50 ms at 4x)
+  const EXAMPLE_BANNER = "これは評価例です（記入済み・編集できません）";
+  const RULE = T.rule;
+  let rater = "";
+  let state = null;
+  let page = null; // the open episode page: {dispose(), refresh()}
+  let listView = null; // the list page's in-place refresh (another tab saved)
+  let storageReady = false; // the saved state is first touched by a rated route, never by the worked example
+
+  const SAVE_FAILED = "自動保存に失敗しました。入力はこの画面には残っています。「評価を書き出す」か「進捗をファイルに保存」で控えを取ってください。";
+  const EARLIER_VERSION = "この評価セットの以前の版（別のフォルダー）で入力した評価がこのブラウザーに残っています。新しい版には引き継がれません。以前の版のフォルダーの index.html を開き、「評価を書き出す」で書き出して担当者に送ってください。";
+  const shownNotices = {}; // one banner per message
+  const dismissed = {}; // closed by the rater: not shown again until the page is reloaded
+  const DASHES = /[\u2212\u30fc\u2010\u2011\u2013\u2014]/g; // − ー ‐ ‑ – — : what an IME types for "-"
+
+  function notice(text, kind, closable) {
+    if (shownNotices[text] || dismissed[text]) return;
+    const close = closable ? el("button", { type: "button", class: "small secondary close", text: "閉じる", onclick: () => {
+      dismissed[text] = true;
+      clearNotice(text);
+    } }) : null;
+    shownNotices[text] = el("div", { class: "notice " + (kind || "warn") }, [text, close ? " " : null, close]);
+    banner.appendChild(shownNotices[text]);
+  }
+
+  function clearNotice(text) {
+    if (!shownNotices[text]) return;
+    shownNotices[text].remove();
+    delete shownNotices[text];
+  }
+
+  function commit(next) {
+    const saved = store.save(bundle.token, next); // merged with what another tab saved meanwhile
+    state = saved.state;
+    if (saved.ok) clearNotice(SAVE_FAILED);
+    else notice(SAVE_FAILED);
+  }
+
+  function setRater(id) {
+    if (state && id === rater) { // the same id again: keep what is in memory (a failed save left it only there)
+      state = store.refresh(bundle.token, state).state;
+      return;
+    }
+    const loaded = store.load(bundle.token, id);
+    rater = id;
+    state = loaded.state;
+    store.lastRater(bundle.token, id);
+    if (loaded.problem) notice("保存されていた進捗を読み取れませんでした（控えとして別名で残しました）。バックアップがあれば読み込んでください。");
+  }
+
+  function closePage() {
+    if (page) page.dispose();
+    page = null;
+  }
+
+  /* ---- list page ---------------------------------------------------------------------------- */
+
+  function completeCount(prefix) {
+    return Object.entries(state.events)
+      .filter(([key]) => key.startsWith(prefix))
+      .reduce((sum, [, e]) => sum + Object.values(e.ratings).filter(store.complete).length, 0);
+  }
+
+  function raterPanel() {
+    const input = el("input", { type: "text", value: rater, maxlength: 64, placeholder: "例: rater-01", "aria-label": "評価者ID" });
+    const message = el("p", { class: "hint", text: "半角英数字と - _ だけ（実名は使わないでください）。入力内容はこのブラウザーに評価者IDごとに保存されます。" });
+    const start = () => {
+      const typed = input.value.trim();
+      const id = typed.normalize("NFKC").replace(DASHES, "-").trim(); // ｒａｔｅｒ－０１ / rater−01 (IME on) is rater-01
+      if (id !== typed && store.validRater(id)) { // show the id that will be used (it names the export file)
+        input.value = id;
+        message.textContent = "全角の文字を半角に直しました（" + id + "）。このIDでよければ、もう一度「このIDで評価する」を押してください。";
+        message.className = "hint";
+        return;
+      }
+      if (!store.validRater(id)) {
+        message.textContent = "評価者IDは半角英数字と - _ だけで、英数字を1文字以上含めてください。";
+        message.className = "hint error";
+        return;
+      }
+      setRater(id);
+      showList();
+    };
+    input.addEventListener("keydown", (e) => e.key === "Enter" && start());
+    return el("section", { class: "panel" }, [
+      el("h2", { text: "評価者ID" }),
+      el("div", { class: "row" }, [input, el("button", { type: "button", text: "このIDで評価する", onclick: start })]),
+      message,
+      rater ? el("p", {}, ["現在の評価者ID: ", el("strong", { text: rater })]) : null,
+    ]);
+  }
+
+  function exampleRow() {
+    if (!bundle.example) return null;
+    return el("tr", { class: "example-row" }, [
+      el("td", { text: "評価例" }),
+      el("td", { text: "記入済みの見本（評価・書き出しの対象外）。評価を始める前に読んでください。" }),
+      el("td", {}, [el("a", { href: "#/example", class: "button", text: "見る" })]),
+    ]);
+  }
+
+  function statusText(episode) {
+    const done = completeCount(bundle.token + ":" + episode.id + ":");
+    const status = done === 0 ? "未着手" : done >= episode.items ? "完了" : "評価中";
+    return status + "（" + done + " / " + episode.items + " 項目）";
+  }
+
+  function episodeTable() {
+    const cells = {};
+    const rows = bundle.episodes.map((episode) => {
+      cells[episode.id] = el("td", { text: statusText(episode) });
+      return el("tr", {}, [
+        el("td", { text: episode.id }),
+        cells[episode.id],
+        el("td", {}, [el("a", { href: "#/ep/" + episode.id, class: "button", text: "開く" })]),
+      ]);
+    });
+    listView = { refresh: () => bundle.episodes.forEach((episode) => (cells[episode.id].textContent = statusText(episode))) };
+    return el("section", { class: "panel" }, [
+      el("h2", { text: "エピソード" }),
+      el("p", { class: "hint", text: "どの順番で評価しても構いません。評価はあとから何度でも直せます。" }),
+      el("table", { class: "list" }, [el("tr", {}, ["エピソード", "状態", ""].map((h) => el("th", { text: h }))), exampleRow(), ...rows]),
+    ]);
+  }
+
+  /* The exact text of a file, shown read-only with a copy button: for a browser that saves no download. */
+  function textPanel(title, text, hint) {
+    const area = el("textarea", { class: "export-text", readonly: true, rows: 8, "aria-label": title });
+    area.value = text;
+    const status = el("span", { class: "hint" });
+    const copyAll = () => {
+      area.focus();
+      if (typeof area.select === "function") area.select();
+      const fallback = () => {
+        let copied = false;
+        try {
+          copied = document.execCommand("copy");
+        } catch (error) {
+          copied = false;
+        }
+        status.textContent = copied ? "コピーしました。" : "自動でコピーできませんでした。選択されている文字を Ctrl+C（Mac は ⌘+C）でコピーしてください。";
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(() => (status.textContent = "コピーしました。"), fallback);
+      else fallback();
+    };
+    return el("div", { class: "text-panel" }, [
+      el("h3", { text: title }),
+      el("p", { class: "note", text: hint }),
+      area,
+      el("div", { class: "row" }, [el("button", { type: "button", class: "secondary", text: "すべてコピー", onclick: copyAll }), status]),
+    ]);
+  }
+
+  function exportPanel() {
+    const result = el("p", { class: "hint" });
+    const fallback = el("div", {});
+    const total = bundle.episodes.reduce((sum, e) => sum + e.items, 0);
+    const offerText = (title, text, hint) => {
+      ui.clear(fallback);
+      const show = el("button", { type: "button", class: "secondary", text: "テキストで表示", onclick: () => {
+        ui.clear(fallback);
+        fallback.appendChild(textPanel(title, text, hint));
+      } });
+      fallback.appendChild(el("div", { class: "row" }, [show, el("span", { class: "hint", text: "ファイルが保存されなかったときは「テキストで表示」を押してください。" })]));
+    };
+    const exportRatings = () => {
+      const text = store.exportLines(state, rubric.rubric_version, criterionOrder); // the in-memory state: works without storage
+      const count = text ? text.trim().split("\n").length : 0;
+      ui.clear(fallback);
+      if (!count) {
+        result.textContent = T.export_nothing;
+        return;
+      }
+      const name = "ratings-" + rater + "-" + bundle.name + "-" + store.isoNow().slice(0, 10) + ".jsonl";
+      ui.download(name, text, "application/x-ndjson");
+      const missing = total - count;
+      result.textContent = "評価者ID " + rater + ": " + count + " 項目を書き出しました（" + count + " 行）。" + (missing > 0 ? T.export_missing_prefix + missing + " 項目は入っていません。" : "未入力の項目はありません。") + "ファイル名: " + name + "。このファイルを担当者に送ってください。";
+      offerText("書き出した評価（" + name + " と同じ内容）", text, "ファイルが保存されなかったときは、すべてコピーして、テキストファイル（.jsonl）かメールの本文に貼り付けて担当者に送ってください。");
+    };
+    const backupProgress = () => {
+      const text = store.backup(bundle.token, state);
+      const name = "progress-" + rater + "-" + bundle.name + ".json";
+      ui.download(name, text, "application/json");
+      result.textContent = "評価者ID " + rater + " の進捗の控えを保存しました: " + name + "（担当者に送る必要はありません）。";
+      offerText("進捗の控え（" + name + " と同じ内容）", text, "ファイルが保存されなかったときは、すべてコピーしてテキストファイル（.json）に貼り付けて保存してください。");
+    };
+    const fileInput = el("input", { type: "file", accept: ".json,application/json", class: "hidden-input" });
+    fileInput.addEventListener("change", () => {
+      const file = fileInput.files && fileInput.files[0];
+      fileInput.value = ""; // the same file can be chosen again after a refusal
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        const restored = store.restore(bundle.token, String(reader.result));
+        if (restored.error) {
+          result.textContent = restored.error;
+          return;
+        }
+        const next = restored.state.rater_id;
+        const switching = next !== rater ? "現在の評価者ID（" + (rater || "なし") + "）は " + next + " に切り替わります。" : "";
+        if (!window.confirm("評価者ID " + next + " の進捗を読み込みます。" + switching + "このブラウザーにある同じIDの進捗と合わせ、同じ項目は新しいほうを残します。よろしいですか？")) return;
+        setRater(next);
+        commit(store.combine(state, restored.state)); // an old backup never overwrites newer ratings
+        showList();
+        if (switching) notice("進捗を読み込み、評価者IDを " + next + " に切り替えました。", "info");
+      };
+      reader.readAsText(file);
+    });
+    return el("section", { class: "panel" }, [
+      el("h2", { text: "書き出しと控え" }),
+      el("div", { class: "row" }, [
+        el("button", { type: "button", text: "評価を書き出す（JSONL）", onclick: exportRatings }),
+        el("button", { type: "button", class: "secondary", text: "進捗をファイルに保存", onclick: backupProgress }),
+        el("button", { type: "button", class: "secondary", text: "進捗をファイルから読み込む", onclick: () => fileInput.click() }),
+        fileInput,
+      ]),
+      result,
+      fallback,
+    ]);
+  }
+
+  function examplePanel() { // reachable before a rater id is set: the example needs none
+    return el("section", { class: "panel" }, [
+      el("h2", { text: "評価例" }),
+      el("p", {}, ["評価を始める前に、記入済みの見本を読んでください（評価者IDは不要です）。 ", el("a", { href: "#/example", class: "button", text: "評価例を見る" })]),
+    ]);
+  }
+
+  function showList() {
+    closePage();
+    listView = null;
+    ui.clear(app);
+    app.appendChild(raterPanel());
+    if (!rater) {
+      if (bundle.example) app.appendChild(examplePanel());
+      return;
+    }
+    app.appendChild(episodeTable());
+    app.appendChild(exportPanel());
+  }
+
+  /* ---- points --------------------------------------------------------------------------------- */
+
+  function clamp(value, low, high) {
+    return Math.max(low, Math.min(high, value));
+  }
+
+  /* The rule of bundle_data.current_group: the last group at or before the step (null before the first). */
+  function currentGroup(groups, step) {
+    let found = null;
+    groups.forEach((group) => {
+      if (group.step <= step) found = group;
+    });
+    return found;
+  }
+
+  /* The seek-bar row of every marker: the first row whose last marker is far enough to the left, so that
+     no marker covers another (tied points always get rows of their own). */
+  function markerRows(events, last) {
+    const gap = Math.max(1, Math.ceil(MARKER_GAP * Math.max(last, 1)));
+    const rowEnds = [];
+    const rows = {};
+    [...events].sort((a, b) => a.step - b.step).forEach((event) => {
+      let row = rowEnds.findIndex((end) => event.step - end >= gap);
+      if (row < 0) row = rowEnds.length;
+      rowEnds[row] = event.step;
+      rows[event.key] = row;
+    });
+    return rows;
+  }
+
+  /* 0 for the first point of a step, 1 for the second, ...: tied markers are drawn side by side. */
+  function tieIndex(ep, event) {
+    const group = ep.groups.find((g) => g.keys.includes(event.key));
+    return group ? group.keys.indexOf(event.key) : 0;
+  }
+
+  function aircraftOf(event) {
+    return event.target_aircraft.length === 1 ? event.target_aircraft[0] : "";
+  }
+
+  function statusOf(event) {
+    return STATUS[store.progress(state, event.key, event.criteria)];
+  }
+
+  /* The mark before a point's label: progress, or nothing on the worked example. */
+  function markOf(ep, event) {
+    return "";
+  }
+
+  /* ---- video ---------------------------------------------------------------------------------- */
+
+  /* The whole episode: frame k is shown at (k + 0.5) * dt; markers on the seek bar jump to a point. */
+  function createPlayer(ep, events, handlers) {
+    const dt = ep.step_seconds;
+    const last = ep.last_step;
+    const video = el("video", { class: "video", preload: "auto", muted: true, playsinline: true, disablepictureinpicture: true, disableremoteplayback: true });
+    const slider = el("input", { type: "range", min: 0, max: last, step: 1, value: 0, "aria-label": "再生位置" });
+    const ticks = el("div", { class: "ticks" });
+    const readout = el("span", { class: "time" });
+    const speed = el("select", { "aria-label": "再生速度" }, SPEEDS.map((s) => el("option", { value: s, text: s + " 倍", selected: s === 1 })));
+    const pauseAt = el("input", { type: "checkbox", checked: true, "aria-label": "点で一時停止" });
+    const play = el("button", { type: "button", text: "▶ 再生" });
+    let frameRequest = null;
+    let stepTimer = null;
+    let disposed = false;
+    const stepNow = () => clamp(Math.floor(video.currentTime / dt + 1e-6), 0, last);
+    const update = () => {
+      const step = stepNow();
+      slider.value = step;
+      readout.textContent = "step " + step + "（" + ui.seconds(step, dt) + " s） / 全 " + ui.seconds(last, dt) + " s";
+      const stopped = video.paused || video.ended; // at the end a video is stopped whatever the event order
+      play.textContent = stopped ? "▶ 再生" : "❚❚ 停止";
+      handlers.onStep(step, !stopped);
+      scheduleStep(); // after onStep: it may have paused or sought
+    };
+    /* A timer at the next step boundary while playing: a point is reached on its own frame even when rAF is
+       suspended or slow and only "timeupdate" (every ~250 ms, 5 steps at 4x) would report the step. */
+    function scheduleStep() {
+      if (stepTimer !== null) window.clearTimeout(stepTimer);
+      stepTimer = null;
+      if (video.paused || video.ended || disposed) return;
+      const wait = (((stepNow() + 1) * dt - video.currentTime) / (video.playbackRate || 1)) * 1000;
+      stepTimer = window.setTimeout(() => {
+        stepTimer = null;
+        update();
+      }, Math.max(wait + STEP_TIMER_SLACK_MS, STEP_TIMER_MIN_MS));
+    }
+    const seek = (step) => {
+      video.currentTime = (clamp(step, 0, last) + 0.5) * dt;
+      update();
+    };
+    const loop = () => {
+      update();
+      frameRequest = video.paused || disposed ? null : window.requestAnimationFrame(loop);
+    };
+    const rowOf = markerRows(events, last);
+    ticks.style.height = Math.max(1, ...Object.values(rowOf).map((r) => r + 1)) * TICK_ROW_PX + "px";
+    events.forEach((event) => {
+      const place = "left:" + ((event.step / Math.max(last, 1)) * 100).toFixed(3) + "%;top:" + rowOf[event.key] * TICK_ROW_PX + "px;";
+      const tick = el("button", { type: "button", class: "tick-mark", title: event.label, "aria-label": event.label, style: place + "border-top-color:" + (HE.plots.COLORS[aircraftOf(event)] || "#555") });
+      tick.addEventListener("click", () => handlers.jump(event));
+      ticks.appendChild(tick);
+    });
+    video.addEventListener("contextmenu", (e) => e.preventDefault());
+    video.addEventListener("loadedmetadata", () => seek(0));
+    video.addEventListener("seeked", update);
+    video.addEventListener("timeupdate", update);
+    video.addEventListener("play", () => {
+      if (frameRequest === null) frameRequest = window.requestAnimationFrame(loop);
+      scheduleStep();
+    });
+    video.addEventListener("pause", update);
+    video.addEventListener("ended", update);
+    video.addEventListener("error", () => notice("動画を読み込めませんでした（" + ep.id + "）。zip をすべて展開してから開いてください。"));
+    slider.addEventListener("input", () => {
+      handlers.onManual();
+      video.pause();
+      seek(Number(slider.value));
+    });
+    speed.addEventListener("change", () => {
+      video.playbackRate = Number(speed.value);
+      scheduleStep();
+    });
+    play.addEventListener("click", () => (video.paused ? video.play() : video.pause()));
+    const button = (text, delta) => el("button", { type: "button", class: "small", text: text, onclick: () => {
+      handlers.onManual();
+      video.pause();
+      seek(stepNow() + delta);
+    } });
+    const controls = el("div", { class: "controls" }, [
+      button("−1秒", -SECONDS_STEP),
+      button("−1 step", -1),
+      play,
+      button("+1 step", 1),
+      button("+1秒", SECONDS_STEP),
+      speed,
+      el("label", { class: "check" }, [pauseAt, "点で一時停止"]),
+    ]);
+    video.src = ep.video;
+    const node = el("div", { class: "player" }, [el("div", { class: "video-box" }, [video]), el("div", { class: "seek" }, [slider, ticks]), controls, readout]);
+    return {
+      node: node,
+      pausesAtPoints: () => pauseAt.checked,
+      seek: (step) => {
+        video.pause();
+        seek(step);
+      },
+      pause: () => video.pause(),
+      play: () => video.play(),
+      dispose: () => {
+        disposed = true;
+        scheduleStep(); // clears the step timer
+        video.pause();
+        video.removeAttribute("src");
+        video.load();
+      },
+    };
+  }
+
+  /* ---- material ------------------------------------------------------------------------------ */
+
+  function block(title, children) {
+    return el("section", { class: "block" }, [el("h3", { text: title }), ...children]);
+  }
+
+  function quotedList(items) {
+    if (!items.length) return el("p", { class: "none", text: "なし" });
+    return el("ul", {}, items.map((text) => el("li", { class: "quoted", text: text })));
+  }
+
+  function timelineList(items, dt) {
+    if (!items.length) return el("p", { class: "none", text: "なし" });
+    const processing = (item) => ("processing_s" in item ? "、processing_s " + (item.processing_s === null ? "なし" : item.processing_s) : "");
+    return el("ul", {}, items.map((item) => el("li", {}, [
+      "step " + item.step + "（" + ui.seconds(item.step, dt) + " s）: " + ui.kindsLabel(item.kinds) + processing(item),
+      item.current ? el("strong", { text: T.current_mark }) : null,
+    ])));
+  }
+
+  function futureText(event, dt) {
+    const f = event.future;
+    if (!f) return T.followup_none;
+    if (f.last_step <= event.step) return T.followup_empty;
+    return "step " + (event.step + 1) + "–" + f.last_step + "（" + ui.seconds(event.step + 1, dt) + "–" + ui.seconds(f.last_step, dt) + " s）。終わる理由: " + ui.cutLabel(f.cut) + "。グラフの青い帯です。";
+  }
+
+  /* The target's name, and its aircraft when the name does not already give them (a team). */
+  function targetLine(event) {
+    const missing = event.target_aircraft.filter((id) => !event.target.includes(id));
+    return [T.target_prefix, el("strong", { text: event.target }), missing.length ? T.aircraft_open + missing.join(", ") + "）" : null];
+  }
+
+  /* A block the bundle never fills (no alarm or question anywhere) is left out, unless this point has one. */
+  function shown(name, has) {
+    return has || Boolean(bundle.material && bundle.material[name]);
+  }
+
+  /* A closed-by-default box: the default view is the video, 指示 and 意図翻訳文 (plus 前回の意図翻訳文 at a
+     change point); the rest of the record stays one click away. */
+  function more(label, children) {
+    return el("details", { class: "more" }, [el("summary", { text: label }), ...children]);
+  }
+
+  function material(ep, event) {
+    const dt = ep.step_seconds;
+    const intent = event.output.intent ? el("p", { class: "quoted intent", text: event.output.intent }) : el("p", { class: "none", text: "（空）" });
+    const details = [
+      block(term("own_aircraft") + "と時刻", [
+        el("p", {}, targetLine(event)),
+        el("p", { text: "時刻 t = step " + event.step + "（" + ui.seconds(event.step, dt) + " s）　種類: " + ui.kindsLabel(event.kinds) }),
+        el("p", { class: "hint", text: T.recent_prefix + event.window_start + "–" + event.step + "（" + ui.seconds(event.window_start, dt) + "–" + ui.seconds(event.step, dt) + " s）。グラフの黄色の帯です。" }),
+        el("p", { class: "future-range" }, [el("strong", { text: T.followup_prefix }), futureText(event, dt)]),
+        ...HE.summary.boxes(ep, event),
+      ]),
+      shown("alarms", event.alarms.length > 0) ? block(T.block_alarms, [event.alarms.length ? el("ul", {}, event.alarms.map((a) => el("li", {}, ["step " + a.step + ": ", el("span", { class: "quoted", text: a.text })]))) : el("p", { class: "none", text: "なし" })]) : null,
+      shown("question", Boolean(event.question)) ? block("人からの質問", [event.question ? el("p", {}, ["step " + event.question.step + ": ", el("span", { class: "quoted", text: event.question.text })]) : el("p", { class: "none", text: "なし" })]) : null,
+      block(T.block_history, [timelineList(event.timeline, dt)]),
+      event.future && event.future.later.length ? block(T.block_later, [timelineList(event.future.later, dt)]) : null,
+    ];
+    return [
+      block(T.block_instructions, [event.instructions.length ? el("ul", {}, event.instructions.map((i) => el("li", {}, [i.target + T.addressed_to, el("span", { class: "quoted", text: i.text })]))) : el("p", { class: "none", text: "なし" })]),
+      block(T.block_previous, event.previous ? [
+        el("p", { class: "quoted", text: event.previous.intent }),
+        event.previous.evidence.length ? more(T.evidence, [quotedList(event.previous.evidence)]) : null,
+      ] : [el("p", { class: "none", text: T.previous_none })]),
+      block(T.block_output, [el("h4", { text: T.intent }), intent, el("h4", { text: T.evidence }), quotedList(event.output.evidence)]),
+      more("詳しい記録（時刻・まとめ・警報・履歴）", details),
+    ];
+  }
+
+  /* ---- criteria form ------------------------------------------------------------------------- */
+
+  function criterionCard(event, cid, onChange, example, onFocus, onBlur) {
+    const c = criteria[cid];
+    const rating = (example ? example.ratings[event.key] : store.ratingsOf(state, event.key))[cid] || {};
+    const name = "j-" + event.key + "-" + cid;
+    const values = [...rubric.scale.values, "cannot_judge", ...(c.conditional ? ["not_applicable"] : [])]; // levels 1 -> 5: check from 1 upward
+    const status = el("span", { class: "status" });
+    const textarea = el("textarea", { rows: 3, readonly: Boolean(example), placeholder: T.rationale_placeholder, "aria-label": "基準 " + NUMBERS[cid] + T.rationale_aria_suffix });
+    textarea.value = rating.rationale || "";
+    const radios = values.map((value) => HE.criteria.answerOption(c, value, el("input", { type: "radio", name: name, value: value, checked: rating.judgement === value, disabled: Boolean(example) })));
+    const selected = () => {
+      const found = radios.map((label) => label.firstChild).find((input) => input.checked);
+      return found ? found.value : "";
+    };
+    const refresh = () => {
+      const done = store.complete({ judgement: selected(), rationale: textarea.value });
+      status.textContent = example ? "評価例" : done ? "入力済み" : T.card_todo;
+      status.className = "status " + (example || done ? "ok" : "todo");
+    };
+    const save = () => {
+      commit(store.withRating(state, event.key, cid, selected(), textarea.value));
+      refresh();
+      onChange();
+    };
+    if (!example) { // the worked example is read-only: nothing is saved
+      radios.forEach((label) => label.firstChild.addEventListener("change", save));
+      textarea.addEventListener("input", save);
+    }
+    [textarea, ...radios.map((label) => label.firstChild)].forEach((field) => {
+      field.addEventListener("focus", onFocus); // pause to write
+      field.addEventListener("blur", onBlur); // then show what another tab saved meanwhile
+    });
+    refresh();
+    const usesFuture = event.future_criteria.includes(cid);
+    const levels = radios.slice(0, rubric.scale.values.length);
+    const others = radios.slice(rubric.scale.values.length);
+    return el("article", { class: "criterion" + (usesFuture ? " uses-future" : "") + (example ? " example" : "") }, [
+      el("header", {}, [
+        el("strong", { text: "基準 " + NUMBERS[cid] }),
+        el("span", { class: "criterion-title", text: c.title }),
+        usesFuture ? el("span", { class: "badge", text: T.uses_followup }) : null,
+        c.conditional ? el("span", { class: "flags", text: T.conditional_flag }) : null,
+        status,
+      ]),
+      el("p", { class: "question", text: c.question }),
+      el("div", { class: "choices", role: "radiogroup", "aria-label": "基準 " + NUMBERS[cid] }, [
+        el("div", { class: "level-options" }, levels),
+        el("div", { class: "other-answers" }, others),
+      ]),
+      textarea,
+      HE.criteria.rulingsBox(c),
+      el("p", { class: "reference" }, [el("code", { class: "criterion-id", text: c.id })]),
+    ]);
+  }
+
+  function pointPanel(ep, event, onChange, actions) {
+    const example = ep.example || null;
+    const remaining = el("p", { class: "hint" });
+    const refresh = () => {
+      const missing = example ? 0 : event.criteria.filter((id) => !store.complete(store.ratingsOf(state, event.key)[id])).length;
+      if (example) remaining.textContent = "評価例: " + event.criteria.length + " 項目すべてが記入済みです（編集できません）。";
+      else remaining.textContent = missing > 0 ? T.point_missing_prefix + missing + " / " + event.criteria.length : "この点の " + event.criteria.length + " 項目はすべて入力済みです（あとから直せます）。";
+      onChange();
+    };
+    const cards = event.criteria.map((cid) => criterionCard(event, cid, refresh, example, actions.onFocus, actions.onBlur));
+    const note = example && example.notes[event.key];
+    const hasFuture = Boolean(event.future && event.future.last_step > event.step);
+    const hasRecent = event.step > 0;
+    refresh();
+    return el("div", { class: "point" }, [
+      el("h2", { text: event.label }),
+      el("div", { class: "row point-actions" }, [
+        el("button", { type: "button", class: "secondary small", text: "この点の時刻へ", onclick: actions.toPoint }),
+        hasRecent ? el("button", { type: "button", class: "secondary small", text: term("replay_recent"), title: wording.terms.replay_recent.definition, onclick: actions.playRecent }) : null,
+        hasFuture ? el("button", { type: "button", class: "secondary small", text: T.play_followup, title: T.play_followup_hint, onclick: actions.playFuture }) : null,
+      ]),
+      hasRecent || hasFuture ? el("p", { class: "hint", text: [hasRecent ? wording.terms.replay_recent.definition : null, hasFuture ? T.play_followup_hint : null].filter(Boolean).join(" ") }) : null,
+      note ? el("div", { class: "notice info example-note" }, [el("strong", { text: "評価例のメモ: " }), note]) : null,
+      ...material(ep, event),
+      el("h3", { class: "criteria-title", text: "評価基準（" + event.criteria.length + " 項目）" }),
+      HE.criteria.howToBox(),
+      remaining,
+      ...cards,
+    ]);
+  }
+
+  /* ---- episode page -------------------------------------------------------------------------- */
+
+  function renderEpisode(ep) {
+    closePage();
+    ui.clear(app);
+    const byKey = Object.fromEntries(ep.events.map((e) => [e.key, e]));
+    const total = ep.events.reduce((sum, e) => sum + e.criteria.length, 0);
+    const overall = el("span", { class: "progress" });
+    const chips = el("div", { class: "chips" });
+    const panel = el("div", { class: "panel-body" });
+    const tabs = el("div", { class: "tabs", role: "tablist" });
+    const content = el("div", {}); // replaced per point; the rule and the tabs stay (a clicked tab keeps the focus)
+    
+    panel.appendChild(tabs);
+    panel.appendChild(content);
+    const plotBox = el("div", { class: "plots" });
+    const range = el("select", { "aria-label": "グラフの範囲" }, [["all", "エピソード全体"], ["around", "この点の周辺"]].map(([v, t]) => el("option", { value: v, text: t })));
+    const shown = { group: null, key: null, step: -1, selected: {} }; // selected: group step -> chosen tab
+    const range_play = { key: null, until: null }; // a range play (recent record or follow-up range): the panel holds this point until `until`
+    let pauseFrom = null; // after a range: the next pause counts from where it stopped, not from the shown point
+    let stale = false; // another tab changed ratings while a field of this panel had the focus
+    const chipOf = {};
+    let tabOf = {};
+    let plots = null;
+
+    const styleOf = (event) => "border-color:" + (HE.plots.COLORS[aircraftOf(event)] || "#555");
+    const paint = (button, event, current) => { // in place: focus stays on the button a rater clicked
+      button.textContent = markOf(ep, event) + event.label;
+      button.className = button.className.split(" ")[0] + (current ? " current" : "");
+      button.setAttribute("title", event.label);
+    };
+    ep.events.forEach((event) => {
+      const chip = el("button", { type: "button", class: "chip", style: styleOf(event) });
+      chip.addEventListener("click", () => jump(event));
+      chipOf[event.key] = chip;
+      chips.appendChild(chip);
+    });
+    const updateProgress = () => {
+      overall.textContent = ep.events.length + " 評価点";
+      ep.events.forEach((event) => paint(chipOf[event.key], event, event.key === shown.key));
+      Object.entries(tabOf).forEach(([k, tab]) => {
+        paint(tab, byKey[k], k === shown.key);
+        tab.setAttribute("aria-selected", String(k === shown.key));
+      });
+    };
+    const buildTabs = (group) => {
+      ui.clear(tabs);
+      tabOf = {};
+      (group && group.keys.length > 1 ? group.keys : []).forEach((k) => {
+        const tab = el("button", { type: "button", role: "tab", class: "tab", style: styleOf(byKey[k]) });
+        tab.addEventListener("click", () => {
+          if (range_play.key !== null) { // the range belongs to the point it was started on
+            endRangePlay();
+            player.pause();
+          }
+          showPoint(shown.group, k);
+        });
+        tabOf[k] = tab;
+        tabs.appendChild(tab);
+      });
+    };
+    const drawPlots = () => {
+      const event = byKey[shown.key];
+      const points = ep.events.map((e) => ({ step: e.step, aircraft: aircraftOf(e), label: e.label, offset: tieIndex(ep, e) * TIE_OFFSET_PX }));
+      const view = { last: ep.last_step, t: event ? event.step : 0, windowStart: event ? event.window_start : 0, futureLast: event && event.future ? event.future.last_step : null, points: points, dt: ep.step_seconds, range: range.value };
+      plots = HE.plots.render(plotBox, ep.series, view, { seek: (step) => { endRangePlay(); player.seek(step); } });
+      plots.setCursor(Math.max(shown.step, 0));
+    };
+    const endRangePlay = () => {
+      range_play.key = null;
+      range_play.until = null;
+      pauseFrom = null;
+    };
+    const showPoint = (group, key) => {
+      const sameGroup = group === shown.group;
+      shown.group = group;
+      const remembered = group ? shown.selected[group.step] : null;
+      shown.key = group && group.keys.includes(key) ? key : group && group.keys.includes(remembered) ? remembered : group ? group.keys[0] : null;
+      if (group) shown.selected[group.step] = shown.key;
+      if (!sameGroup) buildTabs(group);
+      ui.clear(content);
+      if (!group) {
+        content.appendChild(el("p", { class: "none", text: "この時刻より前に評価する点はありません。" }));
+      } else {
+        const event = byKey[shown.key];
+        const onBlur = () => setTimeout(() => { // after the focus has moved: a field of the panel may have it again
+          if (stale && !typingInPanel()) {
+            stale = false;
+            showPoint(shown.group, shown.key);
+          }
+        }, 0);
+        const actions = { toPoint: () => jump(event), playFuture: () => playFuture(event), playRecent: () => playRecent(event), onFocus: () => player.pause(), onBlur: onBlur };
+        content.appendChild(comparisonPanel(ep, event));
+        const index = ep.groups.indexOf(group);
+        content.appendChild(el("div", { class: "row nav" }, [
+          index > 0 ? el("button", { type: "button", class: "secondary", text: "← 前の点", onclick: () => jump(byKey[ep.groups[index - 1].keys[0]]) }) : null,
+          index < ep.groups.length - 1 ? el("button", { type: "button", class: "secondary", text: "次の点 →", onclick: () => jump(byKey[ep.groups[index + 1].keys[0]]) }) : null,
+        ]));
+      }
+      updateProgress();
+      drawPlots();
+    };
+    const jump = (event) => {
+      endRangePlay();
+      showPoint(ep.groups.find((g) => g.keys.includes(event.key)), event.key); // first, so the seek finds it shown
+      player.seek(event.step);
+    };
+    const playFuture = (event) => {
+      jump(event); // to t, this point shown
+      range_play.key = event.key;
+      range_play.until = event.future.last_step;
+      player.play();
+    };
+    const playRecent = (event) => { // the recent record (window_start .. t, the yellow band), the panel held on this point
+      endRangePlay();
+      showPoint(ep.groups.find((g) => g.keys.includes(event.key)), event.key);
+      range_play.key = event.key; // before the seek: its own update must not switch the panel to an earlier point
+      range_play.until = event.step;
+      player.seek(event.window_start); // the yellow band's first step: max(0, t − 59)
+      player.play();
+    };
+    const typingInPanel = () => { // a field of the form has the focus: the panel must not change under it
+      const active = document.activeElement;
+      return Boolean(active) && panel.contains(active) && /^(TEXTAREA|INPUT|SELECT)$/.test(active.tagName || "");
+    };
+    const onStep = (step, playing) => {
+      if (step === shown.step) return; // nothing changed within this frame's step
+      shown.step = step;
+      if (plots) plots.setCursor(step);
+      if (range_play.key !== null) { // the panel stays on this point; no pause at other points
+        if (step >= range_play.until) {
+          const until = range_play.until;
+          endRangePlay();
+          pauseFrom = until; // ▶ then continues forward; points before `until` are not gone back to
+          shown.step = until; // the seek's own update must not move the panel away from this point
+          if (plots) plots.setCursor(until);
+          player.seek(until); // pauses at the range's last frame
+        }
+        return;
+      }
+      const group = currentGroup(ep.groups, step);
+      if (group === shown.group) return;
+      if (playing && typingInPanel()) return; // never switch while the rater is writing
+      const base = shown.group ? shown.group.step : -1; // -1: nothing shown yet, the first point may be after 0 s
+      const from = pauseFrom !== null ? Math.max(base, pauseFrom) : base;
+      pauseFrom = null;
+      if (playing && group && group.step > from && player.pausesAtPoints()) {
+        const first = ep.groups.find((g) => g.step > from); // the first point crossed, not the last
+        shown.step = -1; // so the seek's own update (paused now) shows the point
+        player.seek(first.step);
+        return;
+      }
+      showPoint(group, null);
+    };
+    const player = createPlayer(ep, ep.events, { onStep: onStep, jump: jump, onManual: endRangePlay });
+    range.addEventListener("change", drawPlots);
+    const back = null;
+    app.appendChild(el("div", { class: "row" }, [back, el("h2", { text: ep.example ? "評価例" : "エピソード " + ep.id }), overall]));
+    if (ep.example) app.appendChild(el("div", { class: "notice example-banner", text: EXAMPLE_BANNER })); // page-level, not the global banner
+    if (ep.placeholder) app.appendChild(el("div", { class: "notice info", text: "このエピソードの意図翻訳文は画面確認用の仮のもの（[PLACEHOLDER]）です。実際の意図翻訳文ではありません。" }));
+    const left = el("div", { class: "left" }, [
+      player.node,
+      el("div", { class: "chips-box" }, [el("span", { class: "hint", text: "評価する点（押すとその時刻へ移動）: " }), chips]),
+      more("グラフ", [
+        el("div", { class: "row" }, [el("span", { class: "hint", text: "グラフ: " }), range, el("span", { class: "hint", text: "グラフを押すとその step に移動します。" })]),
+        plotBox,
+      ]),
+    ]);
+    app.appendChild(el("div", { class: "episode-grid" }, [left, el("div", { class: "right" }, [panel])]));
+    showPoint(currentGroup(ep.groups, 0), null);
+    page = {
+      dispose: player.dispose,
+      refresh: () => { // another tab saved: never re-render under a field being written; refresh on its blur
+        if (!typingInPanel()) return showPoint(shown.group, shown.key);
+        stale = true;
+        updateProgress();
+      },
+    };
+    window.scrollTo(0, 0);
+  }
+
+  function openEpisode(id, route) {
+    const known = bundle.episodes.some((e) => e.id === id) || (bundle.example && bundle.example.id === id);
+    if (!known) return showList();
+    const ready = window.HE_EPISODES && window.HE_EPISODES[id];
+    const load = ready ? Promise.resolve() : ui.loadScript("data/" + id + ".js");
+    return load.then(() => {
+      if (window.location.hash === route) renderEpisode(window.HE_EPISODES[id]); // the route may have moved on
+    }).catch((error) => {
+      if (window.location.hash !== route) return; // a failure of a route already left
+      notice(error.message);
+      showList();
+    });
+  }
+
+  /* The saved state and the remembered rater id, read once, on the first rated route. */
+  function prepareStorage() {
+    if (storageReady) return;
+    storageReady = true;
+    if (!store.available()) notice("このブラウザーでは自動保存が使えません。「評価を書き出す」か「進捗をファイルに保存」でこまめに控えを取ってください。");
+    if (store.earlierVersions(bundle.token, bundle.name).length) notice(EARLIER_VERSION, "warn", true);
+    const remembered = store.lastRater(bundle.token);
+    if (store.validRater(remembered)) setRater(remembered);
+    window.addEventListener("storage", (event) => { // another tab of this bundle saved: take its ratings in
+      if (!rater || !event.key || !store.isOwnKey(bundle.token, rater, event.key)) return;
+      const pulled = store.refresh(bundle.token, state);
+      if (pulled.ahead) commit(pulled.state); // the other tab's write lacked an edit of this tab: write it back
+      else state = pulled.state;
+      if (page && page.refresh) page.refresh();
+      else if (listView) listView.refresh(); // in place: a rater id being typed and the export text stay
+    });
+  }
+
+  function route() {
+    const hash = window.location.hash;
+    const id = hash.slice(5);
+    if (!bundle.episodes.some(e=>e.id===id)) { location.replace('#/ep/E01'); return; }
+    document.querySelectorAll('.episode-links a').forEach(a=>a.setAttribute('aria-current',a.hash===hash?'page':'false'));
+    return openEpisode(id,hash);
+  }
+
+  function start() {
+    document.title = "評価点別の採点比較";
+    if (bundle.placeholder) notice("このバンドルには画面確認用の仮の意図翻訳文（[PLACEHOLDER]）が含まれます。", "info");
+    window.addEventListener("hashchange", route);
+    route();
+  }
+
+  start();
+})();
+</script>
+</body>
+</html>
