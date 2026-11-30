@@ -1,0 +1,13 @@
+{
+  "round": 1,
+  "model": "gpt-6.2-astra",
+  "source_model": "gpt-5.6-terra",
+  "source_config": "/Users/cls-lab/Git/Matsuo/mtd-rl-xavier/configs/evaluation/judge.yaml",
+  "config_sha256": "d886a249af8538aa54db00da0ab23cca6fce57bfde0c70f76d3fdee4a7f232a2",
+  "translations_sha256": "fc8da2d63d0d6c259216b3d028d97a81111323eabfe8dbba16e72644a6777820",
+  "responses_sha256": "a9e475978bb6364bdd32dbc57e39a95567d89efd296259cf1179786b33ddc699",
+  "requests": 12,
+  "criteria_per_request": 23,
+  "scope": "Japanese gpt-5.6-terra n+30 narratives, six intervals, A0100 and A0200; all recorded steps",
+  "limitation": "Xavier pilot-5 criteria assume start/change/request at a point; Experiment 20 is retrospective over an interval."
+}

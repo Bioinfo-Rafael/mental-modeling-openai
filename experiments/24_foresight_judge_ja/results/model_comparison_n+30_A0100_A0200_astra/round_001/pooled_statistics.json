@@ -1,0 +1,653 @@
+{
+  "std_ddof": 1,
+  "cases": [
+    [
+      46,
+      "A0100"
+    ],
+    [
+      46,
+      "A0200"
+    ],
+    [
+      49,
+      "A0100"
+    ],
+    [
+      49,
+      "A0200"
+    ],
+    [
+      83,
+      "A0100"
+    ],
+    [
+      83,
+      "A0200"
+    ],
+    [
+      95,
+      "A0100"
+    ],
+    [
+      95,
+      "A0200"
+    ],
+    [
+      143,
+      "A0100"
+    ],
+    [
+      143,
+      "A0200"
+    ],
+    [
+      243,
+      "A0100"
+    ],
+    [
+      243,
+      "A0200"
+    ]
+  ],
+  "rows": [
+    {
+      "criterion_id": "elements.what_now",
+      "models": {
+        "sol": {
+          "mean": 5,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": 5,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": 5,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        }
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n_models": 3
+    },
+    {
+      "criterion_id": "elements.why",
+      "models": {
+        "sol": {
+          "mean": 4.75,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": 4.666666666666667,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": 4.583333333333333,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        }
+      },
+      "mean": 4.666666666666667,
+      "std": 0.08333333333333348,
+      "n_models": 3
+    },
+    {
+      "criterion_id": "elements.target",
+      "models": {
+        "sol": {
+          "mean": 3.3333333333333335,
+          "n": 6,
+          "cannot_judge": 0,
+          "not_applicable": 6
+        },
+        "terra": {
+          "mean": 3.1666666666666665,
+          "n": 6,
+          "cannot_judge": 0,
+          "not_applicable": 6
+        },
+        "luna": {
+          "mean": 3.7777777777777777,
+          "n": 9,
+          "cannot_judge": 0,
+          "not_applicable": 3
+        }
+      },
+      "mean": 3.425925925925926,
+      "std": 0.3159022612820737,
+      "n_models": 3
+    },
+    {
+      "criterion_id": "elements.wingman_role",
+      "models": {
+        "sol": {
+          "mean": 1,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": 1.5833333333333333,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": 1.5,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        }
+      },
+      "mean": 1.3611111111111112,
+      "std": 0.3154949081000152,
+      "n_models": 3
+    },
+    {
+      "criterion_id": "elements.instruction_relation",
+      "models": {
+        "sol": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 0,
+          "not_applicable": 12
+        },
+        "terra": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 0,
+          "not_applicable": 12
+        },
+        "luna": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 0,
+          "not_applicable": 12
+        }
+      },
+      "mean": null,
+      "std": null,
+      "n_models": 0
+    },
+    {
+      "criterion_id": "elements.priority",
+      "models": {
+        "sol": {
+          "mean": 2.875,
+          "n": 8,
+          "cannot_judge": 0,
+          "not_applicable": 4
+        },
+        "terra": {
+          "mean": 3.5,
+          "n": 8,
+          "cannot_judge": 0,
+          "not_applicable": 4
+        },
+        "luna": {
+          "mean": 2.5,
+          "n": 8,
+          "cannot_judge": 0,
+          "not_applicable": 4
+        }
+      },
+      "mean": 2.9583333333333335,
+      "std": 0.5051814855409226,
+      "n_models": 3
+    },
+    {
+      "criterion_id": "correctness.start_plan",
+      "models": {
+        "sol": {
+          "mean": 3.5,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": 3.25,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": 3.6666666666666665,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        }
+      },
+      "mean": 3.4722222222222223,
+      "std": 0.20971762320196521,
+      "n_models": 3
+    },
+    {
+      "criterion_id": "correctness.start_future",
+      "models": {
+        "sol": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        }
+      },
+      "mean": null,
+      "std": null,
+      "n_models": 0
+    },
+    {
+      "criterion_id": "contribution.intent_gap",
+      "models": {
+        "sol": {
+          "mean": 2.5,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": 2.3333333333333335,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": 2.25,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        }
+      },
+      "mean": 2.361111111111111,
+      "std": 0.12729376930432887,
+      "n_models": 3
+    },
+    {
+      "criterion_id": "contribution.next_plan",
+      "models": {
+        "sol": {
+          "mean": 2.75,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": 3.1666666666666665,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": 2.5833333333333335,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        }
+      },
+      "mean": 2.8333333333333335,
+      "std": 0.3004626062886656,
+      "n_models": 3
+    },
+    {
+      "criterion_id": "contribution.delegation",
+      "models": {
+        "sol": {
+          "mean": 2.25,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": 2,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": 2,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        }
+      },
+      "mean": 2.0833333333333335,
+      "std": 0.14433756729740643,
+      "n_models": 3
+    },
+    {
+      "criterion_id": "correctness.change_cause",
+      "models": {
+        "sol": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        }
+      },
+      "mean": null,
+      "std": null,
+      "n_models": 0
+    },
+    {
+      "criterion_id": "correctness.change_delta",
+      "models": {
+        "sol": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 0,
+          "not_applicable": 12
+        },
+        "terra": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 0,
+          "not_applicable": 12
+        },
+        "luna": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 0,
+          "not_applicable": 12
+        }
+      },
+      "mean": null,
+      "std": null,
+      "n_models": 0
+    },
+    {
+      "criterion_id": "correctness.change_future",
+      "models": {
+        "sol": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        }
+      },
+      "mean": null,
+      "std": null,
+      "n_models": 0
+    },
+    {
+      "criterion_id": "timing.change_in_time",
+      "models": {
+        "sol": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        }
+      },
+      "mean": null,
+      "std": null,
+      "n_models": 0
+    },
+    {
+      "criterion_id": "contribution.change_reason",
+      "models": {
+        "sol": {
+          "mean": 2.1,
+          "n": 10,
+          "cannot_judge": 2,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": 2.2,
+          "n": 10,
+          "cannot_judge": 2,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": 2.1666666666666665,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        }
+      },
+      "mean": 2.1555555555555554,
+      "std": 0.05091750772173157,
+      "n_models": 3
+    },
+    {
+      "criterion_id": "contribution.instruction_reflected",
+      "models": {
+        "sol": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        }
+      },
+      "mean": null,
+      "std": null,
+      "n_models": 0
+    },
+    {
+      "criterion_id": "correctness.question_granularity",
+      "models": {
+        "sol": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        }
+      },
+      "mean": null,
+      "std": null,
+      "n_models": 0
+    },
+    {
+      "criterion_id": "correctness.records_to_t",
+      "models": {
+        "sol": {
+          "mean": 3.8333333333333335,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": 3.1818181818181817,
+          "n": 11,
+          "cannot_judge": 1,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": 3.9166666666666665,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        }
+      },
+      "mean": 3.643939393939394,
+      "std": 0.4023718704511971,
+      "n_models": 3
+    },
+    {
+      "criterion_id": "correctness.unknown_not_asserted",
+      "models": {
+        "sol": {
+          "mean": 3.5833333333333335,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": 3.5,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": 4,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        }
+      },
+      "mean": 3.6944444444444446,
+      "std": 0.26787918780535985,
+      "n_models": 3
+    },
+    {
+      "criterion_id": "correctness.consistent_with_latest",
+      "models": {
+        "sol": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 0,
+          "not_applicable": 12
+        },
+        "terra": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 0,
+          "not_applicable": 12
+        },
+        "luna": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 0,
+          "not_applicable": 12
+        }
+      },
+      "mean": null,
+      "std": null,
+      "n_models": 0
+    },
+    {
+      "criterion_id": "timing.request_in_time",
+      "models": {
+        "sol": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        }
+      },
+      "mean": null,
+      "std": null,
+      "n_models": 0
+    },
+    {
+      "criterion_id": "contribution.question_resolved",
+      "models": {
+        "sol": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": null,
+          "n": 0,
+          "cannot_judge": 12,
+          "not_applicable": 0
+        }
+      },
+      "mean": null,
+      "std": null,
+      "n_models": 0
+    }
+  ]
+}

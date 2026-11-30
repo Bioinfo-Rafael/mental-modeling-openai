@@ -1,0 +1,20 @@
+{
+  "round": 2,
+  "model": "gpt-6.1-sol",
+  "source_model": "gpt-5.6-luna",
+  "source_config": "/Users/cls-lab/Git/Matsuo/mental-modeling-openai/experiments/24_foresight_judge_ja/configs/working_judge.yaml",
+  "config_sha256": "80884dd95dc4431b7502b3e625ec5fab55ed328ff1813b328e15eb9f1d6a7e1b",
+  "translations_sha256": "fc8da2d63d0d6c259216b3d028d97a81111323eabfe8dbba16e72644a6777820",
+  "responses_sha256": "a9e475978bb6364bdd32dbc57e39a95567d89efd296259cf1179786b33ddc699",
+  "requests": 12,
+  "criteria_per_request": 3,
+  "scope": "Japanese gpt-5.6-luna n+30 narratives, six intervals, A0100 and A0200; narrative only",
+  "limitation": "Descriptive specificity and internal coherence. Scores do not establish agreement with a trajectory or an actual intention. Change reason is conditional on a stated transition.",
+  "rubric_version": "ja-interval-text-v2",
+  "criterion_ids": [
+    "elements.what_now",
+    "elements.why",
+    "contribution.change_reason"
+  ],
+  "preview_sha256": "7f6f60464656b024cf77d26617c76dcb4252534273bf7b5b62d78971b9b8405e"
+}

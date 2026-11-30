@@ -1,0 +1,136 @@
+{
+  "round": 2,
+  "rubric_version": "ja-interval-text-v2",
+  "judge_model": "gpt-6.1-sol",
+  "std_ddof": 1,
+  "cases": [
+    [
+      46,
+      "A0100"
+    ],
+    [
+      46,
+      "A0200"
+    ],
+    [
+      49,
+      "A0100"
+    ],
+    [
+      49,
+      "A0200"
+    ],
+    [
+      83,
+      "A0100"
+    ],
+    [
+      83,
+      "A0200"
+    ],
+    [
+      95,
+      "A0100"
+    ],
+    [
+      95,
+      "A0200"
+    ],
+    [
+      143,
+      "A0100"
+    ],
+    [
+      143,
+      "A0200"
+    ],
+    [
+      243,
+      "A0100"
+    ],
+    [
+      243,
+      "A0200"
+    ]
+  ],
+  "rows": [
+    {
+      "criterion_id": "elements.what_now",
+      "models": {
+        "sol": {
+          "mean": 4.666666666666667,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": 4.333333333333333,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": 4.333333333333333,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        }
+      },
+      "mean": 4.444444444444445,
+      "std": 0.1924500897298756,
+      "n_models": 3
+    },
+    {
+      "criterion_id": "elements.why",
+      "models": {
+        "sol": {
+          "mean": 4.916666666666667,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "terra": {
+          "mean": 4.416666666666667,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        },
+        "luna": {
+          "mean": 3.9166666666666665,
+          "n": 12,
+          "cannot_judge": 0,
+          "not_applicable": 0
+        }
+      },
+      "mean": 4.416666666666667,
+      "std": 0.5000000000000002,
+      "n_models": 3
+    },
+    {
+      "criterion_id": "contribution.change_reason",
+      "models": {
+        "sol": {
+          "mean": 4,
+          "n": 1,
+          "cannot_judge": 0,
+          "not_applicable": 11
+        },
+        "terra": {
+          "mean": 4,
+          "n": 1,
+          "cannot_judge": 0,
+          "not_applicable": 11
+        },
+        "luna": {
+          "mean": 4,
+          "n": 2,
+          "cannot_judge": 0,
+          "not_applicable": 10
+        }
+      },
+      "mean": 4,
+      "std": 0.0,
+      "n_models": 3
+    }
+  ]
+}

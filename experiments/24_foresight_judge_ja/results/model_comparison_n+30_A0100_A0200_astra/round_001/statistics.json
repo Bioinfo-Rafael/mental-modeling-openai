@@ -1,0 +1,3593 @@
+{
+  "std_ddof": 1,
+  "rows": [
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.what_now",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.why",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.target",
+      "judgements": {
+        "sol": "1",
+        "terra": "4",
+        "luna": "4"
+      },
+      "mean": 3,
+      "std": 1.7320508075688772,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.wingman_role",
+      "judgements": {
+        "sol": "1",
+        "terra": "1",
+        "luna": "4"
+      },
+      "mean": 2,
+      "std": 1.7320508075688772,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.instruction_relation",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.priority",
+      "judgements": {
+        "sol": "4",
+        "terra": "3",
+        "luna": "4"
+      },
+      "mean": 3.6666666666666665,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.start_plan",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.start_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.intent_gap",
+      "judgements": {
+        "sol": "3",
+        "terra": "5",
+        "luna": "3"
+      },
+      "mean": 3.6666666666666665,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.next_plan",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "5"
+      },
+      "mean": 3.6666666666666665,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.delegation",
+      "judgements": {
+        "sol": "2",
+        "terra": "3",
+        "luna": "3"
+      },
+      "mean": 2.6666666666666665,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.change_cause",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.change_delta",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.change_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "timing.change_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.change_reason",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "3"
+      },
+      "mean": 3,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.instruction_reflected",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.question_granularity",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.records_to_t",
+      "judgements": {
+        "sol": "5",
+        "terra": "cannot_judge",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 2
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.unknown_not_asserted",
+      "judgements": {
+        "sol": "4",
+        "terra": "3",
+        "luna": "4"
+      },
+      "mean": 3.6666666666666665,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.consistent_with_latest",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "timing.request_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.question_resolved",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.what_now",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.why",
+      "judgements": {
+        "sol": "4",
+        "terra": "4",
+        "luna": "4"
+      },
+      "mean": 4,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.target",
+      "judgements": {
+        "sol": "4",
+        "terra": "4",
+        "luna": "4"
+      },
+      "mean": 4,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.wingman_role",
+      "judgements": {
+        "sol": "1",
+        "terra": "1",
+        "luna": "4"
+      },
+      "mean": 2,
+      "std": 1.7320508075688772,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.instruction_relation",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.priority",
+      "judgements": {
+        "sol": "4",
+        "terra": "4",
+        "luna": "4"
+      },
+      "mean": 4,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.start_plan",
+      "judgements": {
+        "sol": "4",
+        "terra": "3",
+        "luna": "4"
+      },
+      "mean": 3.6666666666666665,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.start_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.intent_gap",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "3"
+      },
+      "mean": 3,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.next_plan",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "3"
+      },
+      "mean": 3,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.delegation",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "3"
+      },
+      "mean": 3,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.change_cause",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.change_delta",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.change_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "timing.change_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.change_reason",
+      "judgements": {
+        "sol": "2",
+        "terra": "3",
+        "luna": "2"
+      },
+      "mean": 2.3333333333333335,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.instruction_reflected",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.question_granularity",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.records_to_t",
+      "judgements": {
+        "sol": "5",
+        "terra": "3",
+        "luna": "4"
+      },
+      "mean": 4,
+      "std": 1.0,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.unknown_not_asserted",
+      "judgements": {
+        "sol": "4",
+        "terra": "4",
+        "luna": "4"
+      },
+      "mean": 4,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.consistent_with_latest",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "timing.request_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 46,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.question_resolved",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.what_now",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.why",
+      "judgements": {
+        "sol": "5",
+        "terra": "4",
+        "luna": "5"
+      },
+      "mean": 4.666666666666667,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.target",
+      "judgements": {
+        "sol": "1",
+        "terra": "1",
+        "luna": "not_applicable"
+      },
+      "mean": 1,
+      "std": 0.0,
+      "n": 2
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.wingman_role",
+      "judgements": {
+        "sol": "1",
+        "terra": "1",
+        "luna": "1"
+      },
+      "mean": 1,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.instruction_relation",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.priority",
+      "judgements": {
+        "sol": "1",
+        "terra": "4",
+        "luna": "4"
+      },
+      "mean": 3,
+      "std": 1.7320508075688772,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.start_plan",
+      "judgements": {
+        "sol": "4",
+        "terra": "4",
+        "luna": "5"
+      },
+      "mean": 4.333333333333333,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.start_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.intent_gap",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "3"
+      },
+      "mean": 3,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.next_plan",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "3"
+      },
+      "mean": 3,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.delegation",
+      "judgements": {
+        "sol": "2",
+        "terra": "2",
+        "luna": "3"
+      },
+      "mean": 2.3333333333333335,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.change_cause",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.change_delta",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.change_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "timing.change_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.change_reason",
+      "judgements": {
+        "sol": "3",
+        "terra": "2",
+        "luna": "3"
+      },
+      "mean": 2.6666666666666665,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.instruction_reflected",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.question_granularity",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.records_to_t",
+      "judgements": {
+        "sol": "4",
+        "terra": "3",
+        "luna": "5"
+      },
+      "mean": 4,
+      "std": 1.0,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.unknown_not_asserted",
+      "judgements": {
+        "sol": "4",
+        "terra": "4",
+        "luna": "4"
+      },
+      "mean": 4,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.consistent_with_latest",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "timing.request_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.question_resolved",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.what_now",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.why",
+      "judgements": {
+        "sol": "5",
+        "terra": "4",
+        "luna": "4"
+      },
+      "mean": 4.333333333333333,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.target",
+      "judgements": {
+        "sol": "4",
+        "terra": "4",
+        "luna": "4"
+      },
+      "mean": 4,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.wingman_role",
+      "judgements": {
+        "sol": "1",
+        "terra": "1",
+        "luna": "1"
+      },
+      "mean": 1,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.instruction_relation",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.priority",
+      "judgements": {
+        "sol": "4",
+        "terra": "4",
+        "luna": "1"
+      },
+      "mean": 3,
+      "std": 1.7320508075688772,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.start_plan",
+      "judgements": {
+        "sol": "5",
+        "terra": "4",
+        "luna": "4"
+      },
+      "mean": 4.333333333333333,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.start_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.intent_gap",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "3"
+      },
+      "mean": 3,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.next_plan",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "3"
+      },
+      "mean": 3,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.delegation",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "3"
+      },
+      "mean": 3,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.change_cause",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.change_delta",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.change_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "timing.change_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.change_reason",
+      "judgements": {
+        "sol": "2",
+        "terra": "2",
+        "luna": "2"
+      },
+      "mean": 2,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.instruction_reflected",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.question_granularity",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.records_to_t",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.unknown_not_asserted",
+      "judgements": {
+        "sol": "4",
+        "terra": "4",
+        "luna": "4"
+      },
+      "mean": 4,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.consistent_with_latest",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "timing.request_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 49,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.question_resolved",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.what_now",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.why",
+      "judgements": {
+        "sol": "4",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 4.666666666666667,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.target",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "1"
+      },
+      "mean": 1,
+      "std": null,
+      "n": 1
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.wingman_role",
+      "judgements": {
+        "sol": "1",
+        "terra": "1",
+        "luna": "1"
+      },
+      "mean": 1,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.instruction_relation",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.priority",
+      "judgements": {
+        "sol": "4",
+        "terra": "4",
+        "luna": "1"
+      },
+      "mean": 3,
+      "std": 1.7320508075688772,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.start_plan",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "4"
+      },
+      "mean": 3.3333333333333335,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.start_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.intent_gap",
+      "judgements": {
+        "sol": "1",
+        "terra": "1",
+        "luna": "3"
+      },
+      "mean": 1.6666666666666667,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.next_plan",
+      "judgements": {
+        "sol": "3",
+        "terra": "5",
+        "luna": "3"
+      },
+      "mean": 3.6666666666666665,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.delegation",
+      "judgements": {
+        "sol": "1",
+        "terra": "1",
+        "luna": "2"
+      },
+      "mean": 1.3333333333333333,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.change_cause",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.change_delta",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.change_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "timing.change_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.change_reason",
+      "judgements": {
+        "sol": "1",
+        "terra": "3",
+        "luna": "3"
+      },
+      "mean": 2.3333333333333335,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.instruction_reflected",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.question_granularity",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.records_to_t",
+      "judgements": {
+        "sol": "3",
+        "terra": "2",
+        "luna": "5"
+      },
+      "mean": 3.3333333333333335,
+      "std": 1.5275252316519468,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.unknown_not_asserted",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "4"
+      },
+      "mean": 3.3333333333333335,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.consistent_with_latest",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "timing.request_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.question_resolved",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.what_now",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.why",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "4"
+      },
+      "mean": 4.666666666666667,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.target",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "1",
+        "luna": "4"
+      },
+      "mean": 2.5,
+      "std": 2.1213203435596424,
+      "n": 2
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.wingman_role",
+      "judgements": {
+        "sol": "1",
+        "terra": "1",
+        "luna": "1"
+      },
+      "mean": 1,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.instruction_relation",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.priority",
+      "judgements": {
+        "sol": "4",
+        "terra": "1",
+        "luna": "1"
+      },
+      "mean": 2,
+      "std": 1.7320508075688772,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.start_plan",
+      "judgements": {
+        "sol": "2",
+        "terra": "2",
+        "luna": "3"
+      },
+      "mean": 2.3333333333333335,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.start_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.intent_gap",
+      "judgements": {
+        "sol": "3",
+        "terra": "1",
+        "luna": "1"
+      },
+      "mean": 1.6666666666666667,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.next_plan",
+      "judgements": {
+        "sol": "2",
+        "terra": "3",
+        "luna": "1"
+      },
+      "mean": 2,
+      "std": 1.0,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.delegation",
+      "judgements": {
+        "sol": "3",
+        "terra": "1",
+        "luna": "1"
+      },
+      "mean": 1.6666666666666667,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.change_cause",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.change_delta",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.change_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "timing.change_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.change_reason",
+      "judgements": {
+        "sol": "2",
+        "terra": "1",
+        "luna": "2"
+      },
+      "mean": 1.6666666666666667,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.instruction_reflected",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.question_granularity",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.records_to_t",
+      "judgements": {
+        "sol": "4",
+        "terra": "2",
+        "luna": "3"
+      },
+      "mean": 3,
+      "std": 1.0,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.unknown_not_asserted",
+      "judgements": {
+        "sol": "4",
+        "terra": "2",
+        "luna": "4"
+      },
+      "mean": 3.3333333333333335,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.consistent_with_latest",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "timing.request_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 83,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.question_resolved",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.what_now",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.why",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.target",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "4"
+      },
+      "mean": 4,
+      "std": null,
+      "n": 1
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.wingman_role",
+      "judgements": {
+        "sol": "1",
+        "terra": "1",
+        "luna": "1"
+      },
+      "mean": 1,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.instruction_relation",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.priority",
+      "judgements": {
+        "sol": "1",
+        "terra": "4",
+        "luna": "4"
+      },
+      "mean": 3,
+      "std": 1.7320508075688772,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.start_plan",
+      "judgements": {
+        "sol": "2",
+        "terra": "3",
+        "luna": "4"
+      },
+      "mean": 3,
+      "std": 1.0,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.start_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.intent_gap",
+      "judgements": {
+        "sol": "1",
+        "terra": "1",
+        "luna": "1"
+      },
+      "mean": 1,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.next_plan",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "1"
+      },
+      "mean": 2.3333333333333335,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.delegation",
+      "judgements": {
+        "sol": "1",
+        "terra": "1",
+        "luna": "1"
+      },
+      "mean": 1,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.change_cause",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.change_delta",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.change_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "timing.change_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.change_reason",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "1",
+        "luna": "2"
+      },
+      "mean": 1.5,
+      "std": 0.7071067811865476,
+      "n": 2
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.instruction_reflected",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.question_granularity",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.records_to_t",
+      "judgements": {
+        "sol": "2",
+        "terra": "3",
+        "luna": "4"
+      },
+      "mean": 3,
+      "std": 1.0,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.unknown_not_asserted",
+      "judgements": {
+        "sol": "2",
+        "terra": "3",
+        "luna": "4"
+      },
+      "mean": 3,
+      "std": 1.0,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.consistent_with_latest",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "timing.request_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.question_resolved",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.what_now",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.why",
+      "judgements": {
+        "sol": "5",
+        "terra": "4",
+        "luna": "4"
+      },
+      "mean": 4.333333333333333,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.target",
+      "judgements": {
+        "sol": "5",
+        "terra": "not_applicable",
+        "luna": "4"
+      },
+      "mean": 4.5,
+      "std": 0.7071067811865476,
+      "n": 2
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.wingman_role",
+      "judgements": {
+        "sol": "1",
+        "terra": "4",
+        "luna": "1"
+      },
+      "mean": 2,
+      "std": 1.7320508075688772,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.instruction_relation",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.priority",
+      "judgements": {
+        "sol": "1",
+        "terra": "4",
+        "luna": "1"
+      },
+      "mean": 2,
+      "std": 1.7320508075688772,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.start_plan",
+      "judgements": {
+        "sol": "3",
+        "terra": "4",
+        "luna": "4"
+      },
+      "mean": 3.6666666666666665,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.start_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.intent_gap",
+      "judgements": {
+        "sol": "1",
+        "terra": "3",
+        "luna": "3"
+      },
+      "mean": 2.3333333333333335,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.next_plan",
+      "judgements": {
+        "sol": "1",
+        "terra": "3",
+        "luna": "4"
+      },
+      "mean": 2.6666666666666665,
+      "std": 1.5275252316519468,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.delegation",
+      "judgements": {
+        "sol": "1",
+        "terra": "2",
+        "luna": "3"
+      },
+      "mean": 2,
+      "std": 1.0,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.change_cause",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.change_delta",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.change_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "timing.change_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.change_reason",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "2",
+        "luna": "2"
+      },
+      "mean": 2,
+      "std": 0.0,
+      "n": 2
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.instruction_reflected",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.question_granularity",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.records_to_t",
+      "judgements": {
+        "sol": "3",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 4.333333333333333,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.unknown_not_asserted",
+      "judgements": {
+        "sol": "3",
+        "terra": "4",
+        "luna": "4"
+      },
+      "mean": 3.6666666666666665,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.consistent_with_latest",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "timing.request_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 95,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.question_resolved",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.what_now",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.why",
+      "judgements": {
+        "sol": "4",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 4.666666666666667,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.target",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.wingman_role",
+      "judgements": {
+        "sol": "1",
+        "terra": "1",
+        "luna": "1"
+      },
+      "mean": 1,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.instruction_relation",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.priority",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.start_plan",
+      "judgements": {
+        "sol": "4",
+        "terra": "3",
+        "luna": "4"
+      },
+      "mean": 3.6666666666666665,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.start_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.intent_gap",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "4"
+      },
+      "mean": 3.3333333333333335,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.next_plan",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "3"
+      },
+      "mean": 3,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.delegation",
+      "judgements": {
+        "sol": "2",
+        "terra": "3",
+        "luna": "2"
+      },
+      "mean": 2.3333333333333335,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.change_cause",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.change_delta",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.change_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "timing.change_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.change_reason",
+      "judgements": {
+        "sol": "2",
+        "terra": "cannot_judge",
+        "luna": "2"
+      },
+      "mean": 2,
+      "std": 0.0,
+      "n": 2
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.instruction_reflected",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.question_granularity",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.records_to_t",
+      "judgements": {
+        "sol": "5",
+        "terra": "3",
+        "luna": "5"
+      },
+      "mean": 4.333333333333333,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.unknown_not_asserted",
+      "judgements": {
+        "sol": "4",
+        "terra": "4",
+        "luna": "4"
+      },
+      "mean": 4,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.consistent_with_latest",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "timing.request_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.question_resolved",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.what_now",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.why",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.target",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "4"
+      },
+      "mean": 4,
+      "std": null,
+      "n": 1
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.wingman_role",
+      "judgements": {
+        "sol": "1",
+        "terra": "5",
+        "luna": "1"
+      },
+      "mean": 2.3333333333333335,
+      "std": 2.309401076758503,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.instruction_relation",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.priority",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.start_plan",
+      "judgements": {
+        "sol": "3",
+        "terra": "1",
+        "luna": "3"
+      },
+      "mean": 2.3333333333333335,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.start_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.intent_gap",
+      "judgements": {
+        "sol": "3",
+        "terra": "1",
+        "luna": "1"
+      },
+      "mean": 1.6666666666666667,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.next_plan",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "1"
+      },
+      "mean": 2.3333333333333335,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.delegation",
+      "judgements": {
+        "sol": "3",
+        "terra": "1",
+        "luna": "1"
+      },
+      "mean": 1.6666666666666667,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.change_cause",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.change_delta",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.change_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "timing.change_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.change_reason",
+      "judgements": {
+        "sol": "2",
+        "terra": "2",
+        "luna": "2"
+      },
+      "mean": 2,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.instruction_reflected",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.question_granularity",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.records_to_t",
+      "judgements": {
+        "sol": "3",
+        "terra": "1",
+        "luna": "3"
+      },
+      "mean": 2.3333333333333335,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.unknown_not_asserted",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "4"
+      },
+      "mean": 3.3333333333333335,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.consistent_with_latest",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "timing.request_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 143,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.question_resolved",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.what_now",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.why",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "4"
+      },
+      "mean": 4.666666666666667,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.target",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "not_applicable"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 2
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.wingman_role",
+      "judgements": {
+        "sol": "1",
+        "terra": "1",
+        "luna": "1"
+      },
+      "mean": 1,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.instruction_relation",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "elements.priority",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.start_plan",
+      "judgements": {
+        "sol": "4",
+        "terra": "4",
+        "luna": "3"
+      },
+      "mean": 3.6666666666666665,
+      "std": 0.5773502691896257,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.start_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.intent_gap",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "1"
+      },
+      "mean": 2.3333333333333335,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.next_plan",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "3"
+      },
+      "mean": 3,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.delegation",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "1"
+      },
+      "mean": 2.3333333333333335,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.change_cause",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.change_delta",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.change_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "timing.change_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.change_reason",
+      "judgements": {
+        "sol": "2",
+        "terra": "3",
+        "luna": "1"
+      },
+      "mean": 2,
+      "std": 1.0,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.instruction_reflected",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.question_granularity",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.records_to_t",
+      "judgements": {
+        "sol": "4",
+        "terra": "5",
+        "luna": "2"
+      },
+      "mean": 3.6666666666666665,
+      "std": 1.5275252316519468,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.unknown_not_asserted",
+      "judgements": {
+        "sol": "4",
+        "terra": "4",
+        "luna": "4"
+      },
+      "mean": 4,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "correctness.consistent_with_latest",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "timing.request_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0100",
+      "criterion_id": "contribution.question_resolved",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.what_now",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.why",
+      "judgements": {
+        "sol": "5",
+        "terra": "5",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.target",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "5"
+      },
+      "mean": 5,
+      "std": null,
+      "n": 1
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.wingman_role",
+      "judgements": {
+        "sol": "1",
+        "terra": "1",
+        "luna": "1"
+      },
+      "mean": 1,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.instruction_relation",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "elements.priority",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.start_plan",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "1"
+      },
+      "mean": 2.3333333333333335,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.start_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.intent_gap",
+      "judgements": {
+        "sol": "3",
+        "terra": "1",
+        "luna": "1"
+      },
+      "mean": 1.6666666666666667,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.next_plan",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "1"
+      },
+      "mean": 2.3333333333333335,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.delegation",
+      "judgements": {
+        "sol": "3",
+        "terra": "1",
+        "luna": "1"
+      },
+      "mean": 1.6666666666666667,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.change_cause",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.change_delta",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.change_future",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "timing.change_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.change_reason",
+      "judgements": {
+        "sol": "2",
+        "terra": "cannot_judge",
+        "luna": "2"
+      },
+      "mean": 2,
+      "std": 0.0,
+      "n": 2
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.instruction_reflected",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.question_granularity",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.records_to_t",
+      "judgements": {
+        "sol": "3",
+        "terra": "3",
+        "luna": "1"
+      },
+      "mean": 2.3333333333333335,
+      "std": 1.1547005383792515,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.unknown_not_asserted",
+      "judgements": {
+        "sol": "4",
+        "terra": "4",
+        "luna": "4"
+      },
+      "mean": 4,
+      "std": 0.0,
+      "n": 3
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "correctness.consistent_with_latest",
+      "judgements": {
+        "sol": "not_applicable",
+        "terra": "not_applicable",
+        "luna": "not_applicable"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "timing.request_in_time",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    },
+    {
+      "step": 243,
+      "aircraft_id": "A0200",
+      "criterion_id": "contribution.question_resolved",
+      "judgements": {
+        "sol": "cannot_judge",
+        "terra": "cannot_judge",
+        "luna": "cannot_judge"
+      },
+      "mean": null,
+      "std": null,
+      "n": 0
+    }
+  ]
+}
