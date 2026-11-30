@@ -1,0 +1,14 @@
+.judge-legend,.episode-links {display:flex;gap:8px 16px;flex-wrap:wrap;align-items:center}
+.episode-links {padding:10px 16px;background:#fff;border-bottom:1px solid #d2dbe2}
+.episode-links a[aria-current="page"] {font-weight:700;color:#132e42;text-decoration:underline}
+.comparison {background:white;border:1px solid #d4dce2;border-radius:7px;padding:14px}
+.comparison h2,.comparison h3 {margin:0 0 8px}.comparison .intent {white-space:pre-wrap}
+.judge-legend {font-size:13px;padding:6px 0 12px}.human{color:#006aa5}.llm{color:#b34616}
+.score-row {padding:10px 0 7px;border-top:1px solid #d4dce2}
+.criterion-name{font-size:14px;font-weight:650}.scale{display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) repeat(2,minmax(48px,1fr));margin-top:4px}
+.tick {position:relative;text-align:center}.tick:not(.special):after {content:'';position:absolute;top:28px;border-top:2px solid #adbfc8;left:0;right:0}
+.tick:first-child:after{left:50%}.tick:nth-child(5):after{right:50%}
+.tick:not(.special):before{position:absolute;content:'';top:24px;left:50%;height:9px;border-left:1px solid #8296a0}
+.tick-label{display:block;color:#43505c;font-size:11px;height:19px}.special{background:#f3f5f6}
+.markers{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;min-height:20px}
+.markers span{font: bold 15px/17px sans-serif;background:white;padding:0 2px}

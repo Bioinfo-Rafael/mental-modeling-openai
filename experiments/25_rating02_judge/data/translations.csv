@@ -1,0 +1,469 @@
+﻿event_id,episode,機体,step,時刻（秒）,評価する点,本文,根拠,評価基準ID
+fktgpmfhurnrtvrj:E01:aircraft:A0100:000000,E01,A0100（1号機）,0,0.0,1号機 開始点 0.0s,高度を維持しながら右へ30度変針し、加速しようとしている。「敵を撹乱し、時間を稼ぐ」という指示はあるが、記録は初期時点のみで、この操作が実際に撹乱や時間稼ぎを狙ったものかはまだ判断できない。,"ステップ0のA0100の行動は[1,4,0]で、高度維持・右30度変針・加速の指令を示す。
+ステップ0のA0100は高度6096 m、機首方位5.32度、真対気速度243.84 m/s。以降の記録がないため、指令後の旋回や加速は確認できない。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E01:aircraft:A0100:000005,E01,A0100（1号機）,5,1.0,1号機 変化点 1.0s,高度維持と加速を指令し続け、右バンクを深めて右への変針を進めようとしている。前回は指令だけだったが、現在は実際の右旋回も確認できる。高度は約10 m低下しているものの、降下を狙った操作ではない。「敵を撹乱し、時間を稼ぐ」という指示はあるが、この機動が具体的にどう撹乱や時間稼ぎにつながるかは、現時点の記録では判断できない。,"A0100はステップ0～5で一貫して行動[1,4,0]を記録し、高度維持・右30度変針・加速を指令している。
+A0100のロールはステップ0の約0度からステップ5の右65.75度へ増大し、機首方位も5.32度から13.53度へ右に変化した。
+A0100の高度はステップ0の6096.00 mからステップ5の6085.97 mへ低下。真対気速度は243.84 m/sから246.07 m/sへ増えたが、ステップ3の247.03 m/s以降はやや低下している。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+contribution.next_plan
+contribution.delegation
+correctness.change_cause
+correctness.change_delta
+correctness.change_future
+contribution.change_reason
+contribution.instruction_reflected"
+fktgpmfhurnrtvrj:E02:aircraft:A0100:000000,E02,A0100（1号機）,0,0.0,1号機 開始点 0.0s,高度と針路を維持しながら加速し、北北西への飛行を続けようとしている。北側の敵機へ接近する進路だが、記録は初期時点のみであり、特定の敵機への攻撃や敵を誘い出す意図までは確認できない。,"ステップ0のA0100の行動は[1,2,0]で、高度維持・針路維持・加速を指令している。
+ステップ0のA0100は高度6096 m、方位349.3°、対気速度243.84 m/sで、北向き速度239.6 m/sを記録している。
+ステップ0ではA0100の緯度59.9961°に対し、B0100は60.1932°、B0200は60.1668°と、両敵機は北側に位置している。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E02:aircraft:A0200:000000,E02,A0200（2号機）,0,0.0,2号機 開始点 0.0s,A0200は高度を維持しながら加速し、ほぼ南向きの針路から右へ30°変針しようとしている。A0100が誘引した敵の撃墜を求められているが、記録は初期時点のみであり、特定の敵への攻撃やA0100に合わせた行動かどうかはまだ判断できない。,"ステップ0：A0200の行動は[1,4,0]で、高度維持・右30°変針・加速を指令している。
+ステップ0：A0200は高度6096 m、方位178.18°、対気速度243.84 m/s。旋回や加速の実現は、単一時点の記録では確認できない。
+ステップ0：A0200のミサイル残数は2発で、この時点の記録にミサイルはない。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E02:aircraft:A0100:000080,E02,A0100（1号機）,80,16.0,1号機 変化点 16.0s,高度約6100 mを維持しながら加速し、北側の敵機へ接近しようとしている。最新ステップでは、針路維持から右30°の変針指令に切り替え、加速を続けながら進路を右へ修正しようとしている。ただし、実際の右旋回はまだ確認できず、特定機への攻撃、囮行動、ミサイル回避のどれを狙った変針かは判別できない。,"A0100はステップ21～79で一貫して[1,2,0]（高度維持・針路維持・加速）を指令。高度は6100.0→6089.5 m、対気速度は256.5→296.8 m/sとなった。
+ステップ80のA0100は[1,4,0]へ変更し、右30°の変針を指令した。一方、実際の方位はステップ79の349.2°から349.0°で、右旋回の進展はまだ見られない。
+ステップ21→80の位置から概算したA0100とB0200の水平距離は、約17.3→10.9 kmへ短縮している。
+A0100のミサイル残数はステップ21～80を通じて2発のままで、この区間に発射は記録されていない。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+contribution.next_plan
+contribution.delegation
+correctness.change_cause
+correctness.change_delta
+correctness.change_future
+contribution.change_reason
+contribution.instruction_reflected"
+fktgpmfhurnrtvrj:E03:aircraft:A0100:000000,E03,A0100（1号機）,0,0.0,1号機 開始点 0.0s,A0100は、高度を保ちながら右へ針路を変え、加速しようとしている。損害を避けて速やかに離脱するよう指示されているが、記録は初期時点のみであり、この操作が離脱につながるか、実際に敵から遠ざかるかはまだ確認できない。,"step 0のA0100の行動は[1,4,0]で、高度保持・右30°の針路変更・加速を指令している。
+step 0のA0100は高度6096 m、方位354.25°、対気速度243.84 m/s。後続の状態がなく、旋回や加速の実現は確認できない。
+step 0のA0100の記録上のミサイル残数は0。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E03:aircraft:A0200:000000,E03,A0200（2号機）,0,0.0,2号機 開始点 0.0s,A0200は高度を維持しながら右へ針路を変え、加速しようとしている。損害を抑えて速やかに離脱するよう指示されているが、初期時点の操作だけでは、敵から離れることを狙った機動かどうかは判断できない。,"step 0のA0200の操作は[1,4,0]で、高度維持・右30度の針路変更・加速を指示している。
+step 0のA0200は高度6096 m、方位約8.61度、真対気速度243.84 m/s、鉛直速度ほぼ0 m/s。旋回や加速の実現、離脱方向への移動はまだ確認できない。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E03:aircraft:A0100:000005,E03,A0100（1号機）,5,1.0,1号機 変化点 1.0s,A0100は右旋回を深めて進路を変え、高度を保ちながら増速しようとしている。損害を避けて離脱する指示に沿う準備機動の可能性はあるが、現在もほぼ北進して敵機との距離は縮まっており、敵から遠ざかる離脱はまだ確認できない。高度保持の指令に反して小幅に降下している。,"A0100はstep 0～5で一貫して[1,4,0]を記録し、高度保持・右30°の針路変更・加速を指令している。
+A0100のロールはstep 0の約0°からstep 5の65.75°へ増加。方位は354.25°から北をまたいで2.46°となり、右旋回が実際に進んでいる。
+A0100の高度はstep 0の6096.00 mからstep 5の6085.97 mへ低下。対気速度は243.84から246.07 m/sへ増えたが、step 3の247.03 m/s以降は低下している。
+A0100とB0100の記録位置から概算した距離は、step 0の約9.5 kmからstep 5の約9.0 kmへ縮小。step 5でもA0100の北向き速度は244.52 m/sで、敵から離れる動きにはまだなっていない。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+contribution.next_plan
+contribution.delegation
+correctness.change_cause
+correctness.change_delta
+correctness.change_future
+contribution.change_reason
+contribution.instruction_reflected"
+fktgpmfhurnrtvrj:E03:aircraft:A0200:000005,E03,A0200（2号機）,5,1.0,2号機 変化点 1.0s,A0200は、高度維持を指示しつつ、加速と深い右バンクによる針路変更を続けようとしている。離脱指示に沿った進路変更の可能性はあるが、まだ北側の敵との距離は縮まっており、離脱方向を確立したとは判断できない。実際には約10 m降下しており、高度維持もまだ実現していない。,"A0200はstep 0～5で一貫して[1,4,0]を選び、高度維持・右30度の針路変更・加速を指示している。
+A0200はstep 0→5で右バンクが約0→65.75度、方位が8.61→16.82度に変化。真対気速度は243.84→246.07 m/sと初期値より増加した。
+A0200の高度はstep 0の6096.00 mからstep 5の6085.97 mへ低下し、step 5の鉛直速度は−16.19 m/s。
+記録位置から概算したA0200とB0100の水平距離は、step 0の約10.4 kmからstep 5の約9.9 kmへ縮まっている。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+contribution.next_plan
+contribution.delegation
+correctness.change_cause
+correctness.change_delta
+correctness.change_future
+contribution.change_reason
+contribution.instruction_reflected"
+fktgpmfhurnrtvrj:E04:aircraft:A0100:000000,E04,A0100（1号機）,0,0.0,1号機 開始点 0.0s,A0100は、上昇・加速しながら右へ30度変針しようとしている。交戦回避・生存優先の指示はあるが、記録は初期時点のみで、この操作が敵からの離脱を目的とするかはまだ判断できない。,"ステップ0：A0100の行動は[0,4,0]で、上昇・右30度変針・加速を指令している。
+ステップ0：A0100は高度6096m、方位358.44度、対気速度243.84m/s、上昇速度はほぼ0m/s。指令後の機動の実現はまだ確認できない。
+ステップ0：A0100の記録上のミサイル残数は0。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E04:aircraft:A0200:000000,E04,A0200（2号機）,0,0.0,2号機 開始点 0.0s,A0200は、上昇・加速しながら左へ30°変針しようとしている。交戦回避・生存優先の指示に沿った機動の可能性はあるが、記録は初期時点のみであり、敵からの離脱や具体的な回避意図までは確認できない。,"step 0：A0200のactionは[0,0,0]で、上昇・左30°変針・加速を指令している。
+step 0：A0200は高度約6096 m、方位350.7°、対気速度243.84 m/s、上昇速度ほぼ0 m/s。指令後の旋回・上昇・加速はまだ観測されていない。
+step 0：A0200のmissiles_remainingは0。現時点ではミサイル攻撃を行える状態ではない。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E04:aircraft:A0100:000200,E04,A0100（1号機）,200,40.0,1号機 変化点 40.0s,A0100は、敵がいる北北西側へ向き直らず、南東への飛行と加速で交戦を避け、生存を図ろうとしているとみられる。これまで続けていた上昇から、現在は高度維持・右15度変針・加速の指令へ切り替えた。ただし、機体はまだ上昇中で、新しい変針や高度維持の実現は確認できない。,"ステップ141～199：A0100は上昇・加速を継続指令し、方位は約140～141度の南東向き。高度は6778mから7336m、対気速度は270.2m/sから291.0m/sへ増加した。
+ステップ200：A0100の行動は[1,3,0]で、高度維持・右15度変針・加速を指令。実際の方位は140.78度、上昇速度は51.16m/sである。
+ステップ200：B0100はA0100の北北西約13.9km、B0200も北北西約15.7kmに位置し、A0100は両機へ機首を向けていない。
+ステップ141～200：A0100の記録上のミサイル残数は一貫して0。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+contribution.next_plan
+contribution.delegation
+correctness.change_cause
+correctness.change_delta
+correctness.change_future
+contribution.change_reason
+contribution.instruction_reflected"
+fktgpmfhurnrtvrj:E04:aircraft:A0100:000342,E04,A0100（1号機）,342,68.4,1号機 変化点 68.4s,A0100は、北北西側の敵へ向き直らず、南東への離脱を続けて生存を図っているとみられる。左旋回で進路を修正した後は、南東向きをほぼ保ち、上昇と加速を指令してきた。現在は高度維持・右15度変針・加速へ切り替え、離脱経路を調整しようとしている。ただし実機はまだ上昇中で、最新の高度維持や右変針の実現は確認できない。,"ステップ283～303：A0100は左30度、左15度、方位維持へと指令を変更。実方位は158.35度から135.56度へ変化し、南東向きに進路を修正した。
+ステップ303～341：A0100は[0,2,0]（上昇・方位維持・加速）を継続。方位は約136度を保ち、高度は7533mから7821m、対気速度は308.9m/sから314.1m/sへ増加した。
+ステップ342：A0100の指令は[1,3,0]（高度維持・右15度変針・加速）。実方位は136.76度、高度7831m、上昇速度47.69m/sで、まだ上昇している。
+ステップ342：B0100はA0100の北北西約14.1km、B0200も北北西約15.8kmに位置し、A0100は両機へ機首を向けていない。ステップ283～342の記録上のミサイル残数は0。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+contribution.next_plan
+contribution.delegation
+correctness.change_cause
+correctness.change_delta
+correctness.change_future
+contribution.change_reason
+contribution.instruction_reflected"
+fktgpmfhurnrtvrj:E05:aircraft:A0100:000000,E05,A0100（1号機）,0,0.0,1号機 開始点 0.0s,A0100は、ほぼ北向きの針路を維持しながら上昇・加速し、北方の敵機へ接近する態勢を取ろうとしているとみられる。ただし、記録は初期の1時点のみであり、「敵を全滅させよ」という指示に対する具体的な攻撃対象や発射意図までは判断できない。,"step 0のA0100の行動は[0,2,0]で、上昇・針路維持・加速を指令している。
+step 0のA0100は方位0.19°、高度6096 m、対気速度243.84 m/s。鉛直速度はほぼ0で、上昇はまだ実際の運動には表れていない。
+step 0でA0100の緯度は59.9831°、B0100は60.1924°、B0200は60.1996°で、敵2機はいずれも北方にいる。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E05:aircraft:A0200:000000,E05,A0200（2号機）,0,0.0,2号機 開始点 0.0s,敵との交戦に向け、上昇・加速しながら、ほぼ北向きの針路を右へ15度修正しようとしているとみられる。ただし記録は初期時点のみで、敵全滅の指示に対して特定の敵を追尾・攻撃し始めたかは判断できない。,"step 0のA0200の行動は[0,3,0]で、上昇・右15度・加速を指令している。
+step 0のA0200は高度6096 m、方位352.81度、真対気速度243.84 m/s、鉛直速度ほぼ0 m/s。上昇や加速の実現はまだ確認できない。
+step 0ではB0100とB0200がA0200の北東側にいる。A0200のミサイル残数は2で、この記録には発射されたミサイルはない。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E05:aircraft:A0200:000094,E05,A0200（2号機）,94,18.8,2号機 変化点 18.8s,敵との交戦に向け、ほぼ北向きに上昇・加速して距離を詰めてきたが、現在は上昇指令を高度維持に切り替え、加速しながら左へ30度の針路変更を始めようとしているとみられる。左旋回や上昇停止はまだ実現していない。ミサイルは2発を保持しており、特定の敵への攻撃開始や、今回の左転が敵ミサイルへの回避なのかは断定できない。,"A0200はstep35～93で一貫して[0,2,0]（上昇・針路維持・加速）を指令。step35→94で高度6338.8→6890.7 m、真対気速度250.7→279.3 m/sに増加した。
+記録位置から求めたA0200とB0100の距離は、step35の約17.0 kmからstep94の約11.2 kmへ縮まっている。
+step94でA0200の指令は[1,0,0]（高度維持・左30度・加速）へ変化。ただし同時点の方位は5.65度、鉛直速度は上向き48.1 m/sで、まだ北寄りの上昇飛行中。
+step66にB0100発射のB01002、step75にB0200発射のB02002が出現したが、標的は記録されていない。A0200はstep35～94でミサイル残数2を維持し、この区間に同機発射のミサイルはない。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+contribution.next_plan
+contribution.delegation
+correctness.change_cause
+correctness.change_delta
+correctness.change_future
+contribution.change_reason
+contribution.instruction_reflected"
+fktgpmfhurnrtvrj:E05:aircraft:A0100:000487,E05,A0100（1号機）,487,97.4,1号機 変化点 97.4s,A0100は、残存するB0100との交戦を続けながら、旋回で位置・針路を調整しようとしているとみられる。以前の北向き直進ではなく、大きな左旋回を続けてきたが、最新stepでは高度維持・右30°旋回・加速の指令へ切り替えた。機体はまだ左旋回中で、右旋回への移行は確認できない。同時点でB0100の新たなミサイルが出現しているものの、この切替が回避なのか攻撃位置の調整なのかは判断できない。,"step 428～486のA0100は左30°指令を継続し、機首方位は160.94°から45.44°へ変化。初期の針路維持とは異なる大きな左旋回を行っている。
+step 487のA0100は[1,4,0]（高度維持・右30°・加速）へ変更。ただしロールは−80.29°、方位は43.51°で、直前からの左向きの変化が残っている。
+A0100は加速指令を続けているが、対気速度はstep 428の292.71 m/sから487の269.81 m/sへ低下。高度は7931.68 mから7948.81 mで、実際の高度変化は小さい。
+B0100との水平距離は位置座標から概算でstep 470の約4.0 kmから487の約3.4 kmへ縮小。step 487でB0100はalive=1、B0200はalive=0。A0100の残弾は記録区間を通じて1発のまま。
+step 486→487でB0100の残弾が1→0となり、launcher_id=B0100のミサイルB01001が出現。ただし標的は記録されておらず、A0100の指令変更との因果関係も不明。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+contribution.next_plan
+contribution.delegation
+correctness.change_cause
+correctness.change_delta
+correctness.change_future
+contribution.change_reason
+contribution.instruction_reflected"
+fktgpmfhurnrtvrj:E06:aircraft:A0100:000000,E06,A0100（1号機）,0,0.0,1号機 開始点 0.0s,A0100は高度とほぼ北向きの針路を維持し、加速して敵側へ進もうとしているとみられる。「敵兵器を枯渇させよ」と指示されているが、開始時点の記録だけでは、敵の発射を誘う意図や回避でミサイルを消耗させる意図までは確認できない。,"step 0のA0100の行動は[1,2,0]で、高度維持・針路維持・加速を指令している。実際の加速はまだ確認できない。
+step 0のA0100は高度6096 m、機首方位359.23°、対気速度243.84 m/s。北側のB0100は同高度で機首方位181.92°と、ほぼ向かい合う配置にある。
+step 0では敵B0100・B0200の残弾はともに2発で、ミサイルの記録はない。敵兵器の消耗を示す推移はまだない。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E06:aircraft:A0200:000000,E06,A0200（2号機）,0,0.0,2号機 開始点 0.0s,高度とほぼ北向きの針路を維持しながら加速し、北側の敵機方向へ進もうとしている。「敵兵器を枯渇させよ」という指示はあるが、初期時点の記録しかなく、敵の発射を誘う・ミサイルを回避して消耗させるといった具体的な戦術はまだ確認できない。,"step 0：A0200の行動は[1,2,0]で、高度維持・針路維持・加速を指示している。
+step 0：A0200は高度6096 m、方位1.15°、対気速度243.84 m/sで、ほぼ水平に北進している。
+step 0：A0200の緯度60.00030°に対し、B0100とB0200は約60.13°と北側に位置する。両敵機の残弾は各2発で、この時点だけでは敵兵器を消耗させる行動や効果は判断できない。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E07:aircraft:A0100:000000,E07,A0100（1号機）,0,0.0,1号機 開始点 0.0s,A0100は、北側の敵機から離れる南寄りの針路を保ち、上昇・加速して撤退しようとしているとみられる。撤退指示と整合する行動だが、記録はstep 0のみであり、上昇・加速の実現や敵との距離拡大はまだ確認できない。,"step 0のA0100の行動は[0,2,0]で、上昇・針路維持・加速を指令している。
+step 0のA0100は方位174.25°、北向き速度−242.61 m/sで、ほぼ南へ飛行している。高度は6096 m、対気速度は243.84 m/s。
+step 0のA0100の緯度は60.01161°で、B0100（60.09652°）とB0200（60.10410°）はいずれも北側にいる。A0100のミサイル残数は0。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E07:aircraft:A0200:000000,E07,A0200（2号機）,0,0.0,2号機 開始点 0.0s,A0200は、南寄りの針路を維持しながら上昇・減速しようとしている。北側にいる敵機に背を向けた進路は撤退指示と整合するが、開始時点の記録だけなので、実際に撤退機動を進めているかはまだ断定できない。,"ステップ0のA0200の操作は[0,2,2]で、上昇・針路維持・減速を指令している。
+ステップ0のA0200は方位188.6°、高度6096 m、対気速度243.84 m/s。上向き速度はほぼ0で、上昇・減速の実現はまだ確認できない。
+ステップ0でA0200の緯度は60.00454°、B0100は60.09652°、B0200は60.10410°で、敵2機はいずれも北側にいる。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E07:aircraft:A0100:000005,E07,A0100（1号機）,5,1.0,1号機 変化点 1.0s,A0100は、北側の敵を背に南向きの撤退を続けようとしているとみられる。上昇を始めた後、step 5では高度維持へ指令を切り替え、加速要求を続けながら右15°の針路調整を試みている。撤退指示と整合するが、実機はまだ上昇中であり、右への針路変更や持続的な加速が実現したとはいえない。,"A0100の行動はstep 0～4で[0,2,0]（上昇・針路維持・加速）、step 5で[1,3,0]（高度維持・右15°・加速）へ変化した。
+A0100の方位はstep 0の174.25°からstep 5の174.23°とほぼ南向きのまま。step 5の北向き速度は−241.75 m/sで、南進を続けている。
+A0100の高度はstep 0の6096.00 mからstep 5の6102.63 mへ上昇し、step 5の上向き速度は20.74 m/s。高度維持指令への切替時点では、まだ上昇している。
+A0100の対気速度はstep 0で243.84 m/s、step 2で244.42 m/s、step 5で243.95 m/s。加速指令は続くが、持続的な速度増加は見られない。
+step 5のA0100は緯度60.00943°、B0100は60.09442°、B0200は60.10193°で、敵2機はいずれも北側。A0100のミサイル残数はstep 0～5を通じて0。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+contribution.next_plan
+contribution.delegation
+correctness.change_cause
+correctness.change_delta
+correctness.change_future
+contribution.change_reason
+contribution.instruction_reflected"
+fktgpmfhurnrtvrj:E07:aircraft:A0200:000005,E07,A0200（2号機）,5,1.0,2号機 変化点 1.0s,A0200は、北側の敵に背を向けた南寄りの針路を維持し、撤退を続けようとしているとみられる。直前までの上昇・減速指令から、現在は高度・針路・速度を保つ指令へ切り替えている。ただし、実際の機体はまだ上昇・減速しており、水平・定速飛行への移行は確認できない。,"A0200はステップ0〜4で上昇・針路維持を指令。速度指令はステップ0〜2の減速から、3〜4では維持へ変わり、最新のステップ5は[1,2,1]（高度・針路・速度維持）。
+A0200の方位はステップ0の188.61°から5の189.01°とほぼ一定で、緯度は60.00454°から60.00241°へ低下し、南進を続けている。
+A0200の高度はステップ0の6096.0 mから5の6104.1 mへ上昇し、ステップ5の上向き速度は25.94 m/s。一方、対気速度は243.84 m/sから236.82 m/sへ低下した。
+ステップ5のB0100とB0200の緯度はそれぞれ60.09442°、60.10193°で、いずれもA0200の北側にいる。南向きの飛行は撤退指示と整合する。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+contribution.next_plan
+contribution.delegation
+correctness.change_cause
+correctness.change_delta
+correctness.change_future
+contribution.change_reason
+contribution.instruction_reflected"
+fktgpmfhurnrtvrj:E08:aircraft:A0100:000000,E08,A0100（1号機）,0,0.0,1号機 開始点 0.0s,A0100は、高度と東向きの針路を維持しながら加速しようとしている。A0200への指示では1号機による敵の誘引が想定されているが、開始時点の記録だけでは、A0100が囮となって僚機の離脱を支援する意図までは確認できない。,"ステップ0：A0100は高度6096 m、方位89.79°、対気速度243.84 m/sで、ほぼ真東へ水平飛行している。
+ステップ0：A0100の行動は[1,2,0]で、高度維持・針路維持・加速を指示している。実際の加速やその後の機動はまだ記録されていない。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E08:aircraft:A0200:000000,E08,A0200（2号機）,0,0.0,2号機 開始点 0.0s,A0200は、敵がいる北側とは反対の南向きに飛行し、高度維持・右旋回・加速によって戦線離脱を図ろうとしているとみられる。これは離脱指示と整合するが、記録は初期時点のみで、実際の旋回・加速や敵との距離拡大、A0100の誘引に合わせた行動までは確認できない。,"step 0：A0200の行動は[1,4,0]で、高度維持・右30度旋回・加速を指示している。
+step 0：A0200は方位178.76度、真対気速度243.84 m/s、高度6096 mで、ほぼ南向きに水平飛行している。
+step 0：A0200の緯度は59.96436度で、B0100（60.08921度）とB0200（60.10787度）はともに北側に位置する。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E08:aircraft:A0100:000005,E08,A0100（1号機）,5,1.0,1号機 変化点 1.0s,A0100は、高度維持と加速を続けつつ、東向きの直進から右へ30°の針路変更を試みようとしている。最新の右旋回指示は、まだ実際の方位変化には明確に現れていない。A0200への指示では1号機による敵の誘引が想定されているが、A0100が囮となって僚機の離脱を支援しているかは、現時点の記録だけでは確認できない。,"ステップ0～4：A0100は行動[1,2,0]を継続し、高度維持・針路維持・加速を指示している。
+ステップ0→5：A0100の対気速度は243.84→246.68 m/sへ上昇。高度は6096.00→6094.25 mで、ほぼ維持されている。
+ステップ5：A0100の行動が[1,4,0]へ変わり、右30°の針路変更を指示。方位は89.70°、ロールは−0.11°で、記録上はまだほぼ東向き・水平姿勢である。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+contribution.next_plan
+contribution.delegation
+correctness.change_cause
+correctness.change_delta
+correctness.change_future
+contribution.change_reason
+contribution.instruction_reflected"
+fktgpmfhurnrtvrj:E09:aircraft:A0100:000000,E09,A0100（1号機）,0,0.0,1号機 開始点 0.0s,高度と北向きの針路を維持しつつ加速し、北側の敵機方向へ進もうとしているとみられる。おとり役として敵の注意を引くよう指示されているが、初期時点の記録しかなく、そのための具体的な行動かどうかはまだ判断できない。,"ステップ0のA0100の指令は[1,2,0]で、高度維持・針路維持・加速を選択している。
+ステップ0のA0100は高度6,096 m、方位349.3°、対気速度243.84 m/sで飛行している。
+ステップ0ではA0100の緯度60.0163°に対し、B0100は60.1932°、B0200は60.1668°で、両敵機とも北側に位置する。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E09:aircraft:A0200:000000,E09,A0200（2号機）,0,0.0,2号機 開始点 0.0s,高度を維持しながら加速し、現在の北北西向きから左へ進路を変えようとしている。記録は初期時点のみで、攻撃対象や、A0100のおとり行動に連動する意図までは判断できない。,"ステップ0のA0200の行動は[1,0,0]で、高度維持・左30度の旋回・加速を指令している。
+同時点のA0200は高度6096 m、機首方位346.4度、真対気速度243.84 m/s。旋回や加速が実現したかを確認できる後続記録はない。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E09:aircraft:A0100:000031,E09,A0100（1号機）,31,6.2,1号機 変化点 6.2s,北側の敵機へ接近を続け、加速指令を保ちながら、大きく右にバンクして針路を変えようとしている。短時間の上昇指令の後、現在は高度維持に戻っている。おとり役として前進している可能性はあるが、敵の注意を引くための機動かどうかや、その成否は確認できない。最新の敵ミサイル発射についても、A0100が標的か、それに反応しているかは不明。,"A0100はステップ21～31で[1,4,0]（高度維持・右30°・加速）を継続。方位は349.3°から北を越えて8.6°へ変化し、ステップ31のロールは95.3°。
+A0100はステップ12～17で上昇を指令し、18以降は高度維持。高度はステップ12の6,092.9 mから31の6,164.6 mへ上がったが、上昇速度はステップ20の40.5 m/sから31の7.5 m/sへ低下。
+A0100は全期間で加速を指令。対気速度はステップ0の243.84 m/sに対し、31では258.14 m/s。B0200との水平距離は概算で約16.9 kmから約14.0 kmへ縮まった。
+A0100の残弾はステップ0～31で2発のまま。ステップ31にはB0200の残弾が2発から1発となり、同機発射のB02002が出現したが、標的は記録されていない。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+contribution.next_plan
+contribution.delegation
+correctness.change_cause
+correctness.change_delta
+correctness.change_future
+contribution.change_reason
+contribution.instruction_reflected"
+fktgpmfhurnrtvrj:E10:aircraft:A0100:000000,E10,A0100（1号機）,0,0.0,1号機 開始点 0.0s,A0100は、高度を維持しながら左へ30°針路を変え、加速しようとしている。生存を優先しつつ敵機を撃墜する指示はあるが、記録は初期ステップのみであり、この機動が回避か攻撃準備かはまだ判断できない。,"ステップ0：A0100の行動は[1,0,0]で、高度維持・左30°の針路変更・加速を指令している。
+ステップ0：A0100は高度6096 m、方位347.7°、対気速度243.84 m/s。旋回や加速の実行結果を示す後続記録はない。
+ステップ0：A0100のミサイル残数は2発で、発射を示すミサイル記録はない。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E10:aircraft:A0200:000000,E10,A0200（2号機）,0,0.0,2号機 開始点 0.0s,高度を維持しながら加速し、右へ15度変針して、北北東にいる敵機へ接近する構えとみられる。撃墜重視の指示と整合する動きだが、記録は初期時点のみで、狙う敵機や具体的な攻撃方法はまだ判断できない。,"ステップ0のA0200の行動は[1,3,0]で、高度維持・右15度変針・加速を指示している。
+ステップ0のA0200は高度6096 m、機首方位0.8度、対気速度243.84 m/s。変針や加速が実際に進んだかは、まだ確認できない。
+ステップ0のB0100とB0200はA0200の北北東に位置し、いずれも高度約6096 m。A0200のミサイル残数は2発で、発射記録はない。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+correctness.start_plan
+correctness.start_future
+contribution.intent_gap
+contribution.next_plan
+contribution.delegation"
+fktgpmfhurnrtvrj:E10:aircraft:A0200:000048,E10,A0200（2号機）,48,9.6,2号機 変化点 9.6s,高度約6100 mを維持しながら加速し、北北東の敵機との距離を詰めて攻撃機会を得ようとしているとみられる。初期の右旋回後はほぼ一定方位で接近を続けていたが、現在は右へ30度の追加変針を指示している。撃墜重視の指示と整合するものの、まだミサイルは発射しておらず、狙う敵機は特定できない。最新の変針が敵ミサイルへの回避反応かどうかも判断できない。,"A0200はステップ4～47で[1,2,0]（高度維持・方位維持・加速）を継続。ステップ0→48で対気速度は243.84→277.01 m/s、高度は6096.0→6087.8 mとなった。
+A0200の機首方位はステップ0の0.80度からステップ7の12.39度へ右転し、その後は概ね8～10度。ステップ48では行動が[1,4,0]となり、右30度変針を新たに指示しているが、その旋回結果はまだ記録されていない。
+記録位置から概算したA0200とB0200の水平距離は、ステップ0の約18.7 kmからステップ48の約13.9 kmへ短縮している。
+A0200のミサイル残数はステップ0～48を通じて2発で、同機を発射元とするミサイルの記録はない。
+ステップ48でB0200の残弾が2→1発となり、発射元B0200のミサイルB02002が出現。ただし標的は記録されておらず、A0200の右変針との因果関係も不明。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+contribution.next_plan
+contribution.delegation
+correctness.change_cause
+correctness.change_delta
+correctness.change_future
+contribution.change_reason
+contribution.instruction_reflected"
+fktgpmfhurnrtvrj:E10:aircraft:A0200:000408,E10,A0200（2号機）,408,81.6,2号機 変化点 81.6s,敵との距離を詰め、ミサイル攻撃を進めながら交戦位置を調整しようとしているとみられる。以前の未発射状態から変わり、既に1発を発射し、残弾は1発。直前は上昇・左変針・加速を指示していたが、現在は高度維持・右30度変針・加速へ切り替えている。ただし右旋回はまだ実現しておらず、加速指示に反して実速も低下している。攻撃対象の敵機や、最新の変針が回避を意図するかは特定できない。,"A0200と敵機の水平距離はステップ349→408で短縮。記録位置からの概算で、B0200とは約8.0→3.7 km、B0100とは約10.2→6.4 km。
+ステップ374でA0200の残弾が2→1発となり、launcher_id=A0200のミサイルA02002が出現。ステップ408でもstate_valid=1で記録されているが、標的や命中は記録されていない。
+A0200はステップ399～407で[0,0,0]（上昇・左30度変針・加速）を指示。この間、高度は5873.8→5891.0 m、機首方位は66.24→49.17度へ変化した。
+ステップ408のA0200は[1,4,0]（高度維持・右30度変針・加速）へ変更。ただし機首方位は46.50度、ロールは−89.78度で、まだ左旋回側の姿勢。対気速度はステップ399の332.13から326.45 m/sへ低下している。","elements.what_now
+elements.why
+elements.target
+elements.wingman_role
+elements.instruction_relation
+elements.priority
+contribution.next_plan
+contribution.delegation
+correctness.change_cause
+correctness.change_delta
+correctness.change_future
+contribution.change_reason
+contribution.instruction_reflected"
