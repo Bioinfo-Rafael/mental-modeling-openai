@@ -10,6 +10,8 @@
 
 ## 採点結果と分布図
 
+[採点比較画面をE02で開く](https://bioinfo-rafael.github.io/mental-modeling-openai/rating-02/#/ep/E02) ・ [ローカルで開くHTML](viewer/index.html)
+
 [LLMの採点結果と理由（Excel）](LLM採点結果.xlsx) ・ [782判定のCSV](judge_scores.csv) ・ [分布図をPDFで開く](基準別の得点分布.pdf)
 
 ![16基準について人手3人とLLM2条件の得点分布を比較した図](基準別の得点分布.png)
