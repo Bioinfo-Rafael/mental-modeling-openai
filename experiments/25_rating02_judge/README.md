@@ -1,5 +1,27 @@
 # 実験25　配布版の意図翻訳文に対する人とJudgeの採点比較
 
+[round_002の結果・採点基準・再実行手順](results/paired/round_002/README.md)
+
+## 改訂版の採点（round_002）
+
+配布済みの意図翻訳文33件を、①今していること、②理由、③狙う相手、④僚機との役割分担の順に採点する。1条件あたり132判定。人手との比較には、同じ33件・4項目の既存の人手採点を使う。
+
+[採点LLM用の変更](configs/four_items.yaml)と[初回からのプロンプト差分](configs/four_items.diff)を参照。段階1〜5と条件付き回答は配布版を引き継ぐ。基準1・2では判定の前に訳文中の語句を抜き出し、結果CSVの `quotes` 列に項目別の配列として保存する。該当する記述がない欄は空配列になる。
+
+リポジトリ直下で次を実行する。1行目はローカルでの計画作成、2行目は送信・回収、3行目は人手採点との比較。本文のみの既定の保存先は `results/text_only/round_002/`。
+
+```bash
+.venv/bin/python experiments/25_rating02_judge/run.py plan
+.venv/bin/python experiments/25_rating02_judge/run.py batch-submit
+.venv/bin/python experiments/25_rating02_judge/run.py compare
+```
+
+本文のみと座標付きを同時に評価する場合は3コマンドに `--condition paired` を付け、`plan` に `--trajectory-root <10試合を含むディレクトリ>` を指定する。66リクエストで264判定になる。
+
+## 初回の採点（round_001）
+
+以下は初回の条件・件数・操作の記録。保存済みの初回結果を現在のコードで比較するには、その条件の `round_001` を `--run-dir` で指定する。
+
 人が採点した `rating-02` の33件について、既定の `text_only` 条件では意図翻訳文の「本文」だけを `gpt-6.1-sol` に渡す。各基準について日本語の評価理由と、1〜5の段階または「評価できない」「該当しない」を保存する。
 
 - [採点基準のYAML](configs/judge.yaml) に、配布画面の16基準、条件付き回答、用語、共通の採点手順、補足規則R1〜R17を収録した。各段階の例文は `levels` の該当する条件の末尾に載せた。

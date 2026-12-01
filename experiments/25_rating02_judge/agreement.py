@@ -11,7 +11,7 @@ from .inputs import write_csv
 NUMERIC = {"1", "2", "3", "4", "5"}
 
 
-def load_humans(workbook, version, slots):
+def load_humans(workbook, version, slots, criterion_ids=None):
     from openpyxl import load_workbook
     wb = load_workbook(workbook, read_only=True, data_only=True)
     try:
@@ -23,6 +23,8 @@ def load_humans(workbook, version, slots):
     replaced = {(r["rater_id"], r["supersedes"]) for r in rows if r["supersedes"]}
     humans = defaultdict(dict)
     for r in rows:
+        if criterion_ids is not None and r["criterion_id"] not in criterion_ids:
+            continue
         rater = r["rater_id"]
         if (rater, r["rating_id"]) in replaced:
             continue
@@ -84,7 +86,7 @@ def compare(directory, workbook, human_only=False):
     slots = {(req["event_id"], cid): {"choices": choices, "episode": req["episode"], "aircraft": req["aircraft"],
                                       "step": req["step"], "kind": req["kind"]}
              for req in manifest["requests"].values() for cid, choices in req["choices"].items()}
-    human = load_humans(workbook, manifest["rubric_version"], slots)
+    human = load_humans(workbook, manifest["rubric_version"], slots, manifest.get("criterion_ids"))
     conditions = PAIRED if manifest.get("input_condition") == "paired" else (manifest.get("input_condition", "screen"),)
     judges = {} if human_only else load_judge(directory, manifest, slots)
     for condition in conditions:

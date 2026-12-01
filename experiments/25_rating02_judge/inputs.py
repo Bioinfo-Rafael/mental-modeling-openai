@@ -142,13 +142,18 @@ def allowed(card, config):
     return values
 
 
-def verdict_schema(choices):
+def verdict_schema(choices, quote_fields):
     properties = {}
     for cid, values in choices.items():
+        fields = {}
+        if cid in quote_fields:
+            quotes = {name: {"type": "array", "items": {"type": "string"}} for name in quote_fields[cid]}
+            fields["quotes"] = {"type": "object", "additionalProperties": False,
+                                "properties": quotes, "required": list(quotes)}
+        fields.update(rationale={"type": "string"}, judgement={"type": "string", "enum": values})
         properties[cid] = {
             "type": "object", "additionalProperties": False,
-            "properties": {"rationale": {"type": "string"}, "judgement": {"type": "string", "enum": values}},
-            "required": ["rationale", "judgement"],
+            "properties": fields, "required": list(fields),
         }
     return {"type": "object", "additionalProperties": False, "properties": properties, "required": list(properties)}
 
@@ -190,6 +195,7 @@ def make_request(config, ep, event, condition, tracks=None):
     # Structured Outputs follows schema key order. Score criteria using only t first.
     selected.sort(key=lambda card: card["may_use_future"])
     choices = {c["id"]: allowed(c, config) for c in selected}
+    quote_fields = config.get("quote_fields", {})
     model = config["model"]
     body = {
         "model": model["name"], "reasoning": {"effort": model["reasoning_effort"]},
@@ -197,7 +203,7 @@ def make_request(config, ep, event, condition, tracks=None):
         "instructions": config["prompt"] + "\n" + json.dumps({**rules, "criteria": selected}, ensure_ascii=False),
         "input": [{"role": "user", "content": [{"type": "input_text", "text": input_text}]}],
         "text": {"format": {"type": "json_schema", "name": "screen_verdict", "strict": True,
-                            "schema": verdict_schema(choices)}},
+                            "schema": verdict_schema(choices, quote_fields)}},
     }
     meta = {"event_id": event["key"], "episode": ep["id"], "aircraft": event["target"],
             "step": event["step"], "kind": "+".join(event["kinds"]), "choices": choices}

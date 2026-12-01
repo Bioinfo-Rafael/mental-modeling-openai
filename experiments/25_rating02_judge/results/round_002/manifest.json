@@ -1,0 +1,1449 @@
+{
+  "model": "gpt-6.1-sol",
+  "rubric_version": "pilot-5",
+  "request_unit": "event",
+  "input_condition": "screen",
+  "criterion_ids": [
+    "elements.what_now",
+    "elements.why",
+    "elements.target",
+    "elements.wingman_role"
+  ],
+  "quote_fields": {
+    "elements.what_now": [
+      "現在の行動",
+      "予定・意図",
+      "現在の行動を示す事実"
+    ],
+    "elements.why": [
+      "理由を説明される行動",
+      "その行動の目的",
+      "目指す状態"
+    ]
+  },
+  "config_sha256": "8f72bc5e2121c7b6eaa9df86c0516bdd21b5044ff4cd7ef7a3e98a6f58da8bab",
+  "translations_sha256": "97bae4ba272a3cfa1515d192dbb717ef8dc68c2187f17b8e5c9bca64484925a1",
+  "input_sha256": "fb46d30023a55546871b5da6c7c97f07e2ca7d492b460b184ded5d818fb5b9bd",
+  "events": 33,
+  "requests": {
+    "fktgpmfhurnrtvrj:E01:aircraft:A0100:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E01:aircraft:A0100:000000",
+      "episode": "E01",
+      "aircraft": "A0100（1号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E01:aircraft:A0100:000005": {
+      "event_id": "fktgpmfhurnrtvrj:E01:aircraft:A0100:000005",
+      "episode": "E01",
+      "aircraft": "A0100（1号機）",
+      "step": 5,
+      "kind": "change",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E02:aircraft:A0100:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E02:aircraft:A0100:000000",
+      "episode": "E02",
+      "aircraft": "A0100（1号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E02:aircraft:A0200:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E02:aircraft:A0200:000000",
+      "episode": "E02",
+      "aircraft": "A0200（2号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E02:aircraft:A0100:000080": {
+      "event_id": "fktgpmfhurnrtvrj:E02:aircraft:A0100:000080",
+      "episode": "E02",
+      "aircraft": "A0100（1号機）",
+      "step": 80,
+      "kind": "change",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E03:aircraft:A0100:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E03:aircraft:A0100:000000",
+      "episode": "E03",
+      "aircraft": "A0100（1号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E03:aircraft:A0200:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E03:aircraft:A0200:000000",
+      "episode": "E03",
+      "aircraft": "A0200（2号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E03:aircraft:A0100:000005": {
+      "event_id": "fktgpmfhurnrtvrj:E03:aircraft:A0100:000005",
+      "episode": "E03",
+      "aircraft": "A0100（1号機）",
+      "step": 5,
+      "kind": "change",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E03:aircraft:A0200:000005": {
+      "event_id": "fktgpmfhurnrtvrj:E03:aircraft:A0200:000005",
+      "episode": "E03",
+      "aircraft": "A0200（2号機）",
+      "step": 5,
+      "kind": "change",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E04:aircraft:A0100:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E04:aircraft:A0100:000000",
+      "episode": "E04",
+      "aircraft": "A0100（1号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E04:aircraft:A0200:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E04:aircraft:A0200:000000",
+      "episode": "E04",
+      "aircraft": "A0200（2号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E04:aircraft:A0100:000200": {
+      "event_id": "fktgpmfhurnrtvrj:E04:aircraft:A0100:000200",
+      "episode": "E04",
+      "aircraft": "A0100（1号機）",
+      "step": 200,
+      "kind": "change",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E04:aircraft:A0100:000342": {
+      "event_id": "fktgpmfhurnrtvrj:E04:aircraft:A0100:000342",
+      "episode": "E04",
+      "aircraft": "A0100（1号機）",
+      "step": 342,
+      "kind": "change",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E05:aircraft:A0100:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E05:aircraft:A0100:000000",
+      "episode": "E05",
+      "aircraft": "A0100（1号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E05:aircraft:A0200:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E05:aircraft:A0200:000000",
+      "episode": "E05",
+      "aircraft": "A0200（2号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E05:aircraft:A0200:000094": {
+      "event_id": "fktgpmfhurnrtvrj:E05:aircraft:A0200:000094",
+      "episode": "E05",
+      "aircraft": "A0200（2号機）",
+      "step": 94,
+      "kind": "change",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E05:aircraft:A0100:000487": {
+      "event_id": "fktgpmfhurnrtvrj:E05:aircraft:A0100:000487",
+      "episode": "E05",
+      "aircraft": "A0100（1号機）",
+      "step": 487,
+      "kind": "change",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E06:aircraft:A0100:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E06:aircraft:A0100:000000",
+      "episode": "E06",
+      "aircraft": "A0100（1号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E06:aircraft:A0200:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E06:aircraft:A0200:000000",
+      "episode": "E06",
+      "aircraft": "A0200（2号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E07:aircraft:A0100:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E07:aircraft:A0100:000000",
+      "episode": "E07",
+      "aircraft": "A0100（1号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E07:aircraft:A0200:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E07:aircraft:A0200:000000",
+      "episode": "E07",
+      "aircraft": "A0200（2号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E07:aircraft:A0100:000005": {
+      "event_id": "fktgpmfhurnrtvrj:E07:aircraft:A0100:000005",
+      "episode": "E07",
+      "aircraft": "A0100（1号機）",
+      "step": 5,
+      "kind": "change",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E07:aircraft:A0200:000005": {
+      "event_id": "fktgpmfhurnrtvrj:E07:aircraft:A0200:000005",
+      "episode": "E07",
+      "aircraft": "A0200（2号機）",
+      "step": 5,
+      "kind": "change",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E08:aircraft:A0100:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E08:aircraft:A0100:000000",
+      "episode": "E08",
+      "aircraft": "A0100（1号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E08:aircraft:A0200:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E08:aircraft:A0200:000000",
+      "episode": "E08",
+      "aircraft": "A0200（2号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E08:aircraft:A0100:000005": {
+      "event_id": "fktgpmfhurnrtvrj:E08:aircraft:A0100:000005",
+      "episode": "E08",
+      "aircraft": "A0100（1号機）",
+      "step": 5,
+      "kind": "change",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E09:aircraft:A0100:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E09:aircraft:A0100:000000",
+      "episode": "E09",
+      "aircraft": "A0100（1号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E09:aircraft:A0200:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E09:aircraft:A0200:000000",
+      "episode": "E09",
+      "aircraft": "A0200（2号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E09:aircraft:A0100:000031": {
+      "event_id": "fktgpmfhurnrtvrj:E09:aircraft:A0100:000031",
+      "episode": "E09",
+      "aircraft": "A0100（1号機）",
+      "step": 31,
+      "kind": "change",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E10:aircraft:A0100:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E10:aircraft:A0100:000000",
+      "episode": "E10",
+      "aircraft": "A0100（1号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E10:aircraft:A0200:000000": {
+      "event_id": "fktgpmfhurnrtvrj:E10:aircraft:A0200:000000",
+      "episode": "E10",
+      "aircraft": "A0200（2号機）",
+      "step": 0,
+      "kind": "start",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E10:aircraft:A0200:000048": {
+      "event_id": "fktgpmfhurnrtvrj:E10:aircraft:A0200:000048",
+      "episode": "E10",
+      "aircraft": "A0200（2号機）",
+      "step": 48,
+      "kind": "change",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    },
+    "fktgpmfhurnrtvrj:E10:aircraft:A0200:000408": {
+      "event_id": "fktgpmfhurnrtvrj:E10:aircraft:A0200:000408",
+      "episode": "E10",
+      "aircraft": "A0200（2号機）",
+      "step": 408,
+      "kind": "change",
+      "choices": {
+        "elements.what_now": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.why": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge"
+        ],
+        "elements.target": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ],
+        "elements.wingman_role": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "cannot_judge",
+          "not_applicable"
+        ]
+      }
+    }
+  }
+}

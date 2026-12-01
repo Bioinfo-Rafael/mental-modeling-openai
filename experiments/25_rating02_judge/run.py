@@ -37,7 +37,7 @@ def main(argv=None):
             n = prepare(args.bundle.expanduser())
         print(f"Prepared configs/judge.yaml and data/translations.csv ({n} events).")
         return 0
-    default_run = "round_001" if args.condition == "screen" else f"{args.condition or 'text_only'}/round_001"
+    default_run = "round_002" if args.condition == "screen" else f"{args.condition or 'text_only'}/round_002"
     directory = (args.run_dir or HERE / "results" / default_run).expanduser()
     with storage.run_lock(directory):
         condition = args.condition or "text_only"

@@ -23,19 +23,37 @@ PAIRED = ("text_only", "aircraft_coordinates")
 
 
 def plan(bundle, directory, condition="text_only", trajectory_root=None):
-    snapshot = CONFIG.read_text(encoding="utf-8")
-    config = yaml.safe_load(snapshot)
+    config = yaml.safe_load(CONFIG.read_text(encoding="utf-8"))
+    revision = yaml.safe_load((CONFIG.parent / "four_items.yaml").read_text(encoding="utf-8"))
+    criteria = revision["criteria"]
+    cards = {c["id"]: c for c in config["criteria"]}
+    config["criteria"] = [cards[cid] for cid in criteria]
+    config["quote_fields"] = {cid: fields for cid, fields in criteria.items() if fields}
+    rule_ids = {rid for card in config["criteria"] for rid in card["rulings"]}
+    config["rulings"] = [rule for rule in config["rulings"] if rule["id"] in rule_ids]
+    for rule in config["rulings"]:
+        rid = rule["id"]
+        if rid in revision["rulings"]:
+            rule["rule"] = revision["rulings"][rid]
+        if rid == "R7":
+            rule["rule"] += "\n" + revision["rulings"]["R7_note"]
     if condition in ("text_only", "paired"):
         config["prompt"] = (CONFIG.parent / "text_only_prompt.txt").read_text(encoding="utf-8").strip()
         if condition == "paired":
             config["coordinates_prompt"] = (CONFIG.parent / "coordinates_prompt.txt").read_text(encoding="utf-8").strip()
-        snapshot = yaml.dump(config, Dumper=ScreenDumper, sort_keys=False, allow_unicode=True, width=120)
+    for key in ("prompt", "coordinates_prompt"):
+        if key in config:
+            config[key] += "\n" + revision["prompt"]
+    snapshot = yaml.dump(config, Dumper=ScreenDumper, sort_keys=False, allow_unicode=True, width=120)
     with TRANSLATIONS.open(encoding="utf-8-sig", newline="") as source:
         exported = list(csv.DictReader(source))
     catalog, lines, source_rows = {}, [], []
     tracks = {}
     for ep, e in points(bundle):
         source_rows.append({k: str(v) for k, v in translation(ep, e).items()})
+        if not criteria.keys() <= set(e["criteria"]) or criteria.keys() & set(e["future_criteria"]):
+            raise ValueError(f"{e['key']}: expected four current criteria")
+        e = {**e, "criteria": list(criteria), "future_criteria": []}
         for variant in PAIRED if condition == "paired" else (condition,):
             prompt_config = config
             if variant == "aircraft_coordinates":
@@ -55,7 +73,7 @@ def plan(bundle, directory, condition="text_only", trajectory_root=None):
     content = "".join(lines)
     manifest = {
         "model": config["model"]["name"], "rubric_version": config["rubric_version"], "request_unit": "event",
-        "input_condition": condition,
+        "input_condition": condition, "criterion_ids": list(criteria), "quote_fields": config["quote_fields"],
         "config_sha256": hashlib.sha256(snapshot.encode()).hexdigest(), "translations_sha256": storage.file_hash(TRANSLATIONS),
         "input_sha256": hashlib.sha256(content.encode()).hexdigest(), "events": len(exported), "requests": catalog,
     }
@@ -150,15 +168,24 @@ def verdicts(line, meta, manifest):
     rows = []
     for cid, allowed in meta["choices"].items():
         answer = answers[cid]
-        if (not isinstance(answer, dict) or set(answer) != {"judgement", "rationale"}
+        fields = manifest.get("quote_fields", {}).get(cid, [])
+        required = {"judgement", "rationale", "quotes"} if fields else {"judgement", "rationale"}
+        if (not isinstance(answer, dict) or set(answer) != required
                 or answer["judgement"] not in allowed or not isinstance(answer["rationale"], str)
                 or not answer["rationale"].strip()):
             raise ValueError(f"Invalid score or rationale: {cid}")
+        if fields:
+            quotes = answer["quotes"]
+            if (not isinstance(quotes, dict) or set(quotes) != set(fields)
+                    or any(not isinstance(parts, list) or any(not isinstance(q, str) or not q.strip() for q in parts)
+                           for parts in quotes.values())):
+                raise ValueError(f"Invalid quotes: {cid}")
         judgement = answer["judgement"]
         rows.append({k: v for k, v in meta.items() if k != "choices"} | {
             "criterion_id": cid, "rubric_version": manifest["rubric_version"], "judge_model": manifest["model"],
             "input_condition": meta.get("input_condition", manifest.get("input_condition", "screen")),
             "judgement": judgement, "score": int(judgement) if judgement.isdigit() else "",
+            **({"quotes": json.dumps(answer.get("quotes", {}), ensure_ascii=False)} if "quote_fields" in manifest else {}),
             "rationale": answer["rationale"], "response_id": body.get("id", ""),
         })
     return rows
